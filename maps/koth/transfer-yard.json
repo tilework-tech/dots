@@ -1,0 +1,433 @@
+{
+  "version": 1,
+  "bounds": {
+    "width": 220,
+    "height": 180
+  },
+  "symmetry": "rot180",
+  "presentation": {
+    "id": "transfer-yard",
+    "name": "Transfer Yard",
+    "description": "The hill is open on four sides. Circle the parked wagons to attack from behind.",
+    "scenery": [
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 60
+          },
+          {
+            "x": 220,
+            "y": 60
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 120
+          },
+          {
+            "x": 220,
+            "y": 120
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 60
+          },
+          {
+            "x": 34,
+            "y": 32
+          },
+          {
+            "x": 186,
+            "y": 32
+          },
+          {
+            "x": 220,
+            "y": 60
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 120
+          },
+          {
+            "x": 34,
+            "y": 148
+          },
+          {
+            "x": 186,
+            "y": 148
+          },
+          {
+            "x": 220,
+            "y": 120
+          }
+        ]
+      },
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 110,
+          "y": 90
+        },
+        "width": 38,
+        "height": 36
+      },
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 110,
+          "y": 90
+        },
+        "width": 194,
+        "height": 12
+      },
+      {
+        "kind": "label",
+        "text": "TRANSFER CROSSING",
+        "pos": {
+          "x": 110,
+          "y": 82
+        }
+      },
+      {
+        "kind": "label",
+        "text": "FREIGHT DEPOT",
+        "pos": {
+          "x": 52,
+          "y": 176
+        }
+      },
+      {
+        "kind": "label",
+        "text": "FREIGHT DEPOT",
+        "pos": {
+          "x": 168,
+          "y": 6
+        }
+      },
+      {
+        "kind": "label",
+        "text": "NORTH SIDING",
+        "pos": {
+          "x": 110,
+          "y": 45
+        }
+      },
+      {
+        "kind": "label",
+        "text": "SOUTH SIDING",
+        "pos": {
+          "x": 110,
+          "y": 137
+        }
+      }
+    ]
+  },
+  "entities": [
+    {
+      "kind": "capturePoint",
+      "id": "hill",
+      "pos": {
+        "x": 110,
+        "y": 90
+      },
+      "radius": 13,
+      "owner": null,
+      "requires": {
+        "A": [
+          "hill"
+        ],
+        "B": [
+          "hill"
+        ]
+      }
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-A",
+      "pos": {
+        "x": 20,
+        "y": 90
+      },
+      "radius": 12,
+      "side": "A"
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-B",
+      "pos": {
+        "x": 200,
+        "y": 90
+      },
+      "radius": 12,
+      "side": "B"
+    },
+    {
+      "kind": "obstacle",
+      "id": "freight-77",
+      "pos": {
+        "x": 77,
+        "y": 60
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 13.5,
+        "halfHeight": 3.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "freight-77-opposite",
+      "pos": {
+        "x": 143,
+        "y": 120
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 13.5,
+        "halfHeight": 3.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "freight-143",
+      "pos": {
+        "x": 143,
+        "y": 60
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 13.5,
+        "halfHeight": 3.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "freight-143-opposite",
+      "pos": {
+        "x": 77,
+        "y": 120
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 13.5,
+        "halfHeight": 3.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "transfer-depot",
+      "pos": {
+        "x": 52,
+        "y": 163
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 17.0,
+        "halfHeight": 9,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "transfer-depot-opposite",
+      "pos": {
+        "x": 168,
+        "y": 17
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 17.0,
+        "halfHeight": 9,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "loading-platform",
+      "pos": {
+        "x": 52,
+        "y": 126
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 17.0,
+        "halfHeight": 2.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "obstacle",
+      "id": "loading-platform-opposite",
+      "pos": {
+        "x": 168,
+        "y": 54
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 17.0,
+        "halfHeight": 2.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "obstacle",
+      "id": "signal-cabin",
+      "pos": {
+        "x": 110,
+        "y": 14
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 9.0,
+        "halfHeight": 6.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "signal-cabin-opposite",
+      "pos": {
+        "x": 110,
+        "y": 166
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 9.0,
+        "halfHeight": 6.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "west-cargo",
+      "pos": {
+        "x": 49,
+        "y": 78
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 4.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "west-cargo-opposite",
+      "pos": {
+        "x": 171,
+        "y": 102
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 4.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "outer-cargo",
+      "pos": {
+        "x": 23,
+        "y": 16
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 4.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "outer-cargo-opposite",
+      "pos": {
+        "x": 197,
+        "y": 164
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 4.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# Dependencies
+node_modules
+
+# Build output
+dist/
+build/
+
+# Worktrees
+.worktrees/
+
+# Coverage
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Match logs / replay files (always-on in dev)
+logs/
+
+# Editor / OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+.worktrees/
+
+.codex
+.claude
+
+# Probe scripts (see probes/README.md)
+probes/*
+!probes/README.md
+.bench/
+
+# Trailer frame dumps and renders (design/trailer/capture.mjs, assemble.mjs)
+design/trailer/out/

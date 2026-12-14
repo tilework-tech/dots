@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "bounds": { "width": 200, "height": 60 },
+  "symmetry": "none",
+  "entities": [
+    { "kind": "spawnZone", "id": "spawn-A", "pos": { "x": 15, "y": 30 }, "radius": 6, "side": "A" },
+    { "kind": "spawnZone", "id": "spawn-B", "pos": { "x": 185, "y": 30 }, "radius": 6, "side": "B" },
+    {
+      "kind": "payload",
+      "id": "cart",
+      "path": [
+        { "x": 30, "y": 30 },
+        { "x": 80, "y": 20 },
+        { "x": 120, "y": 40 },
+        { "x": 170, "y": 30 }
+      ],
+      "progressTicks": 1200,
+      "side": "A",
+      "radius": 4,
+      "rollbackPerTick": 1,
+      "rollbackGraceTicks": 600,
+      "checkpoints": [400, 800]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "maren": { "name": "Maren", "src": "art/portraits/maren.webp", "src2x": "art/portraits/maren@2x.webp", "enemy": false },
+  "tam": { "name": "Tam", "src": "art/portraits/tam.webp", "src2x": "art/portraits/tam@2x.webp", "enemy": false },
+  "jory": { "name": "Jory", "src": "art/portraits/jory.webp", "src2x": "art/portraits/jory@2x.webp", "enemy": false },
+  "brand": { "name": "Captain Brand", "src": "art/portraits/brand.webp", "src2x": "art/portraits/brand@2x.webp", "enemy": false },
+  "hesk": { "name": "Quartermaster Hesk", "src": "art/portraits/hesk.webp", "src2x": "art/portraits/hesk@2x.webp", "enemy": false },
+  "penn": { "name": "Penn", "src": "art/portraits/penn.webp", "src2x": "art/portraits/penn@2x.webp", "enemy": false },
+  "hale": { "name": "Marshal Hale", "src": "art/portraits/hale.webp", "src2x": "art/portraits/hale@2x.webp", "enemy": false },
+  "ruhn": { "name": "General Ruhn", "src": "art/portraits/ruhn.webp", "src2x": "art/portraits/ruhn@2x.webp", "enemy": true }
+}

@@ -1,0 +1,114 @@
+/* The campaign map on the table (campaign-dom.ts): the menu's column on the left, wax seals on the paper. */
+#match-setup.campaign-table { --pencil: #6c675c; }
+
+/* The column: header, title, then the briefing pinned like a note. */
+#match-setup.campaign-table .campaign-column { container-type: inline-size; justify-content: flex-start; padding-top: max(18px, env(safe-area-inset-top)); }
+#match-setup.campaign-table.arriving .campaign-column { animation: screen-in 420ms ease both; }
+.campaign-header { display: flex; justify-content: space-between; gap: 12px; }
+#match-setup.campaign-table .campaign-title { margin: 6px 0 0; font-size: min(12.5cqi, max(40px, 4.6vw)); }
+#match-setup.campaign-table .campaign-progress { margin: 4px 0 14px; font: italic 400 17px 'IM Fell English', Georgia, serif; color: var(--paper-muted); }
+
+.campaign-briefing {
+  position: relative; display: flex; flex-direction: column; margin-top: 6px;
+  padding: 18px 18px 14px; color: var(--ink);
+  background: #f3ead6 linear-gradient(180deg, rgba(255, 255, 255, .28), rgba(255, 255, 255, 0) 30%, rgba(196, 166, 118, .18));
+  box-shadow: 0 16px 30px rgba(0, 0, 0, .55), 0 1px 2px rgba(0, 0, 0, .4); transform: rotate(-.4deg);
+}
+.campaign-briefing::before { /* the brass pin */
+  content: ''; position: absolute; left: 50%; top: -6px; width: 13px; height: 13px; margin-left: -6px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #f0d79a, #b08a4a 55%, #6d5428); box-shadow: 0 3px 4px rgba(0, 0, 0, .5);
+}
+#match-setup.campaign-table .briefing-act { margin: 0; font: 600 11px/1.3 'Source Sans 3', system-ui, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--pencil); }
+#match-setup.campaign-table .campaign-briefing h2 { margin: 6px 0 4px; font: 400 28px/1.05 'IM Fell English SC', Georgia, serif; color: var(--ink); }
+#match-setup.campaign-table .briefing-text { margin: 6px 0; font: 400 15px/1.5 'Source Sans 3', system-ui, sans-serif; color: #29343b; }
+#match-setup.campaign-table .briefing-stars { margin: 0 0 8px; font: italic 400 14px 'IM Fell English', Georgia, serif; color: var(--pencil); }
+#match-setup.campaign-table .campaign-briefing label { margin-top: 6px; font: 600 11px/1 'Source Sans 3', system-ui, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--pencil); }
+#match-setup.campaign-table .campaign-briefing select { min-height: 44px; margin-top: 6px; background: #fbf5e7; border: 1px solid #b9a988; border-radius: 3px; color: var(--ink); }
+#match-setup.campaign-table .campaign-start {
+  min-height: 48px; margin-top: 14px; border: 0; border-radius: 3px; color: #f8ead8;
+  background: linear-gradient(180deg, #b0402f, #8e2a22); box-shadow: 0 3px 0 #5e1a14, 0 6px 12px rgba(0, 0, 0, .3);
+  font: 400 20px/1 'IM Fell English SC', Georgia, serif; letter-spacing: .06em; transition: transform 120ms, box-shadow 120ms;
+}
+#match-setup.campaign-table .campaign-start:hover { background: linear-gradient(180deg, #bd4a38, #9a3027); }
+#match-setup.campaign-table .campaign-start:active { transform: translateY(2px); box-shadow: 0 1px 0 #5e1a14, 0 3px 8px rgba(0, 0, 0, .3); }
+#match-setup.campaign-table .campaign-start:disabled { opacity: .5; }
+
+/* The seals: buttons that follow their places on the paper (left/top set every frame; --seal is their size on screen). */
+.campaign-seals { position: absolute; inset: 0; z-index: 2; pointer-events: none; transition: opacity 300ms ease; }
+.campaign-seals:not(.placed) { visibility: hidden; }
+#match-setup.campaign-table.leaving .campaign-seals { opacity: 0; }
+#match-setup.campaign-table .mission-node {
+  position: absolute; left: 0; top: 0; width: var(--seal, 40px); height: var(--seal, 40px); transform: translate(-50%, -50%);
+  min-width: 0; min-height: 0; padding: 0; pointer-events: auto;
+  border-radius: 50%; border: 0; background: none; color: var(--ink);
+  font: 400 calc(var(--seal, 40px) * .44)/1 'IM Fell English SC', Georgia, serif;
+  transition: transform 160ms cubic-bezier(.2, .8, .2, 1), filter 160ms;
+}
+/* Pressed onto the paper one after another as the camera arrives. */
+#match-setup.campaign-table.arriving .mission-node { animation: seal-stamp 420ms cubic-bezier(.2, .9, .3, 1.2) both; animation-delay: calc(700ms + var(--stamp-delay, 0ms)); }
+@keyframes seal-stamp { from { transform: translate(-50%, -50%) scale(1.7); opacity: 0; } to { transform: translate(-50%, -50%) scale(1); opacity: 1; } }
+#match-setup.campaign-table .mission-node:hover { background: none; transform: translate(-50%, -50%) scale(1.08); }
+/* Won: a red wax seal, its edge pressed uneven, the number stamped in. */
+#match-setup.campaign-table .mission-node[data-state="completed"] {
+  color: #f1d2c0; text-shadow: 0 -1px 0 rgba(0, 0, 0, .45), 0 1px 0 rgba(255, 190, 170, .25);
+  background: radial-gradient(circle at 36% 30%, #c4544a 0%, #a83a30 34%, #8e2a22 62%, #6f1d17 100%);
+  border-radius: 47% 53% 50% 50% / 52% 46% 54% 48%;
+  box-shadow: 0 2px 3px rgba(40, 8, 4, .55), inset 0 0 0 3px rgba(111, 29, 23, .55), inset 0 0 0 4px rgba(214, 112, 96, .25);
+}
+/* To play: an ink ring that breathes. */
+#match-setup.campaign-table .mission-node[data-state="available"] {
+  background: rgba(243, 234, 214, .92); border: 2.5px solid var(--ink); color: var(--ink);
+  box-shadow: 0 0 0 2px rgba(243, 234, 214, .9), 0 2px 5px rgba(0, 0, 0, .25);
+}
+#match-setup.campaign-table .mission-node[data-state="available"]::after {
+  content: ''; position: absolute; inset: -7px; border-radius: 50%; border: 1.5px solid #8e2a22; pointer-events: none;
+  animation: seal-breathe 2.4s ease-in-out infinite;
+}
+@keyframes seal-breathe { 0%, 100% { transform: scale(.94); opacity: .85; } 50% { transform: scale(1.12); opacity: .25; } }
+/* Locked: a faint pencilled ring. */
+#match-setup.campaign-table .mission-node[data-state="locked"] {
+  background: rgba(243, 234, 214, .55); border: 1.2px dashed rgba(108, 103, 92, .7); color: rgba(108, 103, 92, .85);
+}
+#match-setup.campaign-table .mission-node[aria-current="true"]::after {
+  content: ''; position: absolute; inset: -6px; border-radius: 50%; border: 2px solid var(--gold);
+  box-shadow: 0 0 10px rgba(232, 194, 122, .7); animation: none; opacity: 1; transform: none;
+}
+#match-setup.campaign-table .mission-node:focus-visible { outline: 2px solid var(--gold); outline-offset: 5px; }
+/* Touch: a 44 x 44 px target round each seal (the drawn seal stays its map size).
+   Neighbouring targets can overlap; campaign-dom.ts gives a tap to the nearest seal. */
+@media (pointer: coarse) {
+  #match-setup.campaign-table .mission-node::before {
+    content: ''; position: absolute; left: 50%; top: 50%;
+    width: max(44px, 100%); height: max(44px, 100%); transform: translate(-50%, -50%);
+  }
+}
+
+/* Short landscape phones: a tighter column. */
+@media (orientation: landscape) and (max-height: 520px) {
+  #match-setup.campaign-table .campaign-title { font-size: 30px; }
+  #match-setup.campaign-table .campaign-progress { margin-bottom: 8px; font-size: 14px; }
+  .campaign-briefing { padding: 12px 12px 10px; }
+  #match-setup.campaign-table .campaign-briefing h2 { font-size: 22px; }
+  #match-setup.campaign-table .briefing-text { font-size: 13px; }
+  #match-setup.campaign-table .briefing-stars { font-size: 12px; }
+  #match-setup.campaign-table .campaign-start { margin: 10px 0 4px; }
+  /* Difficulty and Start stay above the fold; the briefing's text and cast follow them. */
+  #match-setup.campaign-table .campaign-header { order: 0; }
+  #match-setup.campaign-table .campaign-briefing .briefing-text,
+  #match-setup.campaign-table .campaign-briefing .briefing-stars,
+  #match-setup.campaign-table .campaign-briefing .briefing-cast { order: 1; }
+}
+
+/* Narrow portrait: the column is a sheet across the bottom half; campaign-dom.ts frames the map above it. */
+@media (orientation: portrait) and (max-width: 700px) {
+  #match-setup.campaign-table .campaign-briefing .campaign-start { position: static; }
+  #match-setup.campaign-table .campaign-column {
+    position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 50%;
+    background: linear-gradient(180deg, rgba(16, 9, 4, .55), rgba(16, 9, 4, .94) 22%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #match-setup.campaign-table .mission-node, #match-setup.campaign-table .mission-node[data-state="available"]::after,
+  #match-setup.campaign-table.arriving .campaign-column { animation: none; }
+}

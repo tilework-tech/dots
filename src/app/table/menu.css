@@ -1,0 +1,225 @@
+/* The main menu over the table (menu-dom.ts). Palette and type: design/launch-presentation/brief.md. */
+#match-setup.table-menu {
+  --paper: #f3ead6; --paper-muted: #c9b99a; --ink: #26313b; --gold: #e8c27a; --wax: #8e2a22;
+  overflow: hidden; background: #1a100a; color: var(--paper);
+  font: 16px/1.45 'Source Sans 3', system-ui, sans-serif;
+}
+
+/* The stage (shared with the campaign intro). */
+.table-stage {
+  position: absolute; inset: 0; overflow: hidden;
+  background: radial-gradient(ellipse at 40% 35%, rgba(150, 96, 52, .35), transparent 60%), var(--wood, none) center / cover, #2a1a10;
+}
+.table-stage .table-3d { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity 650ms ease; }
+.table-stage .table-3d.ready { opacity: 1; }
+.table-flat { position: absolute; inset: 0; animation: sheet-in 500ms ease both; }
+.table-flat > canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+/* The sheet in sheet units, moved by the camera with a CSS transform (flat.ts). */
+.table-plane { position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform; pointer-events: none; }
+.table-plane canvas { display: block; }
+.table-vignette {
+  position: absolute; inset: 0; z-index: 2; pointer-events: none;
+  background: radial-gradient(ellipse 75% 85% at 62% 48%, transparent 50%, rgba(8, 4, 2, .62) 100%);
+}
+@keyframes sheet-in { from { opacity: 0; } to { opacity: 1; } }
+
+/* The stamp sits in the title line on both the war table and the campaign map. */
+.campaign-beta {
+  display: inline-block; vertical-align: middle; transform: translateY(-10%) rotate(-6deg);
+  padding: .08em .24em 0; border: 2px solid; border-radius: 6% 3% 8% 4%;
+  color: var(--gold); font: 700 .7em/1 'Kalam', cursive; letter-spacing: .02em;
+}
+
+/* The column. */
+#match-setup.table-menu .menu-column {
+  position: relative; z-index: 3; box-sizing: border-box;
+  width: clamp(280px, 33vw, 440px); height: 100%; overflow-y: auto; overscroll-behavior: contain;
+  display: flex; flex-direction: column; justify-content: safe center;
+  padding: max(28px, env(safe-area-inset-top)) 40px max(28px, env(safe-area-inset-bottom)) max(40px, env(safe-area-inset-left));
+  background: linear-gradient(90deg, rgba(16, 9, 4, .94) 0%, rgba(16, 9, 4, .86) 72%, rgba(16, 9, 4, 0) 100%);
+  transition: opacity 420ms ease, transform 420ms ease;
+}
+/* Leaving fades the column out within the 300 ms before the table is handed to the next screen. */
+#match-setup.table-menu.leaving .menu-column { opacity: 0; transform: translateX(-18px); pointer-events: none; transition-duration: 260ms; }
+/* Start keeps the table until the landing, so the dark column can go more gently (no single frame jumps). */
+#match-setup.table-menu.leaving.starting .menu-column { transition-duration: 380ms; }
+#match-setup.table-menu h1 {
+  margin: 0; font: 400 clamp(56px, 7.4vw, 104px)/0.9 'IM Fell English SC', Georgia, serif; letter-spacing: .06em;
+  color: var(--paper); text-shadow: 0 2px 0 rgba(0, 0, 0, .45), 0 0 28px rgba(255, 210, 150, .12);
+}
+#match-setup.table-menu .menu-title { margin-bottom: 30px; }
+#match-setup.table-menu p { color: var(--paper-muted); font-size: 15px; }
+#match-setup.table-menu [data-screen="online"] .menu-copy { text-wrap: balance; }
+#match-setup.table-menu :focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+
+.menu-screen { animation: screen-in 320ms ease both; }
+@keyframes screen-in { from { opacity: 0; transform: translateX(-10px); } to { opacity: 1; transform: none; } }
+
+#match-setup.table-menu .menu-entry {
+  display: block; position: relative; width: 100%; min-height: 44px; margin: 0; padding: 10px 0 12px;
+  border: 0; border-radius: 0; background: none; color: var(--paper); text-align: left;
+  transition: transform 160ms ease, color 160ms ease;
+}
+#match-setup.table-menu .menu-entry:hover { background: none; transform: translateX(5px); }
+#match-setup.table-menu .menu-entry:active { transform: translateX(3px) scale(.985); color: var(--gold); }
+#match-setup.table-menu .menu-entry-name { display: block; font: 400 clamp(28px, 2.9vw, 40px)/1.05 'IM Fell English SC', Georgia, serif; letter-spacing: .03em; }
+#match-setup.table-menu .menu-entry::after {
+  content: ''; position: absolute; left: 0; bottom: 4px; width: 62%; height: 2px; border-radius: 2px;
+  background: linear-gradient(90deg, var(--gold), rgba(232, 194, 122, 0)); transform: scaleX(0); transform-origin: left; transition: transform 220ms ease;
+}
+#match-setup.table-menu .menu-entry:hover::after, #match-setup.table-menu .menu-entry:focus::after { transform: scaleX(1); }
+#match-setup.table-menu .menu-entry:focus-visible { outline: none; }
+#match-setup.table-menu .menu-entry:focus .menu-entry-name { color: var(--gold); }
+#match-setup.table-menu .menu-minor { display: flex; gap: 24px; margin-top: 16px; }
+#match-setup.table-menu .menu-entry.minor { width: auto; font: 600 14px 'Source Sans 3', system-ui, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--paper-muted); }
+#match-setup.table-menu .menu-entry.minor[aria-expanded="true"] { color: var(--gold); }
+
+/* The links share the scrolling column so even short windows keep every target reachable. */
+.menu-links:not([hidden]) { display: flex; flex: none; margin: auto 0 0 -10px; }
+.menu-links a { display: grid; place-items: center; width: 44px; height: 44px; opacity: .72; }
+.menu-links img { width: 24px; height: 24px; object-fit: contain; filter: grayscale(1) sepia(.32); }
+.menu-links a:is(:hover, :focus-visible, :active) { opacity: 1; }
+.menu-links a:active { transform: scale(.92); }
+@media (min-height: 521px) {
+  .menu-column:has(.menu-links:not([hidden])) .menu-title { margin-top: auto; }
+}
+@media (orientation: portrait) and (pointer: coarse) {
+  body:has(#rotate-overlay) .menu-links { visibility: hidden; }
+}
+
+#match-setup.table-menu .menu-panel {
+  margin-top: 12px; padding: 14px 18px; max-height: 42vh; overflow-y: auto; border-radius: 2px;
+  background: var(--paper); color: var(--ink); box-shadow: 0 8px 24px rgba(0, 0, 0, .45); animation: screen-in 240ms ease both;
+}
+#match-setup.table-menu .menu-panel p { color: #3b464d; font-size: 14px; }
+#match-setup.table-menu .menu-panel summary { display: none; }
+#match-setup.table-menu .menu-panel[data-panel="guide"] { max-height: 50vh; }
+#match-setup.table-menu .controls-guide { max-width: none; border: 0; padding: 0; }
+#match-setup.table-menu .guide-lines { margin: 0; padding: 0; list-style: none; font-size: 14px; line-height: 1.35; color: #3b464d; }
+#match-setup.table-menu .guide-lines li + li { margin-top: 6px; }
+#match-setup.table-menu .guide-lines b { color: var(--ink); }
+#match-setup.table-menu label.menu-toggle { display: flex; align-items: center; gap: 12px; min-height: 44px; margin: 0; font-weight: 600; }
+#match-setup.table-menu .menu-toggle input { min-height: 0; width: 22px; height: 22px; accent-color: var(--wax); }
+
+/* Play vs AI and Multiplayer. */
+#match-setup.table-menu h2 { margin: 4px 0 12px; font: 400 34px/1.1 'IM Fell English SC', Georgia, serif; letter-spacing: .03em; }
+#match-setup.table-menu .menu-back {
+  min-height: 44px; padding: 8px 0; border: 0; background: none; color: var(--paper-muted);
+  font: 600 14px 'Source Sans 3', system-ui, sans-serif; letter-spacing: .1em; text-transform: uppercase;
+}
+#match-setup.table-menu .menu-back::before { content: '\2190\00a0'; }
+#match-setup.table-menu .menu-back:hover { background: none; color: var(--gold); }
+.mode-list { display: grid; grid-template-columns: 1fr; gap: 0; }
+#match-setup.table-menu label.mode-option { position: relative; display: flex; align-items: center; min-height: 40px; margin: 0; padding-left: 22px; cursor: pointer; }
+.mode-option input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.mode-option span { font: 400 23px/1.1 'IM Fell English SC', Georgia, serif; color: var(--paper-muted); transition: color 160ms ease, transform 160ms ease; }
+.mode-option::before {
+  content: ''; position: absolute; left: 2px; top: 50%; width: 8px; height: 8px; margin-top: -4px; border-radius: 50%;
+  border: 1.5px solid var(--paper-muted); transition: background 160ms ease, transform 160ms ease;
+}
+.mode-option:hover span { color: var(--paper); transform: translateX(3px); }
+.mode-option:has(input:checked) span { color: var(--paper); }
+.mode-option:has(input:checked)::before { background: var(--gold); border-color: var(--gold); transform: scale(1.25); }
+.mode-option:has(input:focus-visible) span { outline: 2px solid var(--gold); outline-offset: 3px; }
+.menu-fields { display: grid; grid-template-columns: 1fr 1.4fr; gap: 12px; }
+/* Play vs AI: difficulty and reinforcements side by side, the map (long names) across under them. */
+/* Every setting has its own cell: two short pickers a row, the map and its seed across. */
+.menu-fields > * { min-width: 0; }
+[data-screen="solo"] .menu-fields { grid-template-columns: 1fr 1fr; grid-template-areas: "difficulty reinforcements" "map map" "seed seed" "fog villages" "error error" "start start"; row-gap: 2px; }
+[data-screen="online"] .menu-fields { grid-template-columns: 1fr 1fr; grid-template-areas: "difficulty reinforcements" "map map" "seed seed" "fog villages"; row-gap: 2px; margin-top: 6px; }
+.menu-fields .fog-field { grid-area: fog; }
+.menu-fields .villages-field { grid-area: villages; }
+.menu-fields .seed-row { grid-area: seed; }
+.menu-fields .difficulty-field { grid-area: difficulty; }
+.menu-fields .reinforcements-field { grid-area: reinforcements; }
+.menu-fields .map-field { grid-area: map; }
+.menu-fields:has(.size-field:not([hidden])) .map-field { grid-column: 1; }
+.menu-fields .size-field { grid-area: map; grid-column: 2; }
+#match-setup .size-field[hidden] { display: none; }
+[data-screen="solo"] .menu-fields .setup-error { grid-area: error; margin: 0; }
+[data-screen="solo"] .menu-fields .setup-error:empty { display: none; }
+[data-screen="solo"] .menu-fields .launch { grid-area: start; }
+#match-setup.table-menu .menu-fields select, #match-setup.table-menu .menu-fields input { display: block; width: 100%; box-sizing: border-box; }
+/* Start stays on screen while the settings scroll under it. */
+#match-setup.table-menu .launch { position: sticky; bottom: max(10px, env(safe-area-inset-bottom)); z-index: 1; }
+/* A random map's seed: the number with its re-roll beside it. */
+#match-setup.table-menu .seed-row:not([hidden]) { display: flex; align-items: flex-end; gap: 6px; }
+#match-setup.table-menu .seed-row .seed-field { flex: 1; min-width: 0; }
+#match-setup.table-menu .seed-row input { width: 100%; box-sizing: border-box; font-variant-numeric: tabular-nums; }
+#match-setup.table-menu .seed-row input[aria-invalid="true"] { border-color: #c0503f; }
+#match-setup.table-menu .reroll {
+  min-height: 34px; padding: 0 10px; border: 1px solid rgba(232, 194, 122, .35); border-radius: 3px; color: var(--paper);
+  background: rgba(243, 234, 214, .07); font: 600 12px 'Source Sans 3', system-ui, sans-serif; letter-spacing: .1em; text-transform: uppercase; cursor: pointer;
+}
+#match-setup.table-menu .reroll:hover { border-color: var(--gold); }
+#match-setup.table-menu .menu-fields label { margin: 6px 0 0; font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--paper-muted); }
+#match-setup.table-menu select, #match-setup.table-menu input:not([type]), #match-setup.table-menu input[type="text"], #match-setup.table-menu .join-room input {
+  margin-top: 4px; background: rgba(243, 234, 214, .07); color: var(--paper); border: 1px solid rgba(232, 194, 122, .35); border-radius: 3px;
+  font: 16px 'Source Sans 3', system-ui, sans-serif; text-transform: none; letter-spacing: 0;
+}
+#match-setup.table-menu .join-room input { text-transform: uppercase; }
+#match-setup.table-menu select option { color: var(--ink); background: var(--paper); }
+#match-setup.table-menu .launch {
+  margin: 14px 0 6px; min-height: 50px; border: 1px solid #5e1a14; border-radius: 3px; color: var(--paper);
+  background: linear-gradient(180deg, #a8392e, var(--wax)); box-shadow: inset 0 1px 0 rgba(255, 220, 190, .25), 0 4px 12px rgba(0, 0, 0, .4);
+  font: 400 26px/1 'IM Fell English SC', Georgia, serif; letter-spacing: .05em;
+}
+#match-setup.table-menu .launch:hover { background: linear-gradient(180deg, #b8463a, #9b3027); }
+#match-setup.table-menu .launch:active { transform: translateY(1px); box-shadow: inset 0 2px 4px rgba(0, 0, 0, .35); }
+#match-setup.table-menu .join-room label { margin: 18px 0 4px; font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--paper-muted); }
+#match-setup.table-menu .join-room button { white-space: nowrap; margin-top: 4px; background: rgba(243, 234, 214, .12); color: var(--paper); border-color: rgba(232, 194, 122, .5); font-weight: 600; }
+#match-setup.table-menu .setup-error { color: #f0a090; }
+
+/* Settings screens on shorter desktops: the screen's own heading stands for the title so everything fits. */
+@media (max-height: 1000px) {
+  #match-setup.table-menu:not([data-menu-screen="home"]) .menu-title { display: none; }
+}
+
+/* Short landscape phones: everything tighter, the mode list in two columns. */
+@media (orientation: landscape) and (max-height: 520px) {
+  /* Solid behind the settings so the table's place names never show through; only a short edge fades. */
+  #match-setup.table-menu .menu-column {
+    width: clamp(300px, 46vw, 420px); padding: max(10px, env(safe-area-inset-top)) 36px 0 max(20px, env(safe-area-inset-left)); justify-content: flex-start;
+    background: linear-gradient(90deg, rgba(16, 9, 4, .96) 0, rgba(16, 9, 4, .96) calc(100% - 26px), rgba(16, 9, 4, 0) 100%);
+  }
+  .menu-links:not([hidden]) { margin-bottom: max(6px, env(safe-area-inset-bottom)); }
+  #match-setup.table-menu h1 { font-size: 46px; }
+  #match-setup.table-menu .menu-title { margin-bottom: 12px; }
+  #match-setup.table-menu .menu-entry { padding: 5px 0 7px; }
+  #match-setup.table-menu .menu-entry-name { font-size: 27px; }
+  #match-setup.table-menu .menu-minor { margin-top: 6px; }
+  #match-setup.table-menu h2 { font-size: 24px; margin: 0 0 2px; }
+  #match-setup.table-menu .menu-back { min-height: 40px; padding: 4px 0; }
+  #match-setup.table-menu:not([data-menu-screen="home"]) .menu-title { display: none; }
+  .mode-list { grid-template-columns: 1fr 1fr; column-gap: 6px; }
+  #match-setup.table-menu label.mode-option { min-height: 44px; padding-left: 14px; }
+  .mode-option span { font-size: 15px; white-space: nowrap; }
+  .menu-fields { column-gap: 10px; }
+  #match-setup.table-menu .menu-fields label { margin-top: 4px; font-size: 11px; letter-spacing: .06em; white-space: nowrap; }
+  #match-setup.table-menu .menu-fields select, #match-setup.table-menu .menu-fields input { min-height: 44px; padding: 6px 8px; font-size: 15px; }
+  #match-setup.table-menu .reroll { min-height: 44px; }
+  #match-setup.table-menu .launch { margin: 8px 0 10px; min-height: 46px; font-size: 22px; }
+  /* The pinned Start sits on a band of the column's own colour, so settings scrolling under it never peek out. */
+  #match-setup.table-menu .launch { box-shadow: inset 0 1px 0 rgba(255, 220, 190, .25), 0 0 0 10px #110a05; }
+  /* Keep the room settings and Join controls reachable in the same scrolling column. */
+  #match-setup.table-menu .launch.online { position: static; }
+  #match-setup.table-menu .join-room label { margin-top: 10px; }
+  #match-setup.table-menu .menu-copy { margin: 0 0 4px; font-size: 14px; line-height: 1.35; }
+  #match-setup.table-menu .menu-panel { max-height: 58vh; }
+  /* Each panel is a card over the table beside the column, so it never scrolls. */
+  /* No transform is kept on the home screen once it has come in, so the card is placed against the viewport. */
+  #match-setup.table-menu .menu-screen[data-screen="home"] { animation-fill-mode: backwards; }
+  #match-setup.table-menu .menu-panel[data-panel] {
+    position: fixed; z-index: 4; left: calc(clamp(300px, 46vw, 420px) + 12px); width: min(440px, calc(100vw - clamp(300px, 46vw, 420px) - max(28px, env(safe-area-inset-right)))); box-sizing: border-box;
+    top: 50vh; transform: translateY(-50%); animation: none; max-height: calc(100dvh - 16px); overflow-y: auto; margin: auto 0; padding: 12px 16px;
+  }
+}
+/* Narrow portrait: the column over the whole table. */
+@media (orientation: portrait) and (max-width: 700px) {
+  .menu-links:not([hidden]) { margin-top: 20px; }
+  #match-setup.table-menu .menu-column { width: 100%; background: linear-gradient(180deg, rgba(16, 9, 4, .55), #100904 22%); justify-content: safe flex-end; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .menu-screen, .table-flat, #match-setup.table-menu .menu-panel { animation: none; }
+  #match-setup.table-menu .menu-entry, #match-setup.table-menu .menu-entry::after, .mode-option span { transition: none; }
+}

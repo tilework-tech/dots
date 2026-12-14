@@ -1,0 +1,188 @@
+/* The score chip, idle troops and the menu float over the battlefield on every screen. */
+#hud .hud-topbar {
+  left: 50%;
+  right: auto;
+  top: calc(4px + var(--game-safe-top));
+  transform: translateX(-50%);
+  gap: 10px;
+  padding: 3px 12px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(244, 240, 230, 0.6);
+  white-space: nowrap;
+}
+@media not (pointer: coarse) {
+  #hud .hud-panel .fx-shake {
+    display: none;
+  }
+}
+#hud .hud-spacer {
+  flex: 0 0 0;
+}
+#hud .hud-track,
+#hud .hud-count-wrap .hud-label,
+#hud .hud-clock .hud-ico,
+#hud .hud-clock-label {
+  display: none;
+}
+#hud .hud-count {
+  font-size: 15px;
+}
+#hud .hud-time {
+  font-size: 16px;
+}
+#hud .hud-chip {
+  height: 18px;
+  padding: 0 6px;
+}
+/* The race folds into the chip: a short fill under no label, the rate in small type, and
+   only who wins first and when beside the clock. */
+#hud .hud-race {
+  gap: 4px;
+}
+#hud .hud-race .hud-ico,
+#hud .hud-race-target {
+  display: none;
+}
+#hud .hud-race-bar {
+  width: 30px;
+  height: 5px;
+}
+#hud .hud-race-rate {
+  font-size: 9px;
+}
+#hud .hud-race-head {
+  min-width: 0;
+}
+#hud .hud-eta {
+  font-size: 11px;
+}
+
+/* Gathered into the menu panel when it opens; hidden until then. */
+#hud .hud-topbar .hud-menu,
+#hud .hud-topbar .hud-fullscreen,
+#hud > .fx-controls {
+  display: none;
+}
+
+#hud .hud-more:not([hidden]),
+#hud .hud-idle:not([hidden]) {
+  display: inline-flex;
+  position: absolute;
+  top: calc(4px + var(--game-safe-top));
+  right: calc(8px + var(--game-safe-right));
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(244, 240, 230, 0.6);
+}
+#hud .hud-idle:not([hidden]) {
+  top: auto;
+  bottom: calc(14px + var(--game-safe-bottom));
+  right: calc(16px + var(--game-safe-right));
+  width: 44px;
+  height: 44px;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  font-size: 16px;
+  letter-spacing: normal;
+  color: #254d85;
+}
+#hud .hud-idle .hud-ico {
+  width: 28px;
+  height: 28px;
+}
+#hud .hud-idle span:empty,
+#hud .hud-idle span:not(:empty) + svg {
+  display: none;
+}
+#hud .hud-idle:has(span:not(:empty)) {
+  background: #254d85;
+  color: var(--paper);
+}
+#hud .hud-more[aria-expanded="true"] {
+  background: rgba(244, 240, 230, 0.92);
+}
+#hud .hud-panel:not([hidden]) {
+  position: absolute;
+  top: calc(50px + var(--game-safe-top));
+  max-width: calc(100% - 16px - var(--game-safe-left) - var(--game-safe-right));
+  box-sizing: border-box;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  right: calc(8px + var(--game-safe-right));
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  background: var(--scrim);
+  pointer-events: auto;
+}
+#hud .hud-panel .fx-controls {
+  position: static;
+  display: flex;
+  gap: 8px;
+}
+
+/* The under-bar and the landscape rail start under the slimmer chip. */
+#hud .hud-underbar {
+  top: calc(40px + var(--game-safe-top));
+}
+/* Keep both scores clear of the menu on narrow phones, even as the tallies grow. */
+@media (orientation: portrait) and (max-width: 520px) {
+  #hud .hud-topbar:has(.hud-race) {
+    left: calc(50% - 24px);
+    width: max-content;
+    gap: 5px;
+    padding-inline: 8px;
+  }
+  #hud .hud-topbar:has(.hud-race) :is(.hud-unit, .hud-clock) {
+    flex-direction: column;
+    gap: 2px;
+  }
+  #hud .hud-topbar:has(.hud-race) + .hud-underbar {
+    top: calc(56px + var(--game-safe-top));
+  }
+  #hud .hud-unit:has(.hud-race) .hud-readout {
+    order: -1;
+  }
+  #hud .hud-eta {
+    max-width: 8em;
+    white-space: normal;
+    text-align: center;
+  }
+}
+
+/* Leave room for the menu above the speaker and keep both controls off the portrait. */
+@media (orientation: portrait) {
+  #hud:has(.dialogue) .hud-underbar {
+    top: calc(58px + var(--game-safe-top));
+  }
+  #hud .campaign-speed,
+  #hud .dialogue-toggle {
+    top: auto;
+    bottom: calc(10px + var(--game-safe-bottom, 0px));
+  }
+  #hud .dialogue-toggle {
+    left: calc(var(--game-safe-left, 0px) + 88px);
+  }
+}
+
+#hud.hud-paused :is(.hud-notice, .dialogue-prompt) {
+  animation-play-state: paused;
+}
+@media (max-width: 440px) {
+  #hud .hud-panel .hud-btn:not(.hud-icon-btn) {
+    padding-inline: 8px;
+  }
+}
+/* Leave the centred dialogue and the campaign controls clear on narrow screens. */
+@media (max-width: 1380px) and (min-height: 521px), (max-width: 680px) {
+  #hud:has(.dialogue) .hud-panel {
+    top: auto;
+    bottom: calc(66px + var(--game-safe-bottom, 0px));
+  }
+}

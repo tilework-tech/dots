@@ -1,0 +1,738 @@
+{
+  "version": 1,
+  "bounds": {
+    "width": 320,
+    "height": 200
+  },
+  "symmetry": "rot180",
+  "presentation": {
+    "id": "customs-quay",
+    "name": "Customs Quay",
+    "description": "Approach the customs hall through the alleys or circle around it along the water.",
+    "scenery": [
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 83,
+          "y": 47
+        },
+        "width": 134,
+        "height": 18
+      },
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 237,
+          "y": 153
+        },
+        "width": 134,
+        "height": 18
+      },
+      {
+        "kind": "floor",
+        "pos": {
+          "x": 160,
+          "y": 100
+        },
+        "width": 58,
+        "height": 54
+      },
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 40,
+          "y": 100
+        },
+        "width": 30,
+        "height": 30
+      },
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 100,
+          "y": 130
+        },
+        "width": 30,
+        "height": 30
+      },
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 220,
+          "y": 70
+        },
+        "width": 30,
+        "height": 30
+      },
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 280,
+          "y": 100
+        },
+        "width": 30,
+        "height": 30
+      },
+      {
+        "kind": "label",
+        "text": "CUSTOMS QUAY",
+        "pos": {
+          "x": 160,
+          "y": 47
+        }
+      },
+      {
+        "kind": "label",
+        "text": "CUSTOMS HALL",
+        "pos": {
+          "x": 160,
+          "y": 94
+        }
+      },
+      {
+        "kind": "label",
+        "text": "NORTH BASIN",
+        "pos": {
+          "x": 83,
+          "y": 18
+        }
+      },
+      {
+        "kind": "label",
+        "text": "SOUTH BASIN",
+        "pos": {
+          "x": 237,
+          "y": 182
+        }
+      },
+      {
+        "kind": "label",
+        "text": "IMPORT YARD",
+        "pos": {
+          "x": 100,
+          "y": 142
+        }
+      },
+      {
+        "kind": "label",
+        "text": "EXPORT YARD",
+        "pos": {
+          "x": 220,
+          "y": 58
+        }
+      }
+    ]
+  },
+  "entities": [
+    {
+      "kind": "capturePoint",
+      "id": "cp-0",
+      "pos": {
+        "x": 40,
+        "y": 100
+      },
+      "radius": 11,
+      "owner": "A"
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-1",
+      "pos": {
+        "x": 100,
+        "y": 130
+      },
+      "radius": 11,
+      "owner": "A"
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-2",
+      "pos": {
+        "x": 160,
+        "y": 100
+      },
+      "radius": 11,
+      "owner": null
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-3",
+      "pos": {
+        "x": 220,
+        "y": 70
+      },
+      "radius": 11,
+      "owner": "B"
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-4",
+      "pos": {
+        "x": 280,
+        "y": 100
+      },
+      "radius": 11,
+      "owner": "B"
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-A",
+      "pos": {
+        "x": 20,
+        "y": 100.0
+      },
+      "radius": 12,
+      "side": "A"
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-B",
+      "pos": {
+        "x": 300,
+        "y": 100.0
+      },
+      "radius": 12,
+      "side": "B"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dock-basin",
+      "pos": {
+        "x": 75,
+        "y": 16
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 75,
+        "halfHeight": 16,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "water"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dock-basin-east",
+      "pos": {
+        "x": 245,
+        "y": 184
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 75,
+        "halfHeight": 16,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "water"
+    },
+    {
+      "kind": "obstacle",
+      "id": "quay-wall",
+      "pos": {
+        "x": 83,
+        "y": 34
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 67.0,
+        "halfHeight": 1.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "seawall"
+    },
+    {
+      "kind": "obstacle",
+      "id": "quay-wall-east",
+      "pos": {
+        "x": 237,
+        "y": 166
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 67.0,
+        "halfHeight": 1.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "seawall"
+    },
+    {
+      "kind": "obstacle",
+      "id": "west-pier",
+      "pos": {
+        "x": 60,
+        "y": 25
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6,
+        "halfHeight": 15,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "pier"
+    },
+    {
+      "kind": "obstacle",
+      "id": "west-pier-east",
+      "pos": {
+        "x": 260,
+        "y": 175
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6,
+        "halfHeight": 15,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "pier"
+    },
+    {
+      "kind": "obstacle",
+      "id": "east-pier",
+      "pos": {
+        "x": 111,
+        "y": 25
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6,
+        "halfHeight": 15,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "pier"
+    },
+    {
+      "kind": "obstacle",
+      "id": "east-pier-east",
+      "pos": {
+        "x": 209,
+        "y": 175
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6,
+        "halfHeight": 15,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "pier"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-hall-h-1--1",
+      "pos": {
+        "x": 141.0,
+        "y": 73.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-hall-v-1--1",
+      "pos": {
+        "x": 131.0,
+        "y": 82.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-hall-h-1-1",
+      "pos": {
+        "x": 179.0,
+        "y": 73.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-hall-v-1-1",
+      "pos": {
+        "x": 131.0,
+        "y": 118.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-hall-h1--1",
+      "pos": {
+        "x": 141.0,
+        "y": 127.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-hall-v1--1",
+      "pos": {
+        "x": 189.0,
+        "y": 82.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-hall-h1-1",
+      "pos": {
+        "x": 179.0,
+        "y": 127.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-hall-v1-1",
+      "pos": {
+        "x": 189.0,
+        "y": 118.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "bonded-warehouse",
+      "pos": {
+        "x": 99,
+        "y": 75
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 21.0,
+        "halfHeight": 13.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "bonded-warehouse-east",
+      "pos": {
+        "x": 221,
+        "y": 125
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 21.0,
+        "halfHeight": 13.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "warehouse-dock",
+      "pos": {
+        "x": 99,
+        "y": 94
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 18.0,
+        "halfHeight": 2.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "obstacle",
+      "id": "warehouse-dock-east",
+      "pos": {
+        "x": 221,
+        "y": 106
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 18.0,
+        "halfHeight": 2.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "obstacle",
+      "id": "cargo-one",
+      "pos": {
+        "x": 64,
+        "y": 132
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 5.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "cargo-one-east",
+      "pos": {
+        "x": 256,
+        "y": 68
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 5.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "cargo-two",
+      "pos": {
+        "x": 119,
+        "y": 160
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 7.0,
+        "halfHeight": 5.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "cargo-two-east",
+      "pos": {
+        "x": 201,
+        "y": 40
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 7.0,
+        "halfHeight": 5.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "cargo-three",
+      "pos": {
+        "x": 48,
+        "y": 66
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 4.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "cargo-three-east",
+      "pos": {
+        "x": 272,
+        "y": 134
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 4.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-desk",
+      "pos": {
+        "x": 148,
+        "y": 83
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 1.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-desk-east",
+      "pos": {
+        "x": 172,
+        "y": 117
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 1.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "obstacle",
+      "id": "gatehouse",
+      "pos": {
+        "x": 30,
+        "y": 155
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 9.0,
+        "halfHeight": 11.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "gatehouse-east",
+      "pos": {
+        "x": 290,
+        "y": 45
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 9.0,
+        "halfHeight": 11.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+/* On short landscape screens, stack dialogue and warnings down the left edge. */
+@media (orientation: landscape) and (max-height: 520px) {
+  #hud {
+    --phone-rail-left: calc(var(--game-safe-left) + 10px);
+    --phone-rail-width: clamp(214px, 30vw, 264px);
+  }
+  #hud .hud-underbar {
+    top: calc(52px + var(--game-safe-top));
+    left: var(--phone-rail-left);
+    right: auto;
+    width: var(--phone-rail-width);
+    align-items: stretch;
+    gap: 5px;
+    text-align: left;
+  }
+  #hud .dialogue {
+    width: 100%;
+  }
+  #hud .hud-center,
+  #hud .hud-alerts {
+    align-items: flex-start;
+  }
+  #hud .hud-alert,
+  #hud .hud-hint {
+    box-sizing: border-box;
+    max-width: 100%;
+    border-radius: 10px;
+  }
+  #hud .hud-hint {
+    align-self: flex-start;
+  }
+  #hud .hud-notices {
+    align-items: flex-start;
+  }
+  #hud .hud-notice {
+    border-radius: 10px;
+  }
+  #hud .campaign-speed {
+    top: auto;
+    left: var(--phone-rail-left);
+    bottom: 10px;
+  }
+  #hud .dialogue-toggle {
+    top: auto;
+    left: calc(var(--phone-rail-left) + 62px);
+    bottom: 10px;
+  }
+}

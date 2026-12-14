@@ -1,0 +1,861 @@
+{
+  "version": 1,
+  "bounds": {
+    "width": 320,
+    "height": 200
+  },
+  "symmetry": "rot180",
+  "presentation": {
+    "id": "union-station",
+    "name": "Union Station",
+    "description": "Cross the ticket halls to reach the concourse, or use the platforms to get behind the enemy.",
+    "scenery": [
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 48
+          },
+          {
+            "x": 320,
+            "y": 48
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 152
+          },
+          {
+            "x": 320,
+            "y": 152
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 48
+          },
+          {
+            "x": 34,
+            "y": 68
+          },
+          {
+            "x": 130,
+            "y": 68
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 320,
+            "y": 152
+          },
+          {
+            "x": 286,
+            "y": 132
+          },
+          {
+            "x": 190,
+            "y": 132
+          }
+        ]
+      },
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 160,
+          "y": 100
+        },
+        "width": 300,
+        "height": 18
+      },
+      {
+        "kind": "platform",
+        "pos": {
+          "x": 88,
+          "y": 60
+        },
+        "width": 92,
+        "height": 10
+      },
+      {
+        "kind": "platform",
+        "pos": {
+          "x": 232,
+          "y": 140
+        },
+        "width": 92,
+        "height": 10
+      },
+      {
+        "kind": "floor",
+        "pos": {
+          "x": 160,
+          "y": 100
+        },
+        "width": 66,
+        "height": 54
+      },
+      {
+        "kind": "floor",
+        "pos": {
+          "x": 100,
+          "y": 100
+        },
+        "width": 38,
+        "height": 38
+      },
+      {
+        "kind": "floor",
+        "pos": {
+          "x": 220,
+          "y": 100
+        },
+        "width": 38,
+        "height": 38
+      },
+      {
+        "kind": "label",
+        "text": "UNION STATION",
+        "pos": {
+          "x": 160,
+          "y": 12
+        }
+      },
+      {
+        "kind": "label",
+        "text": "CONCOURSE",
+        "pos": {
+          "x": 160,
+          "y": 91
+        }
+      },
+      {
+        "kind": "label",
+        "text": "TICKETS",
+        "pos": {
+          "x": 100,
+          "y": 93
+        }
+      },
+      {
+        "kind": "label",
+        "text": "TICKETS",
+        "pos": {
+          "x": 220,
+          "y": 107
+        }
+      },
+      {
+        "kind": "label",
+        "text": "PLATFORM 1",
+        "pos": {
+          "x": 88,
+          "y": 60
+        }
+      },
+      {
+        "kind": "label",
+        "text": "PLATFORM 2",
+        "pos": {
+          "x": 232,
+          "y": 140
+        }
+      }
+    ]
+  },
+  "entities": [
+    {
+      "kind": "capturePoint",
+      "id": "cp-0",
+      "pos": {
+        "x": 40,
+        "y": 100
+      },
+      "radius": 11,
+      "owner": "A"
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-1",
+      "pos": {
+        "x": 100,
+        "y": 100
+      },
+      "radius": 11,
+      "owner": "A"
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-2",
+      "pos": {
+        "x": 160,
+        "y": 100
+      },
+      "radius": 11,
+      "owner": null
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-3",
+      "pos": {
+        "x": 220,
+        "y": 100
+      },
+      "radius": 11,
+      "owner": "B"
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-4",
+      "pos": {
+        "x": 280,
+        "y": 100
+      },
+      "radius": 11,
+      "owner": "B"
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-A",
+      "pos": {
+        "x": 20,
+        "y": 100.0
+      },
+      "radius": 12,
+      "side": "A"
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-B",
+      "pos": {
+        "x": 300,
+        "y": 100.0
+      },
+      "radius": 12,
+      "side": "B"
+    },
+    {
+      "kind": "obstacle",
+      "id": "concourse-h-1--1",
+      "pos": {
+        "x": 139.0,
+        "y": 73.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 12.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "concourse-v-1--1",
+      "pos": {
+        "x": 127.0,
+        "y": 82.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "concourse-h-1-1",
+      "pos": {
+        "x": 181.0,
+        "y": 73.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 12.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "concourse-v-1-1",
+      "pos": {
+        "x": 127.0,
+        "y": 118.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "concourse-h1--1",
+      "pos": {
+        "x": 139.0,
+        "y": 127.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 12.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "concourse-v1--1",
+      "pos": {
+        "x": 193.0,
+        "y": 82.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "concourse-h1-1",
+      "pos": {
+        "x": 181.0,
+        "y": 127.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 12.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "concourse-v1-1",
+      "pos": {
+        "x": 193.0,
+        "y": 118.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "ticket-hall-h-1--1",
+      "pos": {
+        "x": 86.0,
+        "y": 81.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "ticket-hall-v-1--1",
+      "pos": {
+        "x": 81.0,
+        "y": 86.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 5.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "ticket-hall-h1-1",
+      "pos": {
+        "x": 114.0,
+        "y": 119.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "ticket-hall-v1-1",
+      "pos": {
+        "x": 119.0,
+        "y": 114.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 5.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "ticket-hall-east-h-1--1",
+      "pos": {
+        "x": 206.0,
+        "y": 81.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "ticket-hall-east-v-1--1",
+      "pos": {
+        "x": 201.0,
+        "y": 86.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 5.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "ticket-hall-east-h1-1",
+      "pos": {
+        "x": 234.0,
+        "y": 119.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "ticket-hall-east-v1-1",
+      "pos": {
+        "x": 239.0,
+        "y": 114.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 5.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "train-60",
+      "pos": {
+        "x": 60,
+        "y": 48
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.0,
+        "halfHeight": 3.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "train-60-east",
+      "pos": {
+        "x": 260,
+        "y": 152
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.0,
+        "halfHeight": 3.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "train-84",
+      "pos": {
+        "x": 84,
+        "y": 48
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.0,
+        "halfHeight": 3.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "train-84-east",
+      "pos": {
+        "x": 236,
+        "y": 152
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.0,
+        "halfHeight": 3.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "train-108",
+      "pos": {
+        "x": 108,
+        "y": 48
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.0,
+        "halfHeight": 3.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "train-108-east",
+      "pos": {
+        "x": 212,
+        "y": 152
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.0,
+        "halfHeight": 3.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "platform-kiosk",
+      "pos": {
+        "x": 80,
+        "y": 65
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 8.0,
+        "halfHeight": 2.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "obstacle",
+      "id": "platform-kiosk-east",
+      "pos": {
+        "x": 240,
+        "y": 135
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 8.0,
+        "halfHeight": 2.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "obstacle",
+      "id": "waiting-bench",
+      "pos": {
+        "x": 149,
+        "y": 82
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "obstacle",
+      "id": "waiting-bench-east",
+      "pos": {
+        "x": 171,
+        "y": 118
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "obstacle",
+      "id": "station-office",
+      "pos": {
+        "x": 60,
+        "y": 22
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 18.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "station-office-east",
+      "pos": {
+        "x": 260,
+        "y": 178
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 18.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "parcel-office",
+      "pos": {
+        "x": 133,
+        "y": 22
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 14.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "parcel-office-east",
+      "pos": {
+        "x": 187,
+        "y": 178
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 14.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "luggage",
+      "pos": {
+        "x": 115,
+        "y": 170
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 4.0,
+        "halfHeight": 4.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "luggage-east",
+      "pos": {
+        "x": 205,
+        "y": 30
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 4.0,
+        "halfHeight": 4.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "platform-bench",
+      "pos": {
+        "x": 163,
+        "y": 42
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 9.0,
+        "halfHeight": 1.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "obstacle",
+      "id": "platform-bench-east",
+      "pos": {
+        "x": 157,
+        "y": 158
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 9.0,
+        "halfHeight": 1.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    }
+  ]
+}

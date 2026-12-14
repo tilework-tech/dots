@@ -1,0 +1,332 @@
+{
+  "version": 1,
+  "bounds": {
+    "width": 320,
+    "height": 200
+  },
+  "symmetry": "none",
+  "presentation": {
+    "id": "mail-run",
+    "name": "Mail Run",
+    "description": "Escort the cart from the mail depot to the terminal. Watch the platforms at the bend.",
+    "scenery": [
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 100
+          },
+          {
+            "x": 35,
+            "y": 100
+          },
+          {
+            "x": 105,
+            "y": 100
+          },
+          {
+            "x": 160,
+            "y": 70
+          },
+          {
+            "x": 235,
+            "y": 70
+          },
+          {
+            "x": 285,
+            "y": 100
+          },
+          {
+            "x": 320,
+            "y": 100
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 20
+          },
+          {
+            "x": 320,
+            "y": 20
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 180
+          },
+          {
+            "x": 320,
+            "y": 180
+          }
+        ]
+      },
+      {
+        "kind": "label",
+        "text": "MAIL DEPOT",
+        "pos": {
+          "x": 48,
+          "y": 116
+        }
+      },
+      {
+        "kind": "label",
+        "text": "STATION BEND",
+        "pos": {
+          "x": 160,
+          "y": 57
+        }
+      },
+      {
+        "kind": "label",
+        "text": "TERMINAL",
+        "pos": {
+          "x": 285,
+          "y": 116
+        }
+      }
+    ]
+  },
+  "entities": [
+    {
+      "kind": "spawnZone",
+      "id": "spawn-A",
+      "pos": {
+        "x": 22,
+        "y": 100.0
+      },
+      "radius": 12,
+      "side": "A"
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-B",
+      "pos": {
+        "x": 298,
+        "y": 100.0
+      },
+      "radius": 12,
+      "side": "B"
+    },
+    {
+      "kind": "payload",
+      "id": "cart",
+      "path": [
+        {
+          "x": 35,
+          "y": 100
+        },
+        {
+          "x": 105,
+          "y": 100
+        },
+        {
+          "x": 160,
+          "y": 70
+        },
+        {
+          "x": 235,
+          "y": 70
+        },
+        {
+          "x": 285,
+          "y": 100
+        }
+      ],
+      "side": "A",
+      "progressTicks": 4909,
+      "radius": 10,
+      "rollbackPerTick": 1,
+      "rollbackGraceTicks": 300,
+      "checkpoints": [
+        1636,
+        3273
+      ]
+    },
+    {
+      "kind": "obstacle",
+      "id": "parked-coach",
+      "pos": {
+        "x": 60,
+        "y": 20
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 14.0,
+        "halfHeight": 3.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "parked-freight",
+      "pos": {
+        "x": 105,
+        "y": 180
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 14.0,
+        "halfHeight": 3.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "sorting-depot",
+      "pos": {
+        "x": 105,
+        "y": 50
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 23.0,
+        "halfHeight": 13.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "parcel-office",
+      "pos": {
+        "x": 190,
+        "y": 130
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 25.0,
+        "halfHeight": 14.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "terminal-store",
+      "pos": {
+        "x": 260,
+        "y": 145
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 18.0,
+        "halfHeight": 12.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "platform",
+      "pos": {
+        "x": 90,
+        "y": 78
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 13.0,
+        "halfHeight": 2.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "obstacle",
+      "id": "luggage",
+      "pos": {
+        "x": 150,
+        "y": 125
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 7.0,
+        "halfHeight": 5.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "signal-office",
+      "pos": {
+        "x": 285,
+        "y": 40
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 13.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "region",
+      "id": "keep",
+      "shape": "circle",
+      "pos": {
+        "x": 298,
+        "y": 100.0
+      },
+      "radius": 19,
+      "ground": "height"
+    },
+    {
+      "kind": "region",
+      "id": "redoubt",
+      "shape": "circle",
+      "pos": {
+        "x": 235,
+        "y": 70
+      },
+      "radius": 16,
+      "ground": "cover"
+    },
+    {
+      "kind": "region",
+      "id": "ridge",
+      "shape": "circle",
+      "pos": {
+        "x": 285,
+        "y": 100
+      },
+      "radius": 14,
+      "ground": "height"
+    }
+  ]
+}

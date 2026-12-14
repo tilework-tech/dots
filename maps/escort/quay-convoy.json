@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "bounds": {
+    "width": 320,
+    "height": 200
+  },
+  "symmetry": "none",
+  "presentation": {
+    "id": "quay-convoy",
+    "name": "Quay Convoy",
+    "description": "Follow the cart around the warehouses to the export gate. Watch for enemies along the water.",
+    "scenery": [
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 70,
+          "y": 145
+        },
+        "width": 70,
+        "height": 16
+      },
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 183,
+          "y": 105
+        },
+        "width": 75,
+        "height": 16
+      },
+      {
+        "kind": "label",
+        "text": "INLAND QUAY",
+        "pos": {
+          "x": 60,
+          "y": 135
+        }
+      },
+      {
+        "kind": "label",
+        "text": "CUSTOMS BEND",
+        "pos": {
+          "x": 157,
+          "y": 94
+        }
+      },
+      {
+        "kind": "label",
+        "text": "EXPORT GATE",
+        "pos": {
+          "x": 285,
+          "y": 55
+        }
+      }
+    ]
+  },
+  "entities": [
+    {
+      "kind": "spawnZone",
+      "id": "spawn-A",
+      "pos": {
+        "x": 22,
+        "y": 145
+      },
+      "radius": 12,
+      "side": "A"
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-B",
+      "pos": {
+        "x": 298,
+        "y": 65
+      },
+      "radius": 12,
+      "side": "B"
+    },
+    {
+      "kind": "payload",
+      "id": "cart",
+      "path": [
+        {
+          "x": 35,
+          "y": 145
+        },
+        {
+          "x": 95,
+          "y": 145
+        },
+        {
+          "x": 145,
+          "y": 105
+        },
+        {
+          "x": 220,
+          "y": 105
+        },
+        {
+          "x": 285,
+          "y": 65
+        }
+      ],
+      "side": "A",
+      "progressTicks": 4909,
+      "radius": 10,
+      "rollbackPerTick": 1,
+      "rollbackGraceTicks": 300,
+      "checkpoints": [
+        1636,
+        3273
+      ]
+    },
+    {
+      "kind": "obstacle",
+      "id": "north-basin",
+      "pos": {
+        "x": 90,
+        "y": 18
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 80.0,
+        "halfHeight": 18.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "water"
+    },
+    {
+      "kind": "obstacle",
+      "id": "south-basin",
+      "pos": {
+        "x": 235,
+        "y": 182
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 75.0,
+        "halfHeight": 18.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "water"
+    },
+    {
+      "kind": "obstacle",
+      "id": "north-wall",
+      "pos": {
+        "x": 90,
+        "y": 38
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 80.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "seawall"
+    },
+    {
+      "kind": "obstacle",
+      "id": "south-wall",
+      "pos": {
+        "x": 235,
+        "y": 162
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 75.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "seawall"
+    },
+    {
+      "kind": "obstacle",
+      "id": "north-pier",
+      "pos": {
+        "x": 90,
+        "y": 32
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 14.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "pier"
+    },
+    {
+      "kind": "obstacle",
+      "id": "south-pier",
+      "pos": {
+        "x": 235,
+        "y": 168
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 14.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "pier"
+    },
+    {
+      "kind": "obstacle",
+      "id": "inland-store",
+      "pos": {
+        "x": 100,
+        "y": 80
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 16.0,
+        "halfHeight": 12.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "export-office",
+      "pos": {
+        "x": 205,
+        "y": 50
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 16.0,
+        "halfHeight": 11.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "bonded-store",
+      "pos": {
+        "x": 200,
+        "y": 145
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 16.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "gatehouse",
+      "pos": {
+        "x": 50,
+        "y": 100
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 12.0,
+        "halfHeight": 10.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "cargo-store",
+      "pos": {
+        "x": 282,
+        "y": 130
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 14.0,
+        "halfHeight": 10.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "region",
+      "id": "keep",
+      "shape": "circle",
+      "pos": {
+        "x": 298,
+        "y": 65
+      },
+      "radius": 19,
+      "ground": "height"
+    },
+    {
+      "kind": "region",
+      "id": "redoubt",
+      "shape": "circle",
+      "pos": {
+        "x": 220,
+        "y": 105
+      },
+      "radius": 16,
+      "ground": "cover"
+    },
+    {
+      "kind": "region",
+      "id": "ridge",
+      "shape": "circle",
+      "pos": {
+        "x": 285,
+        "y": 65
+      },
+      "radius": 14,
+      "ground": "height"
+    }
+  ]
+}

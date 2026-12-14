@@ -1,0 +1,410 @@
+{
+  "version": 1,
+  "bounds": {
+    "width": 220,
+    "height": 180
+  },
+  "symmetry": "rot180",
+  "presentation": {
+    "id": "dock-gate",
+    "name": "Dock Gate",
+    "description": "The hill lies between two docks. Approach it between the warehouses or along the water.",
+    "scenery": [
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 110,
+          "y": 90
+        },
+        "width": 32,
+        "height": 32
+      },
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 140,
+          "y": 58
+        },
+        "width": 125,
+        "height": 14
+      },
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 80,
+          "y": 122
+        },
+        "width": 125,
+        "height": 14
+      },
+      {
+        "kind": "label",
+        "text": "DOCK GATE",
+        "pos": {
+          "x": 110,
+          "y": 84
+        }
+      },
+      {
+        "kind": "label",
+        "text": "NORTH BASIN",
+        "pos": {
+          "x": 159,
+          "y": 23
+        }
+      },
+      {
+        "kind": "label",
+        "text": "SOUTH BASIN",
+        "pos": {
+          "x": 61,
+          "y": 157
+        }
+      },
+      {
+        "kind": "label",
+        "text": "BONDED STORE",
+        "pos": {
+          "x": 56,
+          "y": 125
+        }
+      },
+      {
+        "kind": "label",
+        "text": "BONDED STORE",
+        "pos": {
+          "x": 164,
+          "y": 55
+        }
+      }
+    ]
+  },
+  "entities": [
+    {
+      "kind": "capturePoint",
+      "id": "hill",
+      "pos": {
+        "x": 110,
+        "y": 90
+      },
+      "radius": 13,
+      "owner": null,
+      "requires": {
+        "A": [
+          "hill"
+        ],
+        "B": [
+          "hill"
+        ]
+      }
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-A",
+      "pos": {
+        "x": 20,
+        "y": 90
+      },
+      "radius": 12,
+      "side": "A"
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-B",
+      "pos": {
+        "x": 200,
+        "y": 90
+      },
+      "radius": 12,
+      "side": "B"
+    },
+    {
+      "kind": "obstacle",
+      "id": "north-basin",
+      "pos": {
+        "x": 140,
+        "y": 23
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 68.0,
+        "halfHeight": 23.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "water"
+    },
+    {
+      "kind": "obstacle",
+      "id": "north-basin-opposite",
+      "pos": {
+        "x": 80,
+        "y": 157
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 68.0,
+        "halfHeight": 23.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "water"
+    },
+    {
+      "kind": "obstacle",
+      "id": "quay-wall",
+      "pos": {
+        "x": 140,
+        "y": 48
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 68.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "seawall"
+    },
+    {
+      "kind": "obstacle",
+      "id": "quay-wall-opposite",
+      "pos": {
+        "x": 80,
+        "y": 132
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 68.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "seawall"
+    },
+    {
+      "kind": "obstacle",
+      "id": "pier",
+      "pos": {
+        "x": 93,
+        "y": 38
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 14.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "pier"
+    },
+    {
+      "kind": "obstacle",
+      "id": "pier-opposite",
+      "pos": {
+        "x": 127,
+        "y": 142
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 14.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "pier"
+    },
+    {
+      "kind": "obstacle",
+      "id": "bonded-warehouse",
+      "pos": {
+        "x": 56,
+        "y": 106
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 14.0,
+        "halfHeight": 14.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "bonded-warehouse-opposite",
+      "pos": {
+        "x": 164,
+        "y": 74
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 14.0,
+        "halfHeight": 14.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "warehouse-apron",
+      "pos": {
+        "x": 56,
+        "y": 86
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 14.0,
+        "halfHeight": 2.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "obstacle",
+      "id": "warehouse-apron-opposite",
+      "pos": {
+        "x": 164,
+        "y": 94
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 14.0,
+        "halfHeight": 2.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "obstacle",
+      "id": "cargo",
+      "pos": {
+        "x": 48,
+        "y": 54
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 4.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "cargo-opposite",
+      "pos": {
+        "x": 172,
+        "y": 126
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 4.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "gate-post",
+      "pos": {
+        "x": 94,
+        "y": 63
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 4.0,
+        "halfHeight": 3.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "gate-post-opposite",
+      "pos": {
+        "x": 126,
+        "y": 117
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 4.0,
+        "halfHeight": 3.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "outer-store",
+      "pos": {
+        "x": 28,
+        "y": 24
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 11.0,
+        "halfHeight": 8.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "outer-store-opposite",
+      "pos": {
+        "x": 192,
+        "y": 156
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 11.0,
+        "halfHeight": 8.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    }
+  ]
+}

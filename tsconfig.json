@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitReturns": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "types": ["vitest/globals"],
+    "noEmit": true
+  },
+  "include": ["src", "vitest.config.ts", "vitest.setup.ts"],
+  "//": "Browser DOM boundaries are excluded from this DOM-free config and type-checked via tsconfig.app.json instead.",
+  "exclude": ["src/app/analytics-dom.ts", "src/app/main.ts", "src/app/hud-dom.ts", "src/app/campaign-dom.ts", "src/app/terrain-art.ts", "src/app/field-art.ts", "src/app/fx-controls-dom.ts", "src/app/grab-all-dom.ts", "src/app/fullscreen-dom.ts", "src/app/campaign-speed-dom.ts", "src/app/dialogue-dom.ts", "src/app/music.ts", "src/app/audio.ts", "src/app/table"]
+}

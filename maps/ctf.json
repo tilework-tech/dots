@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "bounds": { "width": 200, "height": 100 },
+  "symmetry": "rot180",
+  "entities": [
+    { "kind": "spawnZone", "id": "spawn-A", "pos": { "x": 15, "y": 50 }, "radius": 6, "side": "A" },
+    { "kind": "spawnZone", "id": "spawn-B", "pos": { "x": 185, "y": 50 }, "radius": 6, "side": "B" },
+    { "kind": "region", "id": "base-A", "shape": "circle", "pos": { "x": 30, "y": 50 }, "radius": 12 },
+    { "kind": "region", "id": "base-B", "shape": "circle", "pos": { "x": 170, "y": 50 }, "radius": 12 },
+    { "kind": "flag", "id": "flag-A", "home": { "x": 30, "y": 50 }, "side": "A", "goalRegionId": "base-B", "radius": 3 },
+    { "kind": "flag", "id": "flag-B", "home": { "x": 170, "y": 50 }, "side": "B", "goalRegionId": "base-A", "radius": 3 }
+  ]
+}

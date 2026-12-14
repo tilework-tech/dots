@@ -1,0 +1,579 @@
+{
+  "version": 1,
+  "bounds": {
+    "width": 300,
+    "height": 200
+  },
+  "symmetry": "rot180",
+  "presentation": {
+    "id": "freight-exchange",
+    "name": "Freight Exchange",
+    "description": "Take the flag across the middle for a short trip home, or go around the warehouses.",
+    "scenery": [
+      {
+        "kind": "floor",
+        "pos": {
+          "x": 50,
+          "y": 70
+        },
+        "width": 46,
+        "height": 50
+      },
+      {
+        "kind": "floor",
+        "pos": {
+          "x": 250,
+          "y": 130
+        },
+        "width": 46,
+        "height": 50
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 25
+          },
+          {
+            "x": 300,
+            "y": 25
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 175
+          },
+          {
+            "x": 300,
+            "y": 175
+          }
+        ]
+      },
+      {
+        "kind": "label",
+        "text": "WEST DISPATCH",
+        "pos": {
+          "x": 50,
+          "y": 62
+        }
+      },
+      {
+        "kind": "label",
+        "text": "EAST DISPATCH",
+        "pos": {
+          "x": 250,
+          "y": 138
+        }
+      },
+      {
+        "kind": "label",
+        "text": "TRANSFER ALLEY",
+        "pos": {
+          "x": 150,
+          "y": 98
+        }
+      }
+    ]
+  },
+  "entities": [
+    {
+      "kind": "spawnZone",
+      "id": "spawn-A",
+      "pos": {
+        "x": 22,
+        "y": 70
+      },
+      "radius": 12,
+      "side": "A"
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-B",
+      "pos": {
+        "x": 278,
+        "y": 130
+      },
+      "radius": 12,
+      "side": "B"
+    },
+    {
+      "kind": "region",
+      "id": "base-A",
+      "shape": "circle",
+      "pos": {
+        "x": 50,
+        "y": 70
+      },
+      "radius": 12
+    },
+    {
+      "kind": "flag",
+      "id": "flag-A",
+      "side": "A",
+      "home": {
+        "x": 50,
+        "y": 70
+      },
+      "goalRegionId": "base-B",
+      "radius": 3
+    },
+    {
+      "kind": "region",
+      "id": "base-B",
+      "shape": "circle",
+      "pos": {
+        "x": 250,
+        "y": 130
+      },
+      "radius": 12
+    },
+    {
+      "kind": "flag",
+      "id": "flag-B",
+      "side": "B",
+      "home": {
+        "x": 250,
+        "y": 130
+      },
+      "goalRegionId": "base-A",
+      "radius": 3
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-vault-h--1--1",
+      "pos": {
+        "x": 32.5,
+        "y": 45.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.5,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-vault-v--1--1",
+      "pos": {
+        "x": 27.0,
+        "y": 51.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 6.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-vault-h--1-1",
+      "pos": {
+        "x": 67.5,
+        "y": 45.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.5,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-vault-v--1-1",
+      "pos": {
+        "x": 27.0,
+        "y": 88.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 6.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-vault-h-1--1",
+      "pos": {
+        "x": 32.5,
+        "y": 95.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.5,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-vault-v-1--1",
+      "pos": {
+        "x": 73.0,
+        "y": 51.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 6.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-vault-h-1-1",
+      "pos": {
+        "x": 67.5,
+        "y": 95.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.5,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-vault-v-1-1",
+      "pos": {
+        "x": 73.0,
+        "y": 88.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 6.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-vault-opposite-h--1--1",
+      "pos": {
+        "x": 232.5,
+        "y": 105.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.5,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-vault-opposite-v--1--1",
+      "pos": {
+        "x": 227.0,
+        "y": 111.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 6.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-vault-opposite-h--1-1",
+      "pos": {
+        "x": 267.5,
+        "y": 105.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.5,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-vault-opposite-v--1-1",
+      "pos": {
+        "x": 227.0,
+        "y": 148.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 6.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-vault-opposite-h-1--1",
+      "pos": {
+        "x": 232.5,
+        "y": 155.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.5,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-vault-opposite-v-1--1",
+      "pos": {
+        "x": 273.0,
+        "y": 111.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 6.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-vault-opposite-h-1-1",
+      "pos": {
+        "x": 267.5,
+        "y": 155.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.5,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-vault-opposite-v-1-1",
+      "pos": {
+        "x": 273.0,
+        "y": 148.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 6.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "wagon",
+      "pos": {
+        "x": 105,
+        "y": 25
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 14.0,
+        "halfHeight": 3.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "wagon-opposite",
+      "pos": {
+        "x": 195,
+        "y": 175
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 14.0,
+        "halfHeight": 3.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "freight-store",
+      "pos": {
+        "x": 100,
+        "y": 105
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 18.0,
+        "halfHeight": 15.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "freight-store-opposite",
+      "pos": {
+        "x": 200,
+        "y": 95
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 18.0,
+        "halfHeight": 15.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "transfer-platform",
+      "pos": {
+        "x": 150,
+        "y": 60
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 13.0,
+        "halfHeight": 2.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "obstacle",
+      "id": "transfer-platform-opposite",
+      "pos": {
+        "x": 150,
+        "y": 140
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 13.0,
+        "halfHeight": 2.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "obstacle",
+      "id": "cargo",
+      "pos": {
+        "x": 65,
+        "y": 135
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 5.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "cargo-opposite",
+      "pos": {
+        "x": 235,
+        "y": 65
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 5.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    }
+  ]
+}

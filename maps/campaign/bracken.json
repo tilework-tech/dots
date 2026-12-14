@@ -1,0 +1,572 @@
+{
+  "version": 1,
+  "bounds": {
+    "width": 320,
+    "height": 240
+  },
+  "symmetry": "none",
+  "presentation": {
+    "id": "bracken",
+    "name": "Bracken Roads",
+    "description": "Wooded country behind the enemy's front. Their north and south supply roads come in over the east edge and meet at a crossroads short of their camp on the west edge; tracks run from a hollow in the wood between them to each road, and south to the map's edge.",
+    "scenery": [
+      {
+        "kind": "road",
+        "points": [
+          {
+            "x": 320,
+            "y": 56
+          },
+          {
+            "x": 292,
+            "y": 54
+          },
+          {
+            "x": 258,
+            "y": 60
+          },
+          {
+            "x": 190,
+            "y": 54
+          },
+          {
+            "x": 146,
+            "y": 70
+          },
+          {
+            "x": 104,
+            "y": 100
+          },
+          {
+            "x": 76,
+            "y": 120
+          }
+        ],
+        "width": 6
+      },
+      {
+        "kind": "road",
+        "points": [
+          {
+            "x": 320,
+            "y": 186
+          },
+          {
+            "x": 292,
+            "y": 188
+          },
+          {
+            "x": 258,
+            "y": 182
+          },
+          {
+            "x": 190,
+            "y": 188
+          },
+          {
+            "x": 146,
+            "y": 172
+          },
+          {
+            "x": 104,
+            "y": 140
+          },
+          {
+            "x": 76,
+            "y": 120
+          }
+        ],
+        "width": 6
+      },
+      {
+        "kind": "road",
+        "points": [
+          {
+            "x": 76,
+            "y": 120
+          },
+          {
+            "x": 26,
+            "y": 120
+          },
+          {
+            "x": 0,
+            "y": 120
+          }
+        ],
+        "width": 6
+      },
+      {
+        "kind": "road",
+        "points": [
+          {
+            "x": 258,
+            "y": 121
+          },
+          {
+            "x": 256,
+            "y": 96
+          },
+          {
+            "x": 246,
+            "y": 76
+          },
+          {
+            "x": 258,
+            "y": 60
+          }
+        ],
+        "width": 3.5
+      },
+      {
+        "kind": "road",
+        "points": [
+          {
+            "x": 258,
+            "y": 121
+          },
+          {
+            "x": 244,
+            "y": 146
+          },
+          {
+            "x": 250,
+            "y": 166
+          },
+          {
+            "x": 258,
+            "y": 182
+          }
+        ],
+        "width": 3.5
+      },
+      {
+        "kind": "road",
+        "points": [
+          {
+            "x": 320,
+            "y": 121
+          },
+          {
+            "x": 292,
+            "y": 120
+          },
+          {
+            "x": 258,
+            "y": 121
+          }
+        ],
+        "width": 3.5
+      },
+      {
+        "kind": "road",
+        "points": [
+          {
+            "x": 258,
+            "y": 182
+          },
+          {
+            "x": 236,
+            "y": 190
+          },
+          {
+            "x": 202,
+            "y": 190
+          },
+          {
+            "x": 202,
+            "y": 240
+          }
+        ],
+        "width": 3.5
+      },
+      {
+        "kind": "cottage",
+        "pos": {
+          "x": 262,
+          "y": 108
+        },
+        "width": 14,
+        "height": 10
+      },
+      {
+        "kind": "label",
+        "pos": {
+          "x": 292,
+          "y": 120
+        },
+        "text": "Bracken"
+      },
+      {
+        "kind": "label",
+        "pos": {
+          "x": 300,
+          "y": 42
+        },
+        "text": "The north road"
+      },
+      {
+        "kind": "label",
+        "pos": {
+          "x": 300,
+          "y": 204
+        },
+        "text": "The south road"
+      },
+      {
+        "kind": "label",
+        "pos": {
+          "x": 258,
+          "y": 145
+        },
+        "text": "The hollow"
+      },
+      {
+        "kind": "label",
+        "pos": {
+          "x": 266,
+          "y": 109
+        },
+        "text": "Knoll"
+      },
+      {
+        "kind": "label",
+        "pos": {
+          "x": 82,
+          "y": 142
+        },
+        "text": "Crossroads"
+      },
+      {
+        "kind": "label",
+        "pos": {
+          "x": 30,
+          "y": 78
+        },
+        "text": "Their camp"
+      },
+      {
+        "kind": "label",
+        "pos": {
+          "x": 228,
+          "y": 182
+        },
+        "text": "Way out"
+      }
+    ]
+  },
+  "entities": [
+    {"kind":"spawnZone","id":"spawn-A","pos":{"x":234,"y":121},"radius":7,"side":"A"},
+    {"kind":"spawnZone","id":"spawn-B","pos":{"x":26,"y":120},"radius":8,"side":"B"},
+    {"kind":"region","id":"north-road-east","shape":"rect","pos":{"x":312,"y":56},"width":12,"height":16},
+    {"kind":"region","id":"south-road-east","shape":"rect","pos":{"x":312,"y":186},"width":12,"height":16},
+    {"kind":"region","id":"crossroads","shape":"rect","pos":{"x":76,"y":120},"width":16,"height":16},
+    {"kind":"region","id":"camp","shape":"rect","pos":{"x":26,"y":120},"width":30,"height":30},
+    {"kind":"region","id":"camp-gate","shape":"rect","pos":{"x":4,"y":120},"width":8,"height":24},
+    {"kind":"region","id":"east-track","shape":"rect","pos":{"x":312,"y":121},"width":12,"height":16},
+    {"kind":"region","id":"hollow","shape":"rect","pos":{"x":258,"y":121},"width":24,"height":16},
+    {"kind":"region","id":"knoll","shape":"circle","pos":{"x":266,"y":121},"radius":5,"vantage":100},
+    {"kind":"region","id":"north-bend","shape":"rect","pos":{"x":258,"y":60},"width":32,"height":28,"owner":"A","marked":false},
+    {"kind":"region","id":"north-ambush-west","shape":"rect","pos":{"x":208,"y":60},"width":32,"height":28,"owner":"A","marked":false},
+    {"kind":"region","id":"south-bend","shape":"rect","pos":{"x":258,"y":182},"width":32,"height":28,"owner":"A","marked":false},
+    {"kind":"region","id":"south-ambush-west","shape":"rect","pos":{"x":208,"y":182},"width":32,"height":28,"owner":"A","marked":false},
+    {"kind":"region","id":"north-road-ground","shape":"rect","pos":{"x":233,"y":60},"width":82,"height":28},
+    {"kind":"region","id":"south-road-ground","shape":"rect","pos":{"x":233,"y":182},"width":82,"height":28},
+    {"kind":"region","id":"north-patrol-post","shape":"rect","pos":{"x":258,"y":46},"width":12,"height":6},
+    {"kind":"region","id":"south-patrol-post","shape":"rect","pos":{"x":258,"y":196},"width":12,"height":6},
+    {"kind":"region","id":"way-out","shape":"rect","pos":{"x":202,"y":190},"width":24,"height":12,"marked":true,"owner":"A"},
+    {"kind":"unit","id":"north-band-1","pos":{"x":248,"y":78},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"north-band-2","pos":{"x":252,"y":78},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"north-band-3","pos":{"x":256,"y":78},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"north-band-4","pos":{"x":260,"y":78},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"north-band-5","pos":{"x":264,"y":78},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"north-band-6","pos":{"x":268,"y":78},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"north-band-7","pos":{"x":248,"y":82},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"north-band-8","pos":{"x":252,"y":82},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"north-band-9","pos":{"x":256,"y":82},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"north-band-10","pos":{"x":260,"y":82},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"north-band-11","pos":{"x":264,"y":82},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"north-band-12","pos":{"x":268,"y":82},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"north-flank-1","pos":{"x":214,"y":92},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"north-flank-2","pos":{"x":218,"y":92},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"north-flank-3","pos":{"x":222,"y":92},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"north-flank-4","pos":{"x":226,"y":92},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"north-flank-5","pos":{"x":230,"y":92},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"north-flank-6","pos":{"x":234,"y":92},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"north-flank-7","pos":{"x":214,"y":96},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"north-flank-8","pos":{"x":218,"y":96},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"north-flank-9","pos":{"x":222,"y":96},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"north-flank-10","pos":{"x":226,"y":96},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-band-1","pos":{"x":248,"y":154},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-band-2","pos":{"x":252,"y":154},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-band-3","pos":{"x":256,"y":154},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-band-4","pos":{"x":260,"y":154},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-band-5","pos":{"x":264,"y":154},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-band-6","pos":{"x":268,"y":154},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-band-7","pos":{"x":248,"y":158},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-band-8","pos":{"x":252,"y":158},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-band-9","pos":{"x":256,"y":158},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-band-10","pos":{"x":260,"y":158},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-band-11","pos":{"x":264,"y":158},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-band-12","pos":{"x":268,"y":158},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-flank-1","pos":{"x":214,"y":140},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-flank-2","pos":{"x":218,"y":140},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-flank-3","pos":{"x":222,"y":140},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-flank-4","pos":{"x":226,"y":140},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-flank-5","pos":{"x":230,"y":140},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-flank-6","pos":{"x":234,"y":140},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-flank-7","pos":{"x":214,"y":144},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-flank-8","pos":{"x":218,"y":144},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-flank-9","pos":{"x":222,"y":144},"side":"A","role":"combatant","hp":28},
+    {"kind":"unit","id":"south-flank-10","pos":{"x":226,"y":144},"side":"A","role":"combatant","hp":28},
+    {"kind":"obstacle","id":"wood-1","pos":{"x":22,"y":8},"footprint":{"kind":"circle","radius":8},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-2","pos":{"x":35.5,"y":5},"footprint":{"kind":"circle","radius":7.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-3","pos":{"x":47.5,"y":4.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-4","pos":{"x":62,"y":6.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-5","pos":{"x":72,"y":7},"footprint":{"kind":"circle","radius":8},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-6","pos":{"x":82,"y":4},"footprint":{"kind":"circle","radius":6.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-7","pos":{"x":104.5,"y":4.5},"footprint":{"kind":"circle","radius":8.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-8","pos":{"x":125.5,"y":4},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-9","pos":{"x":169,"y":7},"footprint":{"kind":"circle","radius":7},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-10","pos":{"x":178.5,"y":5.5},"footprint":{"kind":"circle","radius":6.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-11","pos":{"x":187.5,"y":4},"footprint":{"kind":"circle","radius":7.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-12","pos":{"x":227.5,"y":8},"footprint":{"kind":"circle","radius":9},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-13","pos":{"x":231,"y":9},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-14","pos":{"x":269,"y":5},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-15","pos":{"x":9,"y":15},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-16","pos":{"x":16.5,"y":14},"footprint":{"kind":"circle","radius":9},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-17","pos":{"x":22.5,"y":15.5},"footprint":{"kind":"circle","radius":9},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-18","pos":{"x":33,"y":19.5},"footprint":{"kind":"circle","radius":7.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-19","pos":{"x":44.5,"y":19.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-20","pos":{"x":61,"y":10.5},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-21","pos":{"x":74.5,"y":16.5},"footprint":{"kind":"circle","radius":7},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-22","pos":{"x":76,"y":17},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-23","pos":{"x":92.5,"y":10.5},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-24","pos":{"x":140,"y":18},"footprint":{"kind":"circle","radius":6.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-25","pos":{"x":149,"y":16.5},"footprint":{"kind":"circle","radius":8},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-26","pos":{"x":153.5,"y":12.5},"footprint":{"kind":"circle","radius":9.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-27","pos":{"x":164.5,"y":18.5},"footprint":{"kind":"circle","radius":9.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-28","pos":{"x":181,"y":14},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-29","pos":{"x":189.5,"y":11.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-30","pos":{"x":198,"y":17.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-31","pos":{"x":213.5,"y":15.5},"footprint":{"kind":"circle","radius":7},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-32","pos":{"x":221,"y":12},"footprint":{"kind":"circle","radius":7.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-33","pos":{"x":237.5,"y":18.5},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-34","pos":{"x":261.5,"y":19},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-35","pos":{"x":266.5,"y":19},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-36","pos":{"x":277.5,"y":15},"footprint":{"kind":"circle","radius":9},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-37","pos":{"x":286,"y":17},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-38","pos":{"x":299.5,"y":14},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-39","pos":{"x":310,"y":12.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-40","pos":{"x":7,"y":24},"footprint":{"kind":"circle","radius":9},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-41","pos":{"x":14.5,"y":21.5},"footprint":{"kind":"circle","radius":9.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-42","pos":{"x":28,"y":30},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-43","pos":{"x":33,"y":23.5},"footprint":{"kind":"circle","radius":8.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-44","pos":{"x":47,"y":21},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-45","pos":{"x":56,"y":25},"footprint":{"kind":"circle","radius":9},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-46","pos":{"x":72.5,"y":28},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-47","pos":{"x":79,"y":29},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-48","pos":{"x":91,"y":29},"footprint":{"kind":"circle","radius":9.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-49","pos":{"x":152,"y":30.5},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-50","pos":{"x":155,"y":30},"footprint":{"kind":"circle","radius":9},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-51","pos":{"x":166,"y":22.5},"footprint":{"kind":"circle","radius":8.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-52","pos":{"x":175.5,"y":28.5},"footprint":{"kind":"circle","radius":8},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-53","pos":{"x":239,"y":23},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-54","pos":{"x":292,"y":21},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-55","pos":{"x":302,"y":26},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-56","pos":{"x":308.5,"y":29.5},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-57","pos":{"x":4.5,"y":34},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-58","pos":{"x":19,"y":32.5},"footprint":{"kind":"circle","radius":8},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-59","pos":{"x":26,"y":34},"footprint":{"kind":"circle","radius":9.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-60","pos":{"x":33.5,"y":39.5},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-61","pos":{"x":46,"y":37},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-62","pos":{"x":57.5,"y":39.5},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-63","pos":{"x":66.5,"y":32},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-64","pos":{"x":85.5,"y":35},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-65","pos":{"x":91.5,"y":40.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-66","pos":{"x":149,"y":38.5},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-67","pos":{"x":161.5,"y":37.5},"footprint":{"kind":"circle","radius":10},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-68","pos":{"x":165,"y":36},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-69","pos":{"x":18.5,"y":48.5},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-70","pos":{"x":25.5,"y":49.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-71","pos":{"x":34,"y":51},"footprint":{"kind":"circle","radius":7},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-72","pos":{"x":45,"y":53},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-73","pos":{"x":55,"y":45},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-74","pos":{"x":75,"y":50},"footprint":{"kind":"circle","radius":7.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-75","pos":{"x":76,"y":50.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-76","pos":{"x":89.5,"y":43.5},"footprint":{"kind":"circle","radius":8.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-77","pos":{"x":102,"y":50},"footprint":{"kind":"circle","radius":10},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-78","pos":{"x":117.5,"y":49},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-79","pos":{"x":133.5,"y":50.5},"footprint":{"kind":"circle","radius":7.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-80","pos":{"x":149.5,"y":50.5},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-81","pos":{"x":157,"y":46},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-82","pos":{"x":8.5,"y":57},"footprint":{"kind":"circle","radius":7},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-83","pos":{"x":14.5,"y":54},"footprint":{"kind":"circle","radius":7},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-84","pos":{"x":28,"y":58},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-85","pos":{"x":37,"y":57.5},"footprint":{"kind":"circle","radius":10},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-86","pos":{"x":51,"y":60},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-87","pos":{"x":61.5,"y":62.5},"footprint":{"kind":"circle","radius":6.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-88","pos":{"x":74.5,"y":56},"footprint":{"kind":"circle","radius":9.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-89","pos":{"x":80,"y":63.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-90","pos":{"x":92,"y":60},"footprint":{"kind":"circle","radius":9},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-91","pos":{"x":100,"y":56},"footprint":{"kind":"circle","radius":8},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-92","pos":{"x":111.5,"y":63},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-93","pos":{"x":124.5,"y":60.5},"footprint":{"kind":"circle","radius":6.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-94","pos":{"x":132,"y":61},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-95","pos":{"x":62.5,"y":66.5},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-96","pos":{"x":74.5,"y":75},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-97","pos":{"x":81.5,"y":69.5},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-98","pos":{"x":91,"y":67},"footprint":{"kind":"circle","radius":7.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-99","pos":{"x":100,"y":65},"footprint":{"kind":"circle","radius":6.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-100","pos":{"x":112.5,"y":71},"footprint":{"kind":"circle","radius":8.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-101","pos":{"x":72.5,"y":79.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-102","pos":{"x":77.5,"y":83},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-103","pos":{"x":87,"y":77},"footprint":{"kind":"circle","radius":6.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-104","pos":{"x":102,"y":80},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-105","pos":{"x":155.5,"y":81},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-106","pos":{"x":309,"y":79.5},"footprint":{"kind":"circle","radius":7},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-107","pos":{"x":83.5,"y":89},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-108","pos":{"x":146,"y":89},"footprint":{"kind":"circle","radius":6.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-109","pos":{"x":160.5,"y":87},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-110","pos":{"x":171,"y":87.5},"footprint":{"kind":"circle","radius":7},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-111","pos":{"x":292,"y":88.5},"footprint":{"kind":"circle","radius":7.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-112","pos":{"x":300,"y":87},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-113","pos":{"x":314,"y":88.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-114","pos":{"x":121,"y":105.5},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-115","pos":{"x":137,"y":105.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-116","pos":{"x":189.5,"y":104},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-117","pos":{"x":309.5,"y":98},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-118","pos":{"x":103,"y":118},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-119","pos":{"x":126,"y":115.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-120","pos":{"x":140.5,"y":118.5},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-121","pos":{"x":113,"y":127.5},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-122","pos":{"x":123.5,"y":129},"footprint":{"kind":"circle","radius":9},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-123","pos":{"x":139.5,"y":120},"footprint":{"kind":"circle","radius":7.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-124","pos":{"x":148,"y":129.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-125","pos":{"x":140.5,"y":136},"footprint":{"kind":"circle","radius":7},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-126","pos":{"x":145,"y":132},"footprint":{"kind":"circle","radius":6.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-127","pos":{"x":153.5,"y":139},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-128","pos":{"x":311,"y":135.5},"footprint":{"kind":"circle","radius":6.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-129","pos":{"x":81,"y":149},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-130","pos":{"x":87.5,"y":150.5},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-131","pos":{"x":146,"y":149},"footprint":{"kind":"circle","radius":6.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-132","pos":{"x":153,"y":151.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-133","pos":{"x":171.5,"y":151},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-134","pos":{"x":178,"y":150.5},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-135","pos":{"x":68,"y":162},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-136","pos":{"x":78,"y":163},"footprint":{"kind":"circle","radius":7},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-137","pos":{"x":88.5,"y":153},"footprint":{"kind":"circle","radius":7},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-138","pos":{"x":100.5,"y":157},"footprint":{"kind":"circle","radius":7.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-139","pos":{"x":157.5,"y":154.5},"footprint":{"kind":"circle","radius":6.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-140","pos":{"x":164.5,"y":157},"footprint":{"kind":"circle","radius":9.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-141","pos":{"x":302.5,"y":157},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-142","pos":{"x":313.5,"y":158.5},"footprint":{"kind":"circle","radius":6.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-143","pos":{"x":5.5,"y":172},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-144","pos":{"x":48,"y":172.5},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-145","pos":{"x":62,"y":164},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-146","pos":{"x":74.5,"y":172},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-147","pos":{"x":80,"y":171},"footprint":{"kind":"circle","radius":9.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-148","pos":{"x":87.5,"y":172.5},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-149","pos":{"x":100.5,"y":165.5},"footprint":{"kind":"circle","radius":7.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-150","pos":{"x":7.5,"y":183},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-151","pos":{"x":16.5,"y":183},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-152","pos":{"x":22.5,"y":184},"footprint":{"kind":"circle","radius":9.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-153","pos":{"x":37,"y":176},"footprint":{"kind":"circle","radius":9},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-154","pos":{"x":50.5,"y":178},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-155","pos":{"x":56.5,"y":179},"footprint":{"kind":"circle","radius":6.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-156","pos":{"x":74,"y":175.5},"footprint":{"kind":"circle","radius":9},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-157","pos":{"x":80,"y":176.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-158","pos":{"x":91,"y":181},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-159","pos":{"x":104,"y":176.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-160","pos":{"x":111,"y":177},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-161","pos":{"x":10,"y":192},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-162","pos":{"x":24.5,"y":192.5},"footprint":{"kind":"circle","radius":6.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-163","pos":{"x":37.5,"y":188.5},"footprint":{"kind":"circle","radius":8},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-164","pos":{"x":46.5,"y":191.5},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-165","pos":{"x":56,"y":191},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-166","pos":{"x":71.5,"y":188.5},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-167","pos":{"x":76.5,"y":191.5},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-168","pos":{"x":90,"y":186},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-169","pos":{"x":105.5,"y":192.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-170","pos":{"x":111,"y":190},"footprint":{"kind":"circle","radius":7},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-171","pos":{"x":126.5,"y":189},"footprint":{"kind":"circle","radius":7},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-172","pos":{"x":138,"y":195},"footprint":{"kind":"circle","radius":8},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-173","pos":{"x":143,"y":187.5},"footprint":{"kind":"circle","radius":6.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-174","pos":{"x":160.5,"y":195.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-175","pos":{"x":168.5,"y":196},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-176","pos":{"x":7.5,"y":207},"footprint":{"kind":"circle","radius":6.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-177","pos":{"x":13.5,"y":203},"footprint":{"kind":"circle","radius":10},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-178","pos":{"x":23.5,"y":204},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-179","pos":{"x":36.5,"y":203},"footprint":{"kind":"circle","radius":9},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-180","pos":{"x":50,"y":201.5},"footprint":{"kind":"circle","radius":7.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-181","pos":{"x":56.5,"y":206},"footprint":{"kind":"circle","radius":10},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-182","pos":{"x":69.5,"y":202.5},"footprint":{"kind":"circle","radius":7},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-183","pos":{"x":85,"y":201.5},"footprint":{"kind":"circle","radius":9.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-184","pos":{"x":88.5,"y":197.5},"footprint":{"kind":"circle","radius":8.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-185","pos":{"x":101,"y":197},"footprint":{"kind":"circle","radius":8},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-186","pos":{"x":114,"y":204},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-187","pos":{"x":124.5,"y":204.5},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-188","pos":{"x":13,"y":213.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-189","pos":{"x":26.5,"y":214},"footprint":{"kind":"circle","radius":10},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-190","pos":{"x":36.5,"y":209},"footprint":{"kind":"circle","radius":9.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-191","pos":{"x":50.5,"y":213},"footprint":{"kind":"circle","radius":8.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-192","pos":{"x":62.5,"y":212},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-193","pos":{"x":70.5,"y":209.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-194","pos":{"x":76,"y":217},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-195","pos":{"x":88,"y":217},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-196","pos":{"x":101.5,"y":214.5},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-197","pos":{"x":115.5,"y":212.5},"footprint":{"kind":"circle","radius":9},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-198","pos":{"x":171,"y":215.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-199","pos":{"x":291.5,"y":211},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-200","pos":{"x":304.5,"y":213},"footprint":{"kind":"circle","radius":8},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-201","pos":{"x":309,"y":218},"footprint":{"kind":"circle","radius":7},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-202","pos":{"x":17.5,"y":221},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-203","pos":{"x":30.5,"y":227.5},"footprint":{"kind":"circle","radius":8},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-204","pos":{"x":39,"y":224},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-205","pos":{"x":51,"y":225.5},"footprint":{"kind":"circle","radius":6.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-206","pos":{"x":54,"y":224.5},"footprint":{"kind":"circle","radius":7.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-207","pos":{"x":69.5,"y":224},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-208","pos":{"x":81,"y":223.5},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-209","pos":{"x":90.5,"y":229},"footprint":{"kind":"circle","radius":9},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-210","pos":{"x":106,"y":225},"footprint":{"kind":"circle","radius":10},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-211","pos":{"x":110,"y":222.5},"footprint":{"kind":"circle","radius":6.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-212","pos":{"x":127.5,"y":223.5},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-213","pos":{"x":134,"y":229},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-214","pos":{"x":179,"y":228.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-215","pos":{"x":188.5,"y":222.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-216","pos":{"x":219.5,"y":227.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-217","pos":{"x":234.5,"y":222},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-218","pos":{"x":247.5,"y":222},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-219","pos":{"x":268,"y":228.5},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-220","pos":{"x":275.5,"y":224.5},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-221","pos":{"x":286,"y":220},"footprint":{"kind":"circle","radius":6.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-222","pos":{"x":298,"y":223},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-223","pos":{"x":314,"y":228.5},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-224","pos":{"x":8,"y":236},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-225","pos":{"x":17.5,"y":236},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-226","pos":{"x":21,"y":235},"footprint":{"kind":"circle","radius":7.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-227","pos":{"x":52,"y":232},"footprint":{"kind":"circle","radius":7},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-228","pos":{"x":61,"y":235.5},"footprint":{"kind":"circle","radius":8.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-229","pos":{"x":69.5,"y":236},"footprint":{"kind":"circle","radius":7},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-230","pos":{"x":102.5,"y":233},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-231","pos":{"x":121,"y":233},"footprint":{"kind":"circle","radius":8.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-232","pos":{"x":138.5,"y":235},"footprint":{"kind":"circle","radius":7},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-233","pos":{"x":147.5,"y":235},"footprint":{"kind":"circle","radius":6},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-234","pos":{"x":167,"y":235.5},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-235","pos":{"x":178,"y":232.5},"footprint":{"kind":"circle","radius":5.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-236","pos":{"x":237.5,"y":234.5},"footprint":{"kind":"circle","radius":7.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-237","pos":{"x":241.5,"y":236},"footprint":{"kind":"circle","radius":5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-238","pos":{"x":290.5,"y":234},"footprint":{"kind":"circle","radius":9.5},"appearance":"woods"},
+    {"kind":"obstacle","id":"wood-239","pos":{"x":311,"y":232},"footprint":{"kind":"circle","radius":7},"appearance":"woods"},
+    {"kind":"obstacle","id":"camp-tent-1","pos":{"x":14,"y":100},"footprint":{"kind":"rect","halfWidth":4,"halfHeight":2.5,"axis":{"x":1,"y":0}},"appearance":"warehouse"},
+    {"kind":"obstacle","id":"camp-tent-2","pos":{"x":26,"y":100},"footprint":{"kind":"rect","halfWidth":4,"halfHeight":2.5,"axis":{"x":1,"y":0}},"appearance":"warehouse"},
+    {"kind":"obstacle","id":"camp-tent-3","pos":{"x":38,"y":100},"footprint":{"kind":"rect","halfWidth":4,"halfHeight":2.5,"axis":{"x":1,"y":0}},"appearance":"warehouse"},
+    {"kind":"obstacle","id":"camp-tent-4","pos":{"x":20,"y":90},"footprint":{"kind":"rect","halfWidth":4,"halfHeight":2.5,"axis":{"x":1,"y":0}},"appearance":"warehouse"},
+    {"kind":"obstacle","id":"camp-tent-5","pos":{"x":32,"y":90},"footprint":{"kind":"rect","halfWidth":4,"halfHeight":2.5,"axis":{"x":1,"y":0}},"appearance":"warehouse"},
+    {"kind":"obstacle","id":"camp-tent-6","pos":{"x":14,"y":140},"footprint":{"kind":"rect","halfWidth":4,"halfHeight":2.5,"axis":{"x":1,"y":0}},"appearance":"warehouse"},
+    {"kind":"obstacle","id":"camp-tent-7","pos":{"x":26,"y":140},"footprint":{"kind":"rect","halfWidth":4,"halfHeight":2.5,"axis":{"x":1,"y":0}},"appearance":"warehouse"},
+    {"kind":"obstacle","id":"camp-tent-8","pos":{"x":38,"y":140},"footprint":{"kind":"rect","halfWidth":4,"halfHeight":2.5,"axis":{"x":1,"y":0}},"appearance":"warehouse"},
+    {"kind":"obstacle","id":"camp-tent-9","pos":{"x":20,"y":150},"footprint":{"kind":"rect","halfWidth":4,"halfHeight":2.5,"axis":{"x":1,"y":0}},"appearance":"warehouse"},
+    {"kind":"obstacle","id":"camp-tent-10","pos":{"x":32,"y":150},"footprint":{"kind":"rect","halfWidth":4,"halfHeight":2.5,"axis":{"x":1,"y":0}},"appearance":"warehouse"}
+  ]
+}

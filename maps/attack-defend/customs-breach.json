@@ -1,0 +1,513 @@
+{
+  "version": 1,
+  "bounds": {
+    "width": 320,
+    "height": 200
+  },
+  "symmetry": "none",
+  "presentation": {
+    "id": "customs-breach",
+    "name": "Customs Breach",
+    "description": "Take the inland yard and customs square. Use the alleys to approach the harbor office.",
+    "scenery": [
+      {
+        "kind": "floor",
+        "pos": {
+          "x": 245,
+          "y": 75
+        },
+        "width": 58,
+        "height": 54
+      },
+      {
+        "kind": "label",
+        "text": "INLAND YARD",
+        "pos": {
+          "x": 60,
+          "y": 125
+        }
+      },
+      {
+        "kind": "label",
+        "text": "CUSTOMS SQUARE",
+        "pos": {
+          "x": 155,
+          "y": 90
+        }
+      },
+      {
+        "kind": "label",
+        "text": "HARBOR OFFICE",
+        "pos": {
+          "x": 250,
+          "y": 65
+        }
+      }
+    ]
+  },
+  "entities": [
+    {
+      "kind": "spawnZone",
+      "id": "spawn-A",
+      "pos": {
+        "x": 16,
+        "y": 135
+      },
+      "radius": 12,
+      "side": "A"
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-B",
+      "pos": {
+        "x": 260,
+        "y": 75
+      },
+      "radius": 12,
+      "side": "B"
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-0",
+      "pos": {
+        "x": 60,
+        "y": 135
+      },
+      "radius": 11,
+      "owner": "B",
+      "requires": {
+        "A": [
+          "cp-0"
+        ]
+      },
+      "capturableBy": [
+        "A"
+      ],
+      "lockOnCapture": true
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-1",
+      "pos": {
+        "x": 155,
+        "y": 100
+      },
+      "radius": 11,
+      "owner": "B",
+      "requires": {
+        "A": [
+          "cp-0"
+        ]
+      },
+      "capturableBy": [
+        "A"
+      ],
+      "lockOnCapture": true
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-2",
+      "pos": {
+        "x": 250,
+        "y": 75
+      },
+      "radius": 11,
+      "owner": "B",
+      "requires": {
+        "A": [
+          "cp-1"
+        ]
+      },
+      "capturableBy": [
+        "A"
+      ],
+      "lockOnCapture": true
+    },
+    {
+      "kind": "obstacle",
+      "id": "harbor-office-h--1--1",
+      "pos": {
+        "x": 224.5,
+        "y": 48.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 8.5,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "harbor-office-v--1--1",
+      "pos": {
+        "x": 216.0,
+        "y": 55.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 7.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "harbor-office-h--1-1",
+      "pos": {
+        "x": 265.5,
+        "y": 48.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 8.5,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "harbor-office-v--1-1",
+      "pos": {
+        "x": 216.0,
+        "y": 94.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 7.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "harbor-office-h-1--1",
+      "pos": {
+        "x": 224.5,
+        "y": 102.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 8.5,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "harbor-office-v-1--1",
+      "pos": {
+        "x": 274.0,
+        "y": 55.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 7.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "harbor-office-h-1-1",
+      "pos": {
+        "x": 265.5,
+        "y": 102.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 8.5,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "harbor-office-v-1-1",
+      "pos": {
+        "x": 274.0,
+        "y": 94.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 7.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "north-basin",
+      "pos": {
+        "x": 145,
+        "y": 18
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 85.0,
+        "halfHeight": 18.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "water"
+    },
+    {
+      "kind": "obstacle",
+      "id": "south-basin",
+      "pos": {
+        "x": 220,
+        "y": 182
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 100.0,
+        "halfHeight": 18.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "water"
+    },
+    {
+      "kind": "obstacle",
+      "id": "north-wall",
+      "pos": {
+        "x": 145,
+        "y": 38
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 85.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "seawall"
+    },
+    {
+      "kind": "obstacle",
+      "id": "south-wall",
+      "pos": {
+        "x": 220,
+        "y": 162
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 100.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "seawall"
+    },
+    {
+      "kind": "obstacle",
+      "id": "north-pier",
+      "pos": {
+        "x": 110,
+        "y": 32
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 14.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "pier"
+    },
+    {
+      "kind": "obstacle",
+      "id": "south-pier",
+      "pos": {
+        "x": 220,
+        "y": 168
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 14.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "pier"
+    },
+    {
+      "kind": "obstacle",
+      "id": "inland-store",
+      "pos": {
+        "x": 70,
+        "y": 65
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 18.0,
+        "halfHeight": 13.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "bonded-store",
+      "pos": {
+        "x": 185,
+        "y": 140
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 20.0,
+        "halfHeight": 12.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "cargo",
+      "pos": {
+        "x": 135,
+        "y": 65
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 4.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "region",
+      "id": "cover-cp-0",
+      "shape": "circle",
+      "ground": "cover",
+      "pos": {
+        "x": 66,
+        "y": 135
+      },
+      "radius": 11
+    },
+    {
+      "kind": "region",
+      "id": "cover-cp-1",
+      "shape": "circle",
+      "ground": "cover",
+      "pos": {
+        "x": 161,
+        "y": 100
+      },
+      "radius": 11
+    },
+    {
+      "kind": "region",
+      "id": "cover-cp-2",
+      "shape": "circle",
+      "ground": "cover",
+      "pos": {
+        "x": 256,
+        "y": 75
+      },
+      "radius": 11
+    },
+    {
+      "kind": "region",
+      "id": "high-ground",
+      "shape": "circle",
+      "ground": "height",
+      "pos": {
+        "x": 260,
+        "y": 75
+      },
+      "radius": 14
+    },
+    {
+      "kind": "obstacle",
+      "id": "approach-north",
+      "pos": {
+        "x": 132,
+        "y": 81
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.5,
+        "halfHeight": 11,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "stone-wall"
+    },
+    {
+      "kind": "obstacle",
+      "id": "approach-south",
+      "pos": {
+        "x": 132,
+        "y": 119
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.5,
+        "halfHeight": 11,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "stone-wall"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Two overlapping green boxes — the footer's Nori mark -->
+  <!-- Lower-left square (behind) -->
+  <rect x="1" y="11" width="20" height="20" rx="2" fill="#42be65" stroke="#161616" stroke-width="1.5"/>
+  <!-- Upper-right square (front) -->
+  <rect x="11" y="1" width="20" height="20" rx="2" fill="#42be65" stroke="#161616" stroke-width="1.5"/>
+</svg>

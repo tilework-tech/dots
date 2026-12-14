@@ -1,0 +1,732 @@
+{
+  "version": 1,
+  "bounds": {
+    "width": 300,
+    "height": 200
+  },
+  "symmetry": "rot180",
+  "presentation": {
+    "id": "parcel-vaults",
+    "name": "Parcel Vaults",
+    "description": "Bring the flag back through the sorting hall. If the enemy blocks it, try the platforms.",
+    "scenery": [
+      {
+        "kind": "floor",
+        "pos": {
+          "x": 55,
+          "y": 100
+        },
+        "width": 48,
+        "height": 54
+      },
+      {
+        "kind": "floor",
+        "pos": {
+          "x": 245,
+          "y": 100
+        },
+        "width": 48,
+        "height": 54
+      },
+      {
+        "kind": "floor",
+        "pos": {
+          "x": 150,
+          "y": 100
+        },
+        "width": 54,
+        "height": 64
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 38
+          },
+          {
+            "x": 300,
+            "y": 38
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 162
+          },
+          {
+            "x": 300,
+            "y": 162
+          }
+        ]
+      },
+      {
+        "kind": "label",
+        "text": "WEST VAULT",
+        "pos": {
+          "x": 55,
+          "y": 92
+        }
+      },
+      {
+        "kind": "label",
+        "text": "SORTING HALL",
+        "pos": {
+          "x": 150,
+          "y": 92
+        }
+      },
+      {
+        "kind": "label",
+        "text": "EAST VAULT",
+        "pos": {
+          "x": 245,
+          "y": 108
+        }
+      }
+    ]
+  },
+  "entities": [
+    {
+      "kind": "spawnZone",
+      "id": "spawn-A",
+      "pos": {
+        "x": 22,
+        "y": 100.0
+      },
+      "radius": 12,
+      "side": "A"
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-B",
+      "pos": {
+        "x": 278,
+        "y": 100.0
+      },
+      "radius": 12,
+      "side": "B"
+    },
+    {
+      "kind": "region",
+      "id": "base-A",
+      "shape": "circle",
+      "pos": {
+        "x": 55,
+        "y": 100
+      },
+      "radius": 12
+    },
+    {
+      "kind": "flag",
+      "id": "flag-A",
+      "side": "A",
+      "home": {
+        "x": 55,
+        "y": 100
+      },
+      "goalRegionId": "base-B",
+      "radius": 3
+    },
+    {
+      "kind": "region",
+      "id": "base-B",
+      "shape": "circle",
+      "pos": {
+        "x": 245,
+        "y": 100
+      },
+      "radius": 12
+    },
+    {
+      "kind": "flag",
+      "id": "flag-B",
+      "side": "B",
+      "home": {
+        "x": 245,
+        "y": 100
+      },
+      "goalRegionId": "base-A",
+      "radius": 3
+    },
+    {
+      "kind": "obstacle",
+      "id": "vault-h--1--1",
+      "pos": {
+        "x": 37.0,
+        "y": 73.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "vault-v--1--1",
+      "pos": {
+        "x": 31.0,
+        "y": 80.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 7.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "vault-h--1-1",
+      "pos": {
+        "x": 73.0,
+        "y": 73.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "vault-v--1-1",
+      "pos": {
+        "x": 31.0,
+        "y": 119.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 7.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "vault-h-1--1",
+      "pos": {
+        "x": 37.0,
+        "y": 127.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "vault-v-1--1",
+      "pos": {
+        "x": 79.0,
+        "y": 80.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 7.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "vault-h-1-1",
+      "pos": {
+        "x": 73.0,
+        "y": 127.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "vault-v-1-1",
+      "pos": {
+        "x": 79.0,
+        "y": 119.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 7.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "vault-opposite-h--1--1",
+      "pos": {
+        "x": 227.0,
+        "y": 73.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "vault-opposite-v--1--1",
+      "pos": {
+        "x": 221.0,
+        "y": 80.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 7.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "vault-opposite-h--1-1",
+      "pos": {
+        "x": 263.0,
+        "y": 73.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "vault-opposite-v--1-1",
+      "pos": {
+        "x": 221.0,
+        "y": 119.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 7.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "vault-opposite-h-1--1",
+      "pos": {
+        "x": 227.0,
+        "y": 127.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "vault-opposite-v-1--1",
+      "pos": {
+        "x": 269.0,
+        "y": 80.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 7.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "vault-opposite-h-1-1",
+      "pos": {
+        "x": 263.0,
+        "y": 127.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "vault-opposite-v-1-1",
+      "pos": {
+        "x": 269.0,
+        "y": 119.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 7.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "sorting-hall-h--1--1",
+      "pos": {
+        "x": 130.5,
+        "y": 68.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 7.5,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "sorting-hall-v--1--1",
+      "pos": {
+        "x": 123.0,
+        "y": 78.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 10.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "sorting-hall-h--1-1",
+      "pos": {
+        "x": 169.5,
+        "y": 68.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 7.5,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "sorting-hall-v--1-1",
+      "pos": {
+        "x": 123.0,
+        "y": 122.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 10.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "sorting-hall-h-1--1",
+      "pos": {
+        "x": 130.5,
+        "y": 132.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 7.5,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "sorting-hall-v-1--1",
+      "pos": {
+        "x": 177.0,
+        "y": 78.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 10.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "sorting-hall-h-1-1",
+      "pos": {
+        "x": 169.5,
+        "y": 132.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 7.5,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "sorting-hall-v-1-1",
+      "pos": {
+        "x": 177.0,
+        "y": 122.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 10.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "wagon-90",
+      "pos": {
+        "x": 90,
+        "y": 38
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.0,
+        "halfHeight": 3.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "wagon-90-opposite",
+      "pos": {
+        "x": 210,
+        "y": 162
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.0,
+        "halfHeight": 3.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "wagon-115",
+      "pos": {
+        "x": 115,
+        "y": 38
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.0,
+        "halfHeight": 3.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "wagon-115-opposite",
+      "pos": {
+        "x": 185,
+        "y": 162
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.0,
+        "halfHeight": 3.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "ticket-office",
+      "pos": {
+        "x": 100,
+        "y": 65
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 11.0,
+        "halfHeight": 8.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "ticket-office-opposite",
+      "pos": {
+        "x": 200,
+        "y": 135
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 11.0,
+        "halfHeight": 8.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "luggage",
+      "pos": {
+        "x": 45,
+        "y": 25
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 4.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "luggage-opposite",
+      "pos": {
+        "x": 255,
+        "y": 175
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 4.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    }
+  ]
+}

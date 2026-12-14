@@ -1,0 +1,52 @@
+/* Campaign clock control below the top bar, beyond the mouse edge-pan band. */
+.campaign-speed {
+  position: absolute;
+  top: calc(var(--game-safe-top, 0px) + 72px);
+  left: calc(var(--game-safe-left, 0px) + 26px);
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-width: 52px;
+  min-height: 44px;
+  padding: 5px 10px;
+  border: 1px solid var(--rule, #c9c2b2);
+  border-radius: 3px;
+  background: rgba(244, 240, 230, 0.9);
+  color: var(--graphite, #26313b);
+  cursor: pointer;
+  pointer-events: auto;
+  touch-action: manipulation;
+  user-select: none;
+}
+.campaign-speed[hidden] {
+  display: none;
+}
+.campaign-speed-label {
+  color: var(--muted, #58646b);
+  font: 600 9px/1 system-ui, sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.campaign-speed-value {
+  font: 600 17px/1 ui-monospace, "SFMono-Regular", Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+.campaign-speed[aria-pressed="true"] {
+  border-color: #365778;
+  color: #254d85;
+  background: #e8edf0;
+}
+.campaign-speed:hover {
+  border-color: var(--graphite, #26313b);
+}
+.campaign-speed:focus-visible {
+  outline: 2px solid #365778;
+  outline-offset: 2px;
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  .campaign-speed {
+    top: calc(var(--game-safe-top, 0px) + 58px);
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "//": "The Node I/O boundary of the server (like tsconfig.app.json is the DOM boundary): server.ts and the ws/http glue are type-checked here with Node globals, out of the DOM-free base config that keeps the core honest.",
+  "compilerOptions": {
+    "lib": ["ES2022"],
+    "types": ["node"]
+  },
+  "include": ["server.ts", "src/server/host.ts", "src/server/recording-store.ts"],
+  "exclude": []
+}

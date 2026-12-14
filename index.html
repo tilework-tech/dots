@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Dots</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <meta name="theme-color" content="#f4f0e6" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Dots" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%232f6fe0'/%3E%3C/svg%3E" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #f4f0e6;
+        overflow: hidden;
+        /* No pull-to-refresh or overscroll navigation (Chrome); iOS Safari needs the
+           canvas's touchstart preventDefault instead. */
+        overscroll-behavior: none;
+      }
+      #game {
+        display: block;
+        width: 100vw;
+        height: 100dvh;
+        /* Prevent the browser from hijacking touch gestures (readies the canvas
+           for the grab-and-go input layer landing in a later commit). */
+        touch-action: none;
+      }
+      /* In-match layers over the game canvas (created by src/app/main.ts): the fog of
+         war, scaled by the compositor, and a transparent canvas for what sits above it. */
+      #fog-layer,
+      #game-overlay {
+        position: fixed;
+        left: 0;
+        top: 0;
+        pointer-events: none;
+      }
+      #fog-layer {
+        overflow: hidden;
+      }
+      #fog-layer canvas {
+        position: absolute;
+        left: 0;
+        top: 0;
+        transform-origin: 0 0;
+      }
+      #game-overlay {
+        display: block;
+        width: 100vw;
+        height: 100dvh;
+      }
+      #fog-layer[hidden],
+      #game-overlay[hidden] {
+        display: none;
+      }
+      /* Force landscape: on touch devices held in portrait, cover the whole app
+         (menu and game alike) with a "rotate" prompt. Gated on a coarse pointer so
+         a narrow desktop window in portrait is never affected. iOS Safari has no
+         orientation-lock API, so this overlay is the portable mechanism. */
+      #rotate-overlay {
+        display: none;
+      }
+      @media (orientation: portrait) and (pointer: coarse) {
+        #game,
+        #fog-layer,
+        #game-overlay {
+          display: none;
+        }
+        #rotate-overlay {
+          display: flex;
+          position: fixed;
+          inset: 0;
+          z-index: 1000;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          gap: 12px;
+          padding: 24px;
+          text-align: center;
+          background: #f4f0e6;
+          color: #29343b;
+          font: 600 18px/1.5 system-ui, sans-serif;
+        }
+        #rotate-overlay .rotate-glyph {
+          width: 56px;
+          height: 56px;
+          fill: none;
+          stroke: currentColor;
+          stroke-width: 2.5;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+        #rotate-overlay p {
+          margin: 0;
+          max-width: 20rem;
+        }
+        #rotate-overlay .rotate-sub {
+          font-weight: 400;
+          font-size: 14px;
+          color: #58646b;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <template id="controls-guide">
+      <details class="controls-guide"><summary>How to play</summary>
+        <ul class="guide-lines">
+          <li><b>How do I win?</b> For example, in Control Points, capture all five points in order or lead when time runs out.</li>
+          <li><b>How do I move?</b> Hold to select your nearest troops. Hold longer to add more. Drag a path, then release. Your troops follow the path and fight any enemies they meet. <br />Double click to move the whole army.</li>
+          <li><b>How do I win a fight?</b> Keep one group in front of the enemy and send another to flank them. A hit from behind can deal triple damage.</li>
+          <li><b>How do I get reinforcements?</b> Your reinforcement pool sends replacements for troops you lose. Villages you capture send extra troops.</li>
+        </ul>
+      </details>
+    </template>
+    <canvas id="game"></canvas>
+    <div id="hud" hidden></div>
+    <svg id="hud-icons" width="0" height="0" aria-hidden="true" style="position: absolute">
+      <defs>
+        <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" /><path d="M12 8v4l3 2" /></symbol>
+        <symbol id="i-ring" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" /><circle cx="12" cy="12" r="3" /></symbol>
+        <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4" /><path d="M5 4h11l-2 4 2 4H5" /></symbol>
+        <symbol id="i-hourglass" viewBox="0 0 24 24"><path d="M7 4h10M7 20h10M8 4c0 5 8 5 8 8s-8 3-8 8M16 4c0 5-8 5-8 8" /></symbol>
+        <symbol id="i-swords" viewBox="0 0 24 24"><path d="M4 4l9 9M20 4l-9 9M14 10l6 6-2 2-6-6M10 14l-6 6 2 2 6-6" /></symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z" /></symbol>
+        <symbol id="i-fullscreen" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5M9 9l-4-4M15 9l4-4M9 15l-4 4M15 15l4 4" /></symbol>
+        <symbol id="i-fullscreen-exit" viewBox="0 0 24 24"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" /></symbol>
+        <symbol id="i-exit" viewBox="0 0 24 24"><path d="M14 4H6v16h8M10 12h9M16 8l4 4-4 4" /></symbol>
+        <symbol id="i-crown" viewBox="0 0 24 24"><path d="M4 18h16M4 18l-1-9 5 4 4-7 4 7 5-4-1 9" /></symbol>
+        <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4l9 16H3z" /><path d="M12 10v4M12 17v.5" /></symbol>
+        <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" /></symbol>
+        <symbol id="i-next" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" /></symbol>
+        <symbol id="i-replay" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 1 2.3 5.6M4 12V6M4 12h6" /></symbol>
+      </defs>
+    </svg>
+    <div id="rotate-overlay" role="alertdialog" aria-label="Turn your device sideways">
+      <svg class="rotate-glyph" viewBox="0 0 48 48" aria-hidden="true"><rect x="16" y="6" width="16" height="28" rx="3" /><path d="M8 30a16 16 0 0 0 26 10M40 18A16 16 0 0 0 14 8" /><path d="M34 36l1 5-5 1M14 12l-1-5 5-1" /></svg>
+      <p>Turn your device sideways to play.</p>
+      <p class="rotate-sub">If the screen stays upright, turn off rotation lock.</p>
+    </div>
+    <script type="module" src="/src/app/main.ts"></script>
+  </body>
+</html>

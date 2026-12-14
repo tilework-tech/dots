@@ -1,0 +1,660 @@
+/*
+ * In-match HUD: an HTML/SVG overlay above the game canvas, themed as the pencil
+ * "operational overlay" (Study A — blueprint bar). The container ignores pointer
+ * input so drags reach the canvas; only the controls re-enable it. All colours are
+ * the render palette (paper / graphite / cobalt / vermilion) restated here for the
+ * DOM side, matching the canvas `COLORS`.
+ */
+#hud {
+  --paper: #f4f0e6;
+  --graphite: #26313b;
+  --obstacle: #d8d2c5;
+  --scrim: rgba(244, 240, 230, 0.92);
+  --amber: #f59e0b;
+  --rule: #c9c2b2;
+  --muted: #58646b;
+  --danger: #c2410c;
+  --warn: #b45309;
+
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  padding: var(--game-safe-top) var(--game-safe-right) var(--game-safe-bottom) var(--game-safe-left);
+  color: var(--graphite);
+  font-family: system-ui, sans-serif;
+  -webkit-user-select: none;
+  user-select: none;
+}
+#hud[hidden] {
+  display: none;
+}
+/* The `hidden` attribute must win over the class `display` rules below, so a
+ * toggled-off control (banner, overtime, objective…) actually disappears.
+ * Id + attribute specificity beats the bare class selectors. */
+#hud [hidden] {
+  display: none;
+}
+#hud button,
+#hud .hud-control {
+  pointer-events: auto;
+}
+
+/* SVG icon defaults — thin graphite strokes, round caps, sized to the font. */
+.hud-ico {
+  width: 1em;
+  height: 1em;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  display: block;
+  flex: none;
+}
+
+/* ---- Top blueprint bar ---- */
+.hud-topbar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px calc(clamp(12px, 2vw, 22px) + var(--game-safe-right)) 10px calc(clamp(12px, 2vw, 22px) + var(--game-safe-left));
+  border-bottom: 1px solid var(--rule);
+  background: linear-gradient(var(--scrim), rgba(244, 240, 230, 0.28));
+}
+.hud-spacer {
+  flex: 1 1 0;
+}
+.hud-left,
+.hud-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.hud-right {
+  justify-content: flex-end;
+}
+
+/* One side's readout: team dot + letter + count + thin team track. */
+.hud-unit {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.hud-unit--right {
+  flex-direction: row-reverse;
+}
+.hud-readout {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.hud-readout--right {
+  flex-direction: row-reverse;
+}
+.hud-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--team);
+  flex: none;
+}
+.hud-side {
+  font: 600 12px/1 system-ui, sans-serif;
+  letter-spacing: 0.16em;
+  color: var(--team);
+}
+.hud-count-wrap {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+.hud-label {
+  color: var(--muted);
+  font: 600 10px/1.1 system-ui, sans-serif;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.hud-count {
+  font: 600 clamp(18px, 2.6vh, 24px) / 1 ui-monospace, "SFMono-Regular", Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+  color: var(--graphite);
+}
+.hud-track {
+  height: 2px;
+  width: clamp(28px, 4vw, 50px);
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--team), transparent);
+}
+.hud-readout--right .hud-track {
+  background: linear-gradient(270deg, var(--team), transparent);
+}
+
+/* Objective tally chips (control ring / capture flag). */
+.hud-chips {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.hud-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 22px;
+  padding: 0 8px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: rgba(244, 240, 230, 0.7);
+  color: var(--team);
+  font: 600 12px/1 ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+.hud-chip .hud-ico {
+  width: 13px;
+  height: 13px;
+}
+
+/* Control-score race (KOTH / domination): the score chip carries a pencil fill toward
+   the target with ticks at the 80% and 90% warnings, and the side's current rate. */
+.hud-race {
+  gap: 6px;
+}
+.hud-race-bar {
+  position: relative;
+  width: clamp(48px, 6vw, 84px);
+  height: 7px;
+  border: 1px solid var(--graphite);
+  border-radius: 2px 3px 2px 3px;
+  background: repeating-linear-gradient(-55deg, transparent 0 3px, rgba(38, 49, 59, 0.12) 3px 4px);
+  overflow: hidden;
+}
+.hud-race-bar i {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: repeating-linear-gradient(-55deg, var(--team) 0 2px, color-mix(in srgb, var(--team) 60%, transparent) 2px 3px);
+}
+.hud-race-bar b {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 80%;
+  width: 1px;
+  background: var(--graphite);
+  opacity: 0.45;
+}
+.hud-race-bar b + b {
+  left: 90%;
+}
+.hud-unit--right .hud-race-bar i {
+  inset: 0 0 0 auto;
+}
+.hud-unit--right .hud-race-bar b {
+  left: 20%;
+}
+.hud-unit--right .hud-race-bar b + b {
+  left: 10%;
+}
+.hud-race-rate {
+  color: var(--muted);
+  font-size: 11px;
+}
+.hud-race-head {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-width: 7.5em;
+}
+.hud-eta {
+  color: var(--team);
+  font: 700 12px/1.1 ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.hud-eta-who {
+  font-family: system-ui, sans-serif;
+  margin-right: 2px;
+}
+
+/* Clock, centered in the bar. */
+.hud-clock {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.hud-clock[hidden] {
+  display: none;
+}
+.hud-clock-label {
+  max-width: 4em;
+}
+.hud-clock .hud-ico {
+  width: 18px;
+  height: 18px;
+  color: var(--muted);
+}
+.hud-time {
+  font: 600 clamp(20px, 3vh, 26px) / 1 ui-monospace, "SFMono-Regular", Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+/* ---- Shared button chrome ---- */
+.hud-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 40px;
+  min-width: 40px;
+  padding: 0 13px;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  background: rgba(244, 240, 230, 0.85);
+  color: var(--graphite);
+  font: 600 12px/1 system-ui, sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  backdrop-filter: blur(2px);
+}
+.hud-btn:hover {
+  border-color: var(--graphite);
+}
+.hud-btn:focus-visible {
+  outline: 2px solid #365778;
+  outline-offset: 2px;
+}
+.hud-btn .hud-ico {
+  width: 17px;
+  height: 17px;
+}
+.hud-icon-btn {
+  padding: 0;
+  justify-content: center;
+}
+.hud-primary {
+  background: #253b58;
+  border-color: #253b58;
+  color: var(--paper);
+}
+
+/* ---- Under-bar centered stack: center-side readouts, overtime, objective, loss warnings.
+   Spans the screen rather than centring with a transform, so the fixed objective strip
+   inside it is placed against the screen. ---- */
+.hud-underbar {
+  position: absolute;
+  top: calc(60px + var(--game-safe-top));
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  text-align: center;
+}
+.hud-center {
+  display: flex;
+  gap: 16px;
+}
+.hud-overtime {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--amber);
+  font: 700 12px/1 system-ui, sans-serif;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+.hud-objective {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 11px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: rgba(244, 240, 230, 0.82);
+  color: var(--muted);
+  font: 600 11px/1 system-ui, sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.hud-objective .hud-ico {
+  width: 14px;
+  height: 14px;
+  color: var(--graphite);
+}
+.hud-obj-role {
+  color: var(--graphite);
+}
+.hud-pips {
+  display: inline-flex;
+  gap: 4px;
+}
+.hud-pips i {
+  width: 7px;
+  height: 7px;
+  border: 1.5px solid var(--muted);
+  border-radius: 50%;
+}
+.hud-pips i.on {
+  background: var(--muted);
+}
+.hud-obj-setup {
+  color: var(--amber);
+}
+.hud-obj-bar {
+  width: 64px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--obstacle);
+  overflow: hidden;
+}
+.hud-obj-bar > i {
+  display: block;
+  height: 100%;
+  background: #ef4444;
+}
+
+/* Read out to screen readers only: the objective text, once per change. */
+.hud-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---- Loss warnings: amber once half the margin is gone, red and pulsing when the next step loses ---- */
+.hud-alerts {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+.hud-alerts:empty {
+  display: none;
+}
+.hud-alert {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font: 700 12px/1.2 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  color: var(--paper);
+}
+/* News that does not pause or warn (a village changing hands): a small paper slip with a
+   pencil mark in the new holder's colour, faded in and out over its few seconds. */
+.hud-notices {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  pointer-events: none;
+}
+.hud-notices:empty {
+  display: none;
+}
+.hud-notice {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 3px 11px 3px 8px;
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--notice-ink);
+  border-radius: 999px;
+  background: rgba(244, 240, 230, 0.92);
+  color: var(--graphite);
+  font: 700 12px/1.2 Georgia, serif;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  animation: hud-notice 3.4s ease-in-out both;
+}
+.hud-notice--loss {
+  color: var(--danger);
+}
+.hud-notice-mark {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border: 1.5px solid var(--notice-ink);
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--notice-ink) 35%, transparent);
+}
+@keyframes hud-notice {
+  0% { opacity: 0; transform: translateY(-4px); }
+  8%, 85% { opacity: 1; transform: none; }
+  100% { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hud-notice {
+    animation-name: hud-notice-fade;
+  }
+  @keyframes hud-notice-fade {
+    0%, 100% { opacity: 0; }
+    8%, 85% { opacity: 1; }
+  }
+}
+/* A one-off tip (the split hint), quieter than a warning. */
+.hud-hint {
+  padding: 4px 12px;
+  border-radius: 999px;
+  font: 700 12px/1.2 system-ui, sans-serif;
+  color: var(--paper);
+  background: rgba(20, 20, 20, 0.72);
+  pointer-events: none;
+}
+.hud-hint[hidden] {
+  display: none;
+}
+.hud-alert .hud-ico {
+  width: 14px;
+  height: 14px;
+}
+.hud-alert--warn {
+  background: var(--warn);
+}
+.hud-alert--good {
+  background: var(--graphite);
+}
+.hud-alert--danger {
+  background: var(--danger);
+  animation: hud-pulse 0.9s ease-in-out 3;
+}
+@keyframes hud-pulse {
+  50% {
+    transform: scale(1.08);
+    box-shadow: 0 0 0 6px rgba(194, 65, 12, 0.25);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hud-alert--danger {
+    animation: none;
+  }
+}
+
+/* ---- End-of-match banner ---- */
+.hud-banner {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: var(--scrim);
+  text-align: center;
+}
+.hud-crown {
+  width: 30px;
+  height: 30px;
+  color: var(--amber);
+}
+.hud-rule {
+  width: min(220px, 40vw);
+  height: 1px;
+  background: var(--rule);
+}
+.hud-title {
+  margin: 0;
+  font: 600 clamp(28px, 6vh, 44px) / 1 system-ui, sans-serif;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+.hud-sub {
+  margin: 0;
+  color: var(--muted);
+  font: 600 14px/1.35 system-ui, sans-serif;
+  max-width: min(90vw, 46ch);
+}
+.hud-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+/* ---- Result payoff: stars that land one by one, and the match's stats ---- */
+.hud-stars {
+  display: flex;
+  gap: 10px;
+}
+.hud-star .hud-ico {
+  width: clamp(30px, 7vh, 44px);
+  height: clamp(30px, 7vh, 44px);
+  color: var(--rule);
+}
+.hud-star--on .hud-ico {
+  color: var(--amber);
+  fill: var(--amber);
+}
+.hud-star--on {
+  animation: hud-star-in 0.35s cubic-bezier(0.2, 1.6, 0.4, 1) both;
+}
+@keyframes hud-star-in {
+  from {
+    transform: scale(0.2) rotate(-40deg);
+    opacity: 0;
+  }
+}
+.hud-star-note {
+  margin: 0;
+  color: var(--muted);
+  font: 600 12px/1.3 system-ui, sans-serif;
+  max-width: min(90vw, 60ch);
+  text-align: center;
+}
+.hud-stats {
+  display: flex;
+  gap: clamp(18px, 5vw, 40px);
+  margin: 0;
+}
+.hud-stats > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+.hud-stats dd {
+  margin: 0;
+  font: 600 clamp(18px, 4vh, 26px) / 1 ui-monospace, "SFMono-Regular", Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+.hud-stats dt {
+  color: var(--muted);
+  font: 600 10px/1 system-ui, sans-serif;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hud-star--on {
+    animation: none;
+  }
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  .hud-banner {
+    gap: 8px;
+  }
+  .hud-title {
+    font-size: clamp(22px, 7vh, 32px);
+  }
+}
+
+/* Short landscape phones: a slimmer top bar, and a smaller objective strip tucked
+   closer into the corner. */
+@media (orientation: landscape) and (max-height: 520px) {
+  .hud-topbar {
+    padding: 4px calc(clamp(10px, 2vw, 18px) + var(--game-safe-right)) 4px calc(clamp(10px, 2vw, 18px) + var(--game-safe-left));
+    gap: 10px;
+  }
+  .hud-track {
+    display: none;
+  }
+  .hud-count {
+    font-size: 18px;
+  }
+  .hud-underbar {
+    top: calc(48px + var(--game-safe-top));
+  }
+  .hud-alert {
+    font-size: 11px;
+    padding: 3px 10px;
+  }
+}
+
+/* Extend the fullscreen tap target without making the menu taller. */
+.hud-fullscreen {
+  position: relative;
+}
+.hud-fullscreen::before {
+  content: '';
+  position: absolute;
+  inset: -3px;
+}
+.hud-fullscreen[hidden] {
+  display: none;
+}
+
+/* iPhone Safari's one-time "add to home screen" hint, top centre over the menus; hidden
+   during a match so it never covers the clock or takes taps meant for the battlefield. */
+#hud:not([hidden]) ~ .home-screen-hint {
+  display: none;
+}
+.home-screen-hint {
+  position: fixed;
+  top: calc(env(safe-area-inset-top, 0px) + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 900;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: min(92vw, 560px);
+  padding: 6px 6px 6px 14px;
+  border: 1px solid #c9c1ae;
+  border-radius: 10px;
+  background: #fbf8f1;
+  color: #26313b;
+  font: 13px/1.35 system-ui, sans-serif;
+  box-shadow: 0 2px 10px rgba(38, 49, 59, 0.15);
+}
+.home-screen-hint button {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: 22px/1 system-ui, sans-serif;
+  cursor: pointer;
+}

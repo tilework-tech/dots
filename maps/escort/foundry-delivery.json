@@ -1,0 +1,350 @@
+{
+  "version": 1,
+  "bounds": {
+    "width": 320,
+    "height": 220
+  },
+  "symmetry": "none",
+  "presentation": {
+    "id": "foundry-delivery",
+    "name": "Foundry Delivery",
+    "description": "Stay near the cart as it turns past the workshop and heads through the exchange to the yard.",
+    "scenery": [
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 70
+          },
+          {
+            "x": 35,
+            "y": 70
+          },
+          {
+            "x": 110,
+            "y": 70
+          },
+          {
+            "x": 165,
+            "y": 110
+          },
+          {
+            "x": 225,
+            "y": 110
+          },
+          {
+            "x": 285,
+            "y": 145
+          },
+          {
+            "x": 320,
+            "y": 145
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 20
+          },
+          {
+            "x": 320,
+            "y": 20
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 205
+          },
+          {
+            "x": 320,
+            "y": 205
+          }
+        ]
+      },
+      {
+        "kind": "label",
+        "text": "WORKSHOP GATE",
+        "pos": {
+          "x": 50,
+          "y": 60
+        }
+      },
+      {
+        "kind": "label",
+        "text": "EXCHANGE",
+        "pos": {
+          "x": 174,
+          "y": 98
+        }
+      },
+      {
+        "kind": "label",
+        "text": "RECEIVING YARD",
+        "pos": {
+          "x": 280,
+          "y": 134
+        }
+      }
+    ]
+  },
+  "entities": [
+    {
+      "kind": "spawnZone",
+      "id": "spawn-A",
+      "pos": {
+        "x": 22,
+        "y": 70
+      },
+      "radius": 12,
+      "side": "A"
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-B",
+      "pos": {
+        "x": 298,
+        "y": 145
+      },
+      "radius": 12,
+      "side": "B"
+    },
+    {
+      "kind": "payload",
+      "id": "cart",
+      "path": [
+        {
+          "x": 35,
+          "y": 70
+        },
+        {
+          "x": 110,
+          "y": 70
+        },
+        {
+          "x": 165,
+          "y": 110
+        },
+        {
+          "x": 225,
+          "y": 110
+        },
+        {
+          "x": 285,
+          "y": 145
+        }
+      ],
+      "side": "A",
+      "progressTicks": 4909,
+      "radius": 10,
+      "rollbackPerTick": 1,
+      "rollbackGraceTicks": 300,
+      "checkpoints": [
+        1636,
+        3273
+      ]
+    },
+    {
+      "kind": "obstacle",
+      "id": "parked-wagon",
+      "pos": {
+        "x": 110,
+        "y": 20
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 14.0,
+        "halfHeight": 3.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "receiving-wagon",
+      "pos": {
+        "x": 70,
+        "y": 205
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 14.0,
+        "halfHeight": 3.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "workshop",
+      "pos": {
+        "x": 80,
+        "y": 125
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 22.0,
+        "halfHeight": 15.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "machine-hall",
+      "pos": {
+        "x": 170,
+        "y": 50
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 20.0,
+        "halfHeight": 13.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "freight-store",
+      "pos": {
+        "x": 245,
+        "y": 55
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 21.0,
+        "halfHeight": 15.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "receiving-store",
+      "pos": {
+        "x": 260,
+        "y": 180
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 20.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "machinery",
+      "pos": {
+        "x": 130,
+        "y": 160
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 5.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "cargo",
+      "pos": {
+        "x": 45,
+        "y": 173
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 5.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "loading-dock",
+      "pos": {
+        "x": 80,
+        "y": 147
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 20.0,
+        "halfHeight": 2.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "region",
+      "id": "keep",
+      "shape": "circle",
+      "pos": {
+        "x": 298,
+        "y": 145
+      },
+      "radius": 19,
+      "ground": "height"
+    },
+    {
+      "kind": "region",
+      "id": "redoubt",
+      "shape": "circle",
+      "pos": {
+        "x": 225,
+        "y": 110
+      },
+      "radius": 16,
+      "ground": "cover"
+    },
+    {
+      "kind": "region",
+      "id": "ridge",
+      "shape": "circle",
+      "pos": {
+        "x": 285,
+        "y": 145
+      },
+      "radius": 14,
+      "ground": "height"
+    }
+  ]
+}

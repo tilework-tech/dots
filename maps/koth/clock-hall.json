@@ -1,0 +1,524 @@
+{
+  "version": 1,
+  "bounds": {
+    "width": 220,
+    "height": 180
+  },
+  "symmetry": "rot180",
+  "presentation": {
+    "id": "clock-hall",
+    "name": "Clock Hall",
+    "description": "Enter the hall past the ticket offices or take the platforms to the north and south doors.",
+    "scenery": [
+      {
+        "kind": "floor",
+        "pos": {
+          "x": 110,
+          "y": 90
+        },
+        "width": 64,
+        "height": 64
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 22
+          },
+          {
+            "x": 220,
+            "y": 22
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 158
+          },
+          {
+            "x": 220,
+            "y": 158
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 22
+          },
+          {
+            "x": 30,
+            "y": 39
+          },
+          {
+            "x": 88,
+            "y": 39
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 220,
+            "y": 158
+          },
+          {
+            "x": 190,
+            "y": 141
+          },
+          {
+            "x": 132,
+            "y": 141
+          }
+        ]
+      },
+      {
+        "kind": "platform",
+        "pos": {
+          "x": 58,
+          "y": 31
+        },
+        "width": 62,
+        "height": 7
+      },
+      {
+        "kind": "platform",
+        "pos": {
+          "x": 162,
+          "y": 149
+        },
+        "width": 62,
+        "height": 7
+      },
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 47,
+          "y": 90
+        },
+        "width": 48,
+        "height": 16
+      },
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 173,
+          "y": 90
+        },
+        "width": 48,
+        "height": 16
+      },
+      {
+        "kind": "label",
+        "text": "CLOCK HALL",
+        "pos": {
+          "x": 110,
+          "y": 82
+        }
+      },
+      {
+        "kind": "label",
+        "text": "WEST TICKETS",
+        "pos": {
+          "x": 54,
+          "y": 74
+        }
+      },
+      {
+        "kind": "label",
+        "text": "EAST TICKETS",
+        "pos": {
+          "x": 166,
+          "y": 106
+        }
+      },
+      {
+        "kind": "label",
+        "text": "PLATFORM 1",
+        "pos": {
+          "x": 58,
+          "y": 32
+        }
+      },
+      {
+        "kind": "label",
+        "text": "PLATFORM 2",
+        "pos": {
+          "x": 162,
+          "y": 150
+        }
+      }
+    ]
+  },
+  "entities": [
+    {
+      "kind": "capturePoint",
+      "id": "hill",
+      "pos": {
+        "x": 110,
+        "y": 90
+      },
+      "radius": 13,
+      "owner": null,
+      "requires": {
+        "A": [
+          "hill"
+        ],
+        "B": [
+          "hill"
+        ]
+      }
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-A",
+      "pos": {
+        "x": 20,
+        "y": 90
+      },
+      "radius": 12,
+      "side": "A"
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-B",
+      "pos": {
+        "x": 200,
+        "y": 90
+      },
+      "radius": 12,
+      "side": "B"
+    },
+    {
+      "kind": "obstacle",
+      "id": "hall-h--1--1",
+      "pos": {
+        "x": 88.5,
+        "y": 58
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.5,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "hall-v--1--1",
+      "pos": {
+        "x": 78,
+        "y": 68.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 10.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "hall-h--1-1",
+      "pos": {
+        "x": 131.5,
+        "y": 58
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.5,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "hall-v--1-1",
+      "pos": {
+        "x": 78,
+        "y": 111.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 10.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "hall-h-1--1",
+      "pos": {
+        "x": 88.5,
+        "y": 122
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.5,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "hall-v-1--1",
+      "pos": {
+        "x": 142,
+        "y": 68.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 10.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "hall-h-1-1",
+      "pos": {
+        "x": 131.5,
+        "y": 122
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.5,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "hall-v-1-1",
+      "pos": {
+        "x": 142,
+        "y": 111.5
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 10.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "ticket-office",
+      "pos": {
+        "x": 54,
+        "y": 57
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 14.0,
+        "halfHeight": 10.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "ticket-office-opposite",
+      "pos": {
+        "x": 166,
+        "y": 123
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 14.0,
+        "halfHeight": 10.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "parcel-office",
+      "pos": {
+        "x": 155,
+        "y": 45
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 15.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "parcel-office-opposite",
+      "pos": {
+        "x": 65,
+        "y": 135
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 15.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "waiting-bench",
+      "pos": {
+        "x": 110,
+        "y": 64
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 7.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "obstacle",
+      "id": "waiting-bench-opposite",
+      "pos": {
+        "x": 110,
+        "y": 116
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 7.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "obstacle",
+      "id": "luggage",
+      "pos": {
+        "x": 49,
+        "y": 122
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 4.0,
+        "halfHeight": 4.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "luggage-opposite",
+      "pos": {
+        "x": 171,
+        "y": 58
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 4.0,
+        "halfHeight": 4.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "passenger-coach",
+      "pos": {
+        "x": 59,
+        "y": 22
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 12.5,
+        "halfHeight": 3.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "passenger-coach-opposite",
+      "pos": {
+        "x": 161,
+        "y": 158
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 12.5,
+        "halfHeight": 3.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    }
+  ]
+}

@@ -1,0 +1,503 @@
+{
+  "version": 1,
+  "bounds": {
+    "width": 320,
+    "height": 200
+  },
+  "symmetry": "none",
+  "presentation": {
+    "id": "depot-siege",
+    "name": "Depot Siege",
+    "description": "Start in the inspection yard. Turn at the freight exchange to reach the dispatch hall.",
+    "scenery": [
+      {
+        "kind": "floor",
+        "pos": {
+          "x": 245,
+          "y": 130
+        },
+        "width": 60,
+        "height": 60
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 22
+          },
+          {
+            "x": 320,
+            "y": 22
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 185
+          },
+          {
+            "x": 320,
+            "y": 185
+          }
+        ]
+      },
+      {
+        "kind": "label",
+        "text": "INSPECTION",
+        "pos": {
+          "x": 60,
+          "y": 60
+        }
+      },
+      {
+        "kind": "label",
+        "text": "FREIGHT EXCHANGE",
+        "pos": {
+          "x": 155,
+          "y": 100
+        }
+      },
+      {
+        "kind": "label",
+        "text": "DISPATCH",
+        "pos": {
+          "x": 250,
+          "y": 120
+        }
+      }
+    ]
+  },
+  "entities": [
+    {
+      "kind": "spawnZone",
+      "id": "spawn-A",
+      "pos": {
+        "x": 16,
+        "y": 70
+      },
+      "radius": 12,
+      "side": "A"
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-B",
+      "pos": {
+        "x": 260,
+        "y": 130
+      },
+      "radius": 12,
+      "side": "B"
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-0",
+      "pos": {
+        "x": 60,
+        "y": 70
+      },
+      "radius": 11,
+      "owner": "B",
+      "requires": {
+        "A": [
+          "cp-0"
+        ]
+      },
+      "capturableBy": [
+        "A"
+      ],
+      "lockOnCapture": true
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-1",
+      "pos": {
+        "x": 155,
+        "y": 110
+      },
+      "radius": 11,
+      "owner": "B",
+      "requires": {
+        "A": [
+          "cp-0"
+        ]
+      },
+      "capturableBy": [
+        "A"
+      ],
+      "lockOnCapture": true
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-2",
+      "pos": {
+        "x": 250,
+        "y": 130
+      },
+      "radius": 11,
+      "owner": "B",
+      "requires": {
+        "A": [
+          "cp-1"
+        ]
+      },
+      "capturableBy": [
+        "A"
+      ],
+      "lockOnCapture": true
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-h--1--1",
+      "pos": {
+        "x": 224.0,
+        "y": 100.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 9.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-v--1--1",
+      "pos": {
+        "x": 215.0,
+        "y": 109.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-h--1-1",
+      "pos": {
+        "x": 266.0,
+        "y": 100.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 9.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-v--1-1",
+      "pos": {
+        "x": 215.0,
+        "y": 151.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-h-1--1",
+      "pos": {
+        "x": 224.0,
+        "y": 160.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 9.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-v-1--1",
+      "pos": {
+        "x": 275.0,
+        "y": 109.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-h-1-1",
+      "pos": {
+        "x": 266.0,
+        "y": 160.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 9.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-v-1-1",
+      "pos": {
+        "x": 275.0,
+        "y": 151.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "wagon",
+      "pos": {
+        "x": 75,
+        "y": 22
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 14.0,
+        "halfHeight": 3.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "dispatch-wagon",
+      "pos": {
+        "x": 230,
+        "y": 185
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 14.0,
+        "halfHeight": 3.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "freight-store",
+      "pos": {
+        "x": 105,
+        "y": 145
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 20.0,
+        "halfHeight": 13.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "machine-shop",
+      "pos": {
+        "x": 170,
+        "y": 55
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 22.0,
+        "halfHeight": 13.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "cargo",
+      "pos": {
+        "x": 200,
+        "y": 88
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 6.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "inspection-fence",
+      "pos": {
+        "x": 65,
+        "y": 110
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 20.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "loading-apron",
+      "pos": {
+        "x": 105,
+        "y": 125
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 18.0,
+        "halfHeight": 2.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "region",
+      "id": "cover-cp-0",
+      "shape": "circle",
+      "ground": "cover",
+      "pos": {
+        "x": 66,
+        "y": 70
+      },
+      "radius": 11
+    },
+    {
+      "kind": "region",
+      "id": "cover-cp-1",
+      "shape": "circle",
+      "ground": "cover",
+      "pos": {
+        "x": 161,
+        "y": 110
+      },
+      "radius": 11
+    },
+    {
+      "kind": "region",
+      "id": "cover-cp-2",
+      "shape": "circle",
+      "ground": "cover",
+      "pos": {
+        "x": 256,
+        "y": 130
+      },
+      "radius": 11
+    },
+    {
+      "kind": "region",
+      "id": "high-ground",
+      "shape": "circle",
+      "ground": "height",
+      "pos": {
+        "x": 260,
+        "y": 130
+      },
+      "radius": 14
+    },
+    {
+      "kind": "obstacle",
+      "id": "approach-north",
+      "pos": {
+        "x": 132,
+        "y": 91
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.5,
+        "halfHeight": 11,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "stone-wall"
+    },
+    {
+      "kind": "obstacle",
+      "id": "approach-south",
+      "pos": {
+        "x": 132,
+        "y": 129
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.5,
+        "halfHeight": 11,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "stone-wall"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+#match-setup { position: fixed; inset: 0; overflow: auto; color: #29343b; background: #f4f0e6; font: 15px/1.5 system-ui, sans-serif; }
+#match-setup * { box-sizing: border-box; }
+.setup-shell { max-width: 1120px; margin: auto; padding: 48px max(24px, env(safe-area-inset-right)) 48px max(24px, env(safe-area-inset-left)); }
+#match-setup h1 { font-size: 28px; font-weight: 600; margin: 0 0 32px; }
+#match-setup label { display: block; margin: 20px 0 6px; }
+#match-setup button, #match-setup input, #match-setup select { font: inherit; border: 1px solid #b9b3a6; border-radius: 4px; min-height: 44px; background: #faf8f1; color: inherit; padding: 10px 12px; }
+#match-setup select { display: block; width: 100%; }
+#match-setup button, #match-setup summary { cursor: pointer; }
+#match-setup button:hover { background: #ecebe4; border-color: #58646b; }
+#match-setup :focus-visible { outline: 2px solid #365778; outline-offset: 3px; }
+#match-setup p { color: #58646b; font-size: 13px; margin: 10px 0; }
+#match-setup .mission { min-height: 39px; margin: 8px 0 0; }
+#match-setup .launch { display: block; width: 100%; margin: 20px 0 24px; background: #253f58; color: #fff; border-color: #253f58; font-weight: 600; }
+#match-setup .launch:hover { background: #304f6c; }
+#match-setup :disabled { opacity: .5; cursor: default; }
+#match-setup summary { min-height: 44px; padding: 12px 0; }
+.campaign-entry, .online-options, .controls-guide { max-width: 320px; }
+.campaign-entry, .online-options, .controls-guide { border-top: 1px solid #d6d0c2; }
+.campaign-entry { padding: 16px 0 8px; }
+.online-options[open], .controls-guide[open] { padding-bottom: 16px; }
+.online-unavailable { margin: 0; padding: 12px 0; }
+#match-setup .online, #match-setup .campaign-open { width: 100%; }
+.join-room div { display: flex; gap: 8px; }
+.join-room input { min-width: 0; width: 100%; text-transform: uppercase; }
+#match-setup .setup-error { color: #a23424; }
+.setup-error:empty { display: none; }
+.lobby-back { position: fixed; top: 20px; left: 20px; min-height: 44px; padding: 10px 16px; border: 1px solid #b9b3a6; border-radius: 4px; background: #faf8f1; color: #29343b; font: 15px system-ui, sans-serif; cursor: pointer; }
+.lobby-back:focus-visible { outline: 2px solid #365778; outline-offset: 3px; }
+@media (max-width: 480px) { .setup-shell { padding: 24px 20px; } #match-setup h1 { margin-bottom: 24px; } }
+
+@media (max-width: 760px) {
+  .setup-shell { max-width: 600px; }
+  .solo-setup { display: flex; flex-direction: column; }
+  .setup-choices, .setup-launch { width: 100%; }
+  .solo-setup .map-preview { margin-top: 24px; }
+  .campaign-entry, .online-options, .controls-guide { max-width: none; }
+}
+
+/* Short landscape phones: tighter rhythm on every setup-shell screen (the menu
+   and the campaign screen share it). Placed last so it wins over the max-width
+   stack above. */
+@media (orientation: landscape) and (max-height: 520px) {
+  .setup-shell {
+    max-width: none;
+    padding: max(10px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right)) max(10px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
+  }
+  #match-setup h1 { font-size: clamp(18px, 6vh, 24px); margin: 0 0 12px; }
+  #match-setup label { margin: 10px 0 4px; }
+  #match-setup .launch { margin: 12px 0; }
+}
+
+/* The main menu on short landscape phones: one screen, no scrolling to reach
+   anything. The solo choices and Play sit in the left column; the map preview,
+   Campaign, online play and How to play stack in the right one. The solo
+   section's own grid is dissolved so its children join the shell's columns. The
+   campaign screen reuses `.setup-shell` and keeps its own layout. */
+@media (orientation: landscape) and (max-height: 520px) {
+  #match-setup:not(.campaign-screen) .setup-shell {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas:
+      "title    preview"
+      "choices  preview"
+      "choices  campaign"
+      "choices  online"
+      "launch   guide";
+    grid-template-rows: auto auto auto auto 1fr;
+    column-gap: 20px;
+    align-items: start;
+  }
+  #match-setup:not(.campaign-screen) h1 { grid-area: title; margin: 0 0 6px; }
+  .solo-setup { display: contents; }
+  .setup-choices { grid-area: choices; }
+  .setup-launch { grid-area: launch; }
+  #match-setup:not(.campaign-screen) label { margin: 6px 0 2px; font-size: 13px; }
+  #match-setup:not(.campaign-screen) select { min-height: 40px; padding: 6px 10px; }
+  #match-setup .mission { min-height: 0; margin: 5px 0 0; font-size: 12px; line-height: 1.3; }
+  #match-setup:not(.campaign-screen) .launch { margin: 8px 0 0; }
+  .setup-error:empty { display: none; }
+  .solo-setup .map-preview {
+    grid-area: preview;
+    width: auto;
+    max-width: 100%;
+    max-height: 38svh;
+    justify-self: center;
+    margin: 0 0 6px;
+  }
+  .campaign-entry { grid-area: campaign; padding: 6px 0 0; }
+  .campaign-entry p { display: none; }
+  #match-setup .campaign-open { border-color: #253f58; font-weight: 600; }
+  .online-options { grid-area: online; }
+  .controls-guide { grid-area: guide; }
+  .campaign-entry, .online-options, .controls-guide { max-width: none; }
+  #match-setup:not(.campaign-screen) summary { min-height: 40px; padding: 9px 0; }
+}
+
+/* Online controls stay beside solo setup so joining needs no scrolling. */
+#match-setup:not(.campaign-screen) .setup-shell {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  grid-template-areas: "title title" "choices preview" "launch preview" "campaign online" "guide online";
+  column-gap: 48px;
+  align-items: start;
+}
+#match-setup:not(.campaign-screen) h1 { grid-area: title; }
+#match-setup:not(.campaign-screen) .solo-setup { display: contents; }
+#match-setup:not(.campaign-screen) .setup-choices { grid-area: choices; }
+#match-setup:not(.campaign-screen) .setup-launch { grid-area: launch; }
+#match-setup:not(.campaign-screen) .map-preview { grid-area: preview; }
+#match-setup:not(.campaign-screen) .campaign-entry { grid-area: campaign; }
+#match-setup:not(.campaign-screen) .online-options { grid-area: online; max-width: none; padding-top: 12px; }
+#match-setup:not(.campaign-screen) .controls-guide { grid-area: guide; }
+.online-options h2 { font-size: 17px; margin: 0 0 8px; }
+.online-options .join-room label { margin-top: 8px !important; }
+.online-lobby { position: fixed; inset: 0; display: grid; place-items: center; background: #f4f0e6; color: #29343b; font: 16px/1.4 system-ui, sans-serif; }
+.online-lobby-card { width: min(480px, calc(100% - 40px)); text-align: center; }
+.online-lobby h1 { font-size: clamp(22px, 5vh, 36px); margin: 0 0 12px; }
+.online-lobby input { box-sizing: border-box; user-select: text; -webkit-user-select: text; }
+.room-label { display: block; font-size: 13px; }
+.room-label input { display: block; width: 100%; background: #faf8f1; color: #253f58; border: 1px solid #b9b3a6; border-radius: 4px; font: 600 clamp(28px, 8vh, 64px)/1.4 ui-monospace, monospace; text-align: center; letter-spacing: .2em; padding: 4px; }
+.online-lobby button { display: block; width: 100%; min-height: 44px; padding: 12px; margin-top: 10px; border: 1px solid #b9b3a6; border-radius: 4px; background: #faf8f1; color: inherit; font: 600 16px system-ui; cursor: pointer; }
+.online-lobby .lobby-reinforcements { margin: 4px 0 0; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #6b6558; }
+.online-lobby .lobby-start { background: #253f58; color: white; }
+.online-lobby [hidden], .online-rematch[hidden] { display: none; }
+.online-lobby :focus-visible { outline: 2px solid #365778; outline-offset: 3px; }
+.online-lobby .room-link { width: 100%; padding: 8px; min-height: 44px; }
+.share-status { font-size: 13px; min-height: 18px; margin: 8px 0; }
+.lobby-back { z-index: 1; }
+.online-rematch { text-align: center; }
+.online-rematch p { max-width: 240px; font: 13px/1.4 system-ui; margin: 8px 0 0; }
+.online-rematch button:disabled { opacity: .65; }
+@media (max-width: 760px) and (orientation: portrait) {
+  #match-setup:not(.campaign-screen) .setup-shell { display: flex; flex-direction: column; gap: 12px; }
+  #match-setup:not(.campaign-screen) .setup-shell > *, .setup-choices, .setup-launch { width: 100%; }
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  #match-setup:not(.campaign-screen) .setup-shell {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas: "title preview" "choices campaign" "choices online" "launch online" "guide guide";
+    grid-template-rows: auto auto auto auto auto;
+    column-gap: 20px;
+  }
+  #match-setup:not(.campaign-screen) .map-preview { max-height: 19svh; margin: 0; }
+  #match-setup:not(.campaign-screen) .online-options { padding-top: 6px; }
+  .online-options h2 { font-size: 14px; margin-bottom: 4px; }
+  #match-setup .online-options p { display: none; }
+  #match-setup .online-options button, #match-setup .online-options input { padding: 6px 10px; }
+  .online-lobby-card { max-width: 420px; font-size: 14px; }
+  .lobby-actions { display: flex; gap: 8px; }
+  .lobby-map { margin: 6px 0; }
+  .online-lobby h1 { margin-bottom: 4px; }
+  .lobby-status { margin: 6px 0; }
+  .online-lobby button { margin-top: 6px; padding: 8px; }
+}

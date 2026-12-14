@@ -1,0 +1,490 @@
+{
+  "version": 1,
+  "bounds": {
+    "width": 260,
+    "height": 220
+  },
+  "symmetry": "rot180",
+  "presentation": {
+    "id": "station-district",
+    "name": "Station District",
+    "description": "Use the platforms to get from the ticket forecourt to the parcel yard without crossing the concourse.",
+    "scenery": [
+      {
+        "kind": "floor",
+        "pos": {
+          "x": 130,
+          "y": 110
+        },
+        "width": 64,
+        "height": 64
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 16
+          },
+          {
+            "x": 260,
+            "y": 16
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 204
+          },
+          {
+            "x": 260,
+            "y": 204
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 16
+          },
+          {
+            "x": 30,
+            "y": 32
+          },
+          {
+            "x": 115,
+            "y": 32
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 260,
+            "y": 204
+          },
+          {
+            "x": 230,
+            "y": 188
+          },
+          {
+            "x": 145,
+            "y": 188
+          }
+        ]
+      },
+      {
+        "kind": "platform",
+        "pos": {
+          "x": 68,
+          "y": 24
+        },
+        "width": 78,
+        "height": 6
+      },
+      {
+        "kind": "platform",
+        "pos": {
+          "x": 192,
+          "y": 196
+        },
+        "width": 78,
+        "height": 6
+      },
+      {
+        "kind": "label",
+        "text": "TICKET FORECOURT",
+        "pos": {
+          "x": 75,
+          "y": 56
+        }
+      },
+      {
+        "kind": "label",
+        "text": "CONCOURSE",
+        "pos": {
+          "x": 130,
+          "y": 102
+        }
+      },
+      {
+        "kind": "label",
+        "text": "PARCEL YARD",
+        "pos": {
+          "x": 185,
+          "y": 170
+        }
+      }
+    ]
+  },
+  "entities": [
+    {
+      "kind": "spawnZone",
+      "id": "spawn-A",
+      "pos": {
+        "x": 22,
+        "y": 110.0
+      },
+      "radius": 12,
+      "side": "A"
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-B",
+      "pos": {
+        "x": 238,
+        "y": 110.0
+      },
+      "radius": 12,
+      "side": "B"
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-0",
+      "pos": {
+        "x": 75,
+        "y": 65
+      },
+      "radius": 11,
+      "owner": null,
+      "requires": {
+        "A": [
+          "cp-0"
+        ],
+        "B": [
+          "cp-0"
+        ]
+      }
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-1",
+      "pos": {
+        "x": 130,
+        "y": 110
+      },
+      "radius": 11,
+      "owner": null,
+      "requires": {
+        "A": [
+          "cp-1"
+        ],
+        "B": [
+          "cp-1"
+        ]
+      }
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-2",
+      "pos": {
+        "x": 185,
+        "y": 155
+      },
+      "radius": 11,
+      "owner": null,
+      "requires": {
+        "A": [
+          "cp-2"
+        ],
+        "B": [
+          "cp-2"
+        ]
+      }
+    },
+    {
+      "kind": "obstacle",
+      "id": "concourse-h--1--1",
+      "pos": {
+        "x": 108.0,
+        "y": 78.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "concourse-v--1--1",
+      "pos": {
+        "x": 98.0,
+        "y": 88.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 10.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "concourse-h--1-1",
+      "pos": {
+        "x": 152.0,
+        "y": 78.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "concourse-v--1-1",
+      "pos": {
+        "x": 98.0,
+        "y": 132.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 10.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "concourse-h-1--1",
+      "pos": {
+        "x": 108.0,
+        "y": 142.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "concourse-v-1--1",
+      "pos": {
+        "x": 162.0,
+        "y": 88.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 10.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "concourse-h-1-1",
+      "pos": {
+        "x": 152.0,
+        "y": 142.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "concourse-v-1-1",
+      "pos": {
+        "x": 162.0,
+        "y": 132.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 10.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "coach",
+      "pos": {
+        "x": 100,
+        "y": 16
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 12.5,
+        "halfHeight": 3.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "coach-opposite",
+      "pos": {
+        "x": 160,
+        "y": 204
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 12.5,
+        "halfHeight": 3.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "ticket-office",
+      "pos": {
+        "x": 42,
+        "y": 48
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 11.0,
+        "halfHeight": 7.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "ticket-office-opposite",
+      "pos": {
+        "x": 218,
+        "y": 172
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 11.0,
+        "halfHeight": 7.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "parcel-depot",
+      "pos": {
+        "x": 62,
+        "y": 153
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 15.0,
+        "halfHeight": 11.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "parcel-depot-opposite",
+      "pos": {
+        "x": 198,
+        "y": 67
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 15.0,
+        "halfHeight": 11.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "hall-bench",
+      "pos": {
+        "x": 130,
+        "y": 83
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 7.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "obstacle",
+      "id": "hall-bench-opposite",
+      "pos": {
+        "x": 130,
+        "y": 137
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 7.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    }
+  ]
+}

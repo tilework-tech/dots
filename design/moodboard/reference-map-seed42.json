@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "bounds": {
+    "width": 261.57872331514955,
+    "height": 48
+  },
+  "symmetry": "rot180",
+  "entities": [
+    {
+      "kind": "capturePoint",
+      "id": "cp-0",
+      "pos": {
+        "x": 24,
+        "y": 24
+      },
+      "radius": 10.404415007680655,
+      "startOwner": "A",
+      "owner": "A",
+      "capturableBy": "all",
+      "requires": {},
+      "lockOnCapture": false,
+      "capturingSide": null,
+      "captureProgress": 0
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-1",
+      "pos": {
+        "x": 77.39468082878739,
+        "y": 24
+      },
+      "radius": 9.793162235990167,
+      "startOwner": "A",
+      "owner": "A",
+      "capturableBy": "all",
+      "requires": {},
+      "lockOnCapture": false,
+      "capturingSide": null,
+      "captureProgress": 0
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-2",
+      "pos": {
+        "x": 130.78936165757477,
+        "y": 24
+      },
+      "radius": 11.40986317396164,
+      "startOwner": null,
+      "owner": null,
+      "capturableBy": "all",
+      "requires": {},
+      "lockOnCapture": false,
+      "capturingSide": null,
+      "captureProgress": 0
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-3",
+      "pos": {
+        "x": 184.18404248636216,
+        "y": 24
+      },
+      "radius": 9.793162235990167,
+      "startOwner": "B",
+      "owner": "B",
+      "capturableBy": "all",
+      "requires": {},
+      "lockOnCapture": false,
+      "capturingSide": null,
+      "captureProgress": 0
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-4",
+      "pos": {
+        "x": 237.57872331514955,
+        "y": 24
+      },
+      "radius": 10.404415007680655,
+      "startOwner": "B",
+      "owner": "B",
+      "capturableBy": "all",
+      "requires": {},
+      "lockOnCapture": false,
+      "capturingSide": null,
+      "captureProgress": 0
+    },
+    {
+      "kind": "obstacle",
+      "id": "wall-0-0",
+      "pos": {
+        "x": 50.69734041439369,
+        "y": 16.5
+      },
+      "radius": 6
+    },
+    {
+      "kind": "obstacle",
+      "id": "wall-0-1",
+      "pos": {
+        "x": 50.69734041439369,
+        "y": 31.5
+      },
+      "radius": 6
+    },
+    {
+      "kind": "obstacle",
+      "id": "wall-1-0",
+      "pos": {
+        "x": 104.09202124318108,
+        "y": 16.5
+      },
+      "radius": 6
+    },
+    {
+      "kind": "obstacle",
+      "id": "wall-1-1",
+      "pos": {
+        "x": 104.09202124318108,
+        "y": 31.5
+      },
+      "radius": 6
+    },
+    {
+      "kind": "obstacle",
+      "id": "wall-2-0",
+      "pos": {
+        "x": 157.48670207196847,
+        "y": 16.5
+      },
+      "radius": 6
+    },
+    {
+      "kind": "obstacle",
+      "id": "wall-2-1",
+      "pos": {
+        "x": 157.48670207196847,
+        "y": 31.5
+      },
+      "radius": 6
+    },
+    {
+      "kind": "obstacle",
+      "id": "wall-3-0",
+      "pos": {
+        "x": 210.88138290075585,
+        "y": 16.5
+      },
+      "radius": 6
+    },
+    {
+      "kind": "obstacle",
+      "id": "wall-3-1",
+      "pos": {
+        "x": 210.88138290075585,
+        "y": 31.5
+      },
+      "radius": 6
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-A",
+      "pos": {
+        "x": 12,
+        "y": 24
+      },
+      "radius": 4,
+      "side": "A"
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-B",
+      "pos": {
+        "x": 249.57872331514955,
+        "y": 24
+      },
+      "radius": 4,
+      "side": "B"
+    }
+  ]
+}

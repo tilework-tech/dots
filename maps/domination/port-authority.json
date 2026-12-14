@@ -1,0 +1,349 @@
+{
+  "version": 1,
+  "bounds": {
+    "width": 260,
+    "height": 220
+  },
+  "symmetry": "rot180",
+  "presentation": {
+    "id": "port-authority",
+    "name": "Port Authority",
+    "description": "Follow the waterfront to reach the two outer points without crossing the junction.",
+    "scenery": [
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 185,
+          "y": 50
+        },
+        "width": 118,
+        "height": 12
+      },
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 75,
+          "y": 170
+        },
+        "width": 118,
+        "height": 12
+      },
+      {
+        "kind": "label",
+        "text": "INLAND GATE",
+        "pos": {
+          "x": 75,
+          "y": 45
+        }
+      },
+      {
+        "kind": "label",
+        "text": "CUSTOMS JUNCTION",
+        "pos": {
+          "x": 130,
+          "y": 101
+        }
+      },
+      {
+        "kind": "label",
+        "text": "EXPORT QUAY",
+        "pos": {
+          "x": 185,
+          "y": 179
+        }
+      }
+    ]
+  },
+  "entities": [
+    {
+      "kind": "spawnZone",
+      "id": "spawn-A",
+      "pos": {
+        "x": 22,
+        "y": 110.0
+      },
+      "radius": 12,
+      "side": "A"
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-B",
+      "pos": {
+        "x": 238,
+        "y": 110.0
+      },
+      "radius": 12,
+      "side": "B"
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-0",
+      "pos": {
+        "x": 75,
+        "y": 55
+      },
+      "radius": 11,
+      "owner": null,
+      "requires": {
+        "A": [
+          "cp-0"
+        ],
+        "B": [
+          "cp-0"
+        ]
+      }
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-1",
+      "pos": {
+        "x": 130,
+        "y": 110
+      },
+      "radius": 11,
+      "owner": null,
+      "requires": {
+        "A": [
+          "cp-1"
+        ],
+        "B": [
+          "cp-1"
+        ]
+      }
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-2",
+      "pos": {
+        "x": 185,
+        "y": 165
+      },
+      "radius": 11,
+      "owner": null,
+      "requires": {
+        "A": [
+          "cp-2"
+        ],
+        "B": [
+          "cp-2"
+        ]
+      }
+    },
+    {
+      "kind": "obstacle",
+      "id": "basin",
+      "pos": {
+        "x": 185,
+        "y": 18
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 65.0,
+        "halfHeight": 18.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "water"
+    },
+    {
+      "kind": "obstacle",
+      "id": "basin-opposite",
+      "pos": {
+        "x": 75,
+        "y": 202
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 65.0,
+        "halfHeight": 18.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "water"
+    },
+    {
+      "kind": "obstacle",
+      "id": "quay-wall",
+      "pos": {
+        "x": 185,
+        "y": 38
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 65.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "seawall"
+    },
+    {
+      "kind": "obstacle",
+      "id": "quay-wall-opposite",
+      "pos": {
+        "x": 75,
+        "y": 182
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 65.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "seawall"
+    },
+    {
+      "kind": "obstacle",
+      "id": "pier",
+      "pos": {
+        "x": 165,
+        "y": 32
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 14.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "pier"
+    },
+    {
+      "kind": "obstacle",
+      "id": "pier-opposite",
+      "pos": {
+        "x": 95,
+        "y": 188
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 14.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "pier"
+    },
+    {
+      "kind": "obstacle",
+      "id": "bonded-warehouse",
+      "pos": {
+        "x": 88,
+        "y": 125
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 16.0,
+        "halfHeight": 12.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "bonded-warehouse-opposite",
+      "pos": {
+        "x": 172,
+        "y": 95
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 16.0,
+        "halfHeight": 12.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "gatehouse",
+      "pos": {
+        "x": 42,
+        "y": 55
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 9.0,
+        "halfHeight": 13.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "gatehouse-opposite",
+      "pos": {
+        "x": 218,
+        "y": 165
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 9.0,
+        "halfHeight": 13.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "cargo",
+      "pos": {
+        "x": 65,
+        "y": 178
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 4.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "cargo-opposite",
+      "pos": {
+        "x": 195,
+        "y": 42
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 4.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    }
+  ]
+}

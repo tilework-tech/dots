@@ -1,0 +1,699 @@
+{
+  "version": 1,
+  "bounds": {
+    "width": 320,
+    "height": 220
+  },
+  "symmetry": "rot180",
+  "presentation": {
+    "id": "switchyard",
+    "name": "Switchyard",
+    "description": "Use the gaps between parked trains to reach the signal crossing.",
+    "scenery": [
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 34
+          },
+          {
+            "x": 320,
+            "y": 34
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 186
+          },
+          {
+            "x": 320,
+            "y": 186
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 34
+          },
+          {
+            "x": 34,
+            "y": 54
+          },
+          {
+            "x": 286,
+            "y": 54
+          },
+          {
+            "x": 320,
+            "y": 34
+          }
+        ]
+      },
+      {
+        "kind": "rail",
+        "points": [
+          {
+            "x": 0,
+            "y": 186
+          },
+          {
+            "x": 34,
+            "y": 166
+          },
+          {
+            "x": 286,
+            "y": 166
+          },
+          {
+            "x": 320,
+            "y": 186
+          }
+        ]
+      },
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 100,
+          "y": 80
+        },
+        "width": 42,
+        "height": 36
+      },
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 220,
+          "y": 140
+        },
+        "width": 42,
+        "height": 36
+      },
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 160,
+          "y": 110
+        },
+        "width": 42,
+        "height": 36
+      },
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 160,
+          "y": 110
+        },
+        "width": 302,
+        "height": 16
+      },
+      {
+        "kind": "label",
+        "text": "SWITCHYARD",
+        "pos": {
+          "x": 160,
+          "y": 12
+        }
+      },
+      {
+        "kind": "label",
+        "text": "LOADING COURT",
+        "pos": {
+          "x": 94,
+          "y": 116
+        }
+      },
+      {
+        "kind": "label",
+        "text": "MARSHALLING YARD",
+        "pos": {
+          "x": 100,
+          "y": 70
+        }
+      },
+      {
+        "kind": "label",
+        "text": "MARSHALLING YARD",
+        "pos": {
+          "x": 220,
+          "y": 150
+        }
+      },
+      {
+        "kind": "label",
+        "text": "SIGNAL CROSSING",
+        "pos": {
+          "x": 160,
+          "y": 104
+        }
+      }
+    ]
+  },
+  "entities": [
+    {
+      "kind": "capturePoint",
+      "id": "cp-0",
+      "pos": {
+        "x": 40,
+        "y": 110
+      },
+      "radius": 11,
+      "owner": "A"
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-1",
+      "pos": {
+        "x": 100,
+        "y": 80
+      },
+      "radius": 11,
+      "owner": "A"
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-2",
+      "pos": {
+        "x": 160,
+        "y": 110
+      },
+      "radius": 11,
+      "owner": null
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-3",
+      "pos": {
+        "x": 220,
+        "y": 140
+      },
+      "radius": 11,
+      "owner": "B"
+    },
+    {
+      "kind": "capturePoint",
+      "id": "cp-4",
+      "pos": {
+        "x": 280,
+        "y": 110
+      },
+      "radius": 11,
+      "owner": "B"
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-A",
+      "pos": {
+        "x": 20,
+        "y": 110.0
+      },
+      "radius": 12,
+      "side": "A"
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-B",
+      "pos": {
+        "x": 300,
+        "y": 110.0
+      },
+      "radius": 12,
+      "side": "B"
+    },
+    {
+      "kind": "obstacle",
+      "id": "freight-65",
+      "pos": {
+        "x": 65,
+        "y": 34
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.5,
+        "halfHeight": 3.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "freight-65-east",
+      "pos": {
+        "x": 255,
+        "y": 186
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.5,
+        "halfHeight": 3.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "freight-90",
+      "pos": {
+        "x": 90,
+        "y": 34
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.5,
+        "halfHeight": 3.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "freight-90-east",
+      "pos": {
+        "x": 230,
+        "y": 186
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.5,
+        "halfHeight": 3.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "freight-115",
+      "pos": {
+        "x": 115,
+        "y": 34
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.5,
+        "halfHeight": 3.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "freight-115-east",
+      "pos": {
+        "x": 205,
+        "y": 186
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.5,
+        "halfHeight": 3.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "siding-car",
+      "pos": {
+        "x": 182,
+        "y": 54
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 12.0,
+        "halfHeight": 3.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "siding-car-east",
+      "pos": {
+        "x": 138,
+        "y": 166
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 12.0,
+        "halfHeight": 3.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "freight-wagon"
+    },
+    {
+      "kind": "obstacle",
+      "id": "freight-depot",
+      "pos": {
+        "x": 94,
+        "y": 145
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 25.0,
+        "halfHeight": 13.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "freight-depot-east",
+      "pos": {
+        "x": 226,
+        "y": 75
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 25.0,
+        "halfHeight": 13.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "loading-dock",
+      "pos": {
+        "x": 94,
+        "y": 126
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 25.0,
+        "halfHeight": 3.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "obstacle",
+      "id": "loading-dock-east",
+      "pos": {
+        "x": 226,
+        "y": 94
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 25.0,
+        "halfHeight": 3.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "loading-platform"
+    },
+    {
+      "kind": "obstacle",
+      "id": "depot-office",
+      "pos": {
+        "x": 46,
+        "y": 145
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "depot-office-east",
+      "pos": {
+        "x": 274,
+        "y": 75
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 10.0,
+        "halfHeight": 9.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "signal-cabin",
+      "pos": {
+        "x": 160,
+        "y": 78
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 12.0,
+        "halfHeight": 6.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "signal-cabin-east",
+      "pos": {
+        "x": 160,
+        "y": 142
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 12.0,
+        "halfHeight": 6.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "yard-fence",
+      "pos": {
+        "x": 57,
+        "y": 71
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 14.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "yard-fence-east",
+      "pos": {
+        "x": 263,
+        "y": 149
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 14.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "yard-stack-a",
+      "pos": {
+        "x": 123,
+        "y": 106
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 4.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "yard-stack-a-east",
+      "pos": {
+        "x": 197,
+        "y": 114
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 4.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "yard-stack-b",
+      "pos": {
+        "x": 128,
+        "y": 86
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 4.0,
+        "halfHeight": 5.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "yard-stack-b-east",
+      "pos": {
+        "x": 192,
+        "y": 134
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 4.0,
+        "halfHeight": 5.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "loading-stack",
+      "pos": {
+        "x": 63,
+        "y": 126
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 4.5,
+        "halfHeight": 4.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "loading-stack-east",
+      "pos": {
+        "x": 257,
+        "y": 94
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 4.5,
+        "halfHeight": 4.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "outer-stack",
+      "pos": {
+        "x": 145,
+        "y": 194
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 9.0,
+        "halfHeight": 4.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "outer-stack-east",
+      "pos": {
+        "x": 175,
+        "y": 26
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 9.0,
+        "halfHeight": 4.5,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    }
+  ]
+}

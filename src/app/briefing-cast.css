@@ -1,0 +1,17 @@
+/* The briefing is readable in portrait; matches keep their orientation prompt. */
+body:has(.campaign-screen) #rotate-overlay { display: none; }
+
+.briefing-cast { margin: 0 0 18px; }
+#match-setup .briefing-cast-title { margin: 0 0 8px; font: 10px ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; color: #59656b; }
+.briefing-cast ul { display: flex; flex-wrap: wrap; gap: 12px; list-style: none; padding: 0; margin: 0; }
+.briefing-cast li { width: 76px; min-width: 0; }
+.briefing-cast img { display: block; width: 76px; height: 76px; object-fit: cover; border-radius: 2px; }
+.briefing-cast img[hidden] { display: none; }
+.briefing-cast-name { display: block; margin-top: 5px; font: 12px/1.25 Georgia, 'Times New Roman', serif; overflow-wrap: anywhere; color: #26313b; }
+.briefing-cast-side { display: block; margin-top: 3px; font: 10px ui-monospace, monospace; color: #91372f; }
+
+@media (orientation: landscape) and (max-height: 520px) {
+  .briefing-cast { order: 2; margin-bottom: 12px; }
+  .briefing-cast li { width: 64px; }
+  .briefing-cast img { width: 64px; height: 64px; }
+}

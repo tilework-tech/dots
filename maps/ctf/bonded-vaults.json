@@ -1,0 +1,633 @@
+{
+  "version": 1,
+  "bounds": {
+    "width": 300,
+    "height": 200
+  },
+  "symmetry": "rot180",
+  "presentation": {
+    "id": "bonded-vaults",
+    "name": "Bonded Vaults",
+    "description": "Carry the flag around the warehouse along the north quay or the south service road.",
+    "scenery": [
+      {
+        "kind": "floor",
+        "pos": {
+          "x": 55,
+          "y": 100
+        },
+        "width": 48,
+        "height": 56
+      },
+      {
+        "kind": "floor",
+        "pos": {
+          "x": 245,
+          "y": 100
+        },
+        "width": 48,
+        "height": 56
+      },
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 150,
+          "y": 61
+        },
+        "width": 104,
+        "height": 12
+      },
+      {
+        "kind": "paving",
+        "pos": {
+          "x": 150,
+          "y": 139
+        },
+        "width": 104,
+        "height": 12
+      },
+      {
+        "kind": "label",
+        "text": "WEST MANIFESTS",
+        "pos": {
+          "x": 55,
+          "y": 92
+        }
+      },
+      {
+        "kind": "label",
+        "text": "EAST MANIFESTS",
+        "pos": {
+          "x": 245,
+          "y": 108
+        }
+      },
+      {
+        "kind": "label",
+        "text": "NORTH QUAY",
+        "pos": {
+          "x": 150,
+          "y": 57
+        }
+      },
+      {
+        "kind": "label",
+        "text": "SOUTH SERVICE ROAD",
+        "pos": {
+          "x": 150,
+          "y": 148
+        }
+      }
+    ]
+  },
+  "entities": [
+    {
+      "kind": "spawnZone",
+      "id": "spawn-A",
+      "pos": {
+        "x": 22,
+        "y": 100.0
+      },
+      "radius": 12,
+      "side": "A"
+    },
+    {
+      "kind": "spawnZone",
+      "id": "spawn-B",
+      "pos": {
+        "x": 278,
+        "y": 100.0
+      },
+      "radius": 12,
+      "side": "B"
+    },
+    {
+      "kind": "region",
+      "id": "base-A",
+      "shape": "circle",
+      "pos": {
+        "x": 55,
+        "y": 100
+      },
+      "radius": 12
+    },
+    {
+      "kind": "flag",
+      "id": "flag-A",
+      "side": "A",
+      "home": {
+        "x": 55,
+        "y": 100
+      },
+      "goalRegionId": "base-B",
+      "radius": 3
+    },
+    {
+      "kind": "region",
+      "id": "base-B",
+      "shape": "circle",
+      "pos": {
+        "x": 245,
+        "y": 100
+      },
+      "radius": 12
+    },
+    {
+      "kind": "flag",
+      "id": "flag-B",
+      "side": "B",
+      "home": {
+        "x": 245,
+        "y": 100
+      },
+      "goalRegionId": "base-A",
+      "radius": 3
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-court-h--1--1",
+      "pos": {
+        "x": 37.0,
+        "y": 72.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-court-v--1--1",
+      "pos": {
+        "x": 31.0,
+        "y": 80.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 8.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-court-h--1-1",
+      "pos": {
+        "x": 73.0,
+        "y": 72.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-court-v--1-1",
+      "pos": {
+        "x": 31.0,
+        "y": 120.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 8.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-court-h-1--1",
+      "pos": {
+        "x": 37.0,
+        "y": 128.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-court-v-1--1",
+      "pos": {
+        "x": 79.0,
+        "y": 80.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 8.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-court-h-1-1",
+      "pos": {
+        "x": 73.0,
+        "y": 128.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-court-v-1-1",
+      "pos": {
+        "x": 79.0,
+        "y": 120.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 8.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-court-opposite-h--1--1",
+      "pos": {
+        "x": 227.0,
+        "y": 72.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-court-opposite-v--1--1",
+      "pos": {
+        "x": 221.0,
+        "y": 80.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 8.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-court-opposite-h--1-1",
+      "pos": {
+        "x": 263.0,
+        "y": 72.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-court-opposite-v--1-1",
+      "pos": {
+        "x": 221.0,
+        "y": 120.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 8.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-court-opposite-h-1--1",
+      "pos": {
+        "x": 227.0,
+        "y": 128.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-court-opposite-v-1--1",
+      "pos": {
+        "x": 269.0,
+        "y": 80.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 8.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-court-opposite-h-1-1",
+      "pos": {
+        "x": 263.0,
+        "y": 128.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 6.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "customs-court-opposite-v-1-1",
+      "pos": {
+        "x": 269.0,
+        "y": 120.0
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 1.0,
+        "halfHeight": 8.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "fence"
+    },
+    {
+      "kind": "obstacle",
+      "id": "basin",
+      "pos": {
+        "x": 150,
+        "y": 18
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 70.0,
+        "halfHeight": 18.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "water"
+    },
+    {
+      "kind": "obstacle",
+      "id": "basin-opposite",
+      "pos": {
+        "x": 150,
+        "y": 182
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 70.0,
+        "halfHeight": 18.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "water"
+    },
+    {
+      "kind": "obstacle",
+      "id": "quay-wall",
+      "pos": {
+        "x": 150,
+        "y": 38
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 70.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "seawall"
+    },
+    {
+      "kind": "obstacle",
+      "id": "quay-wall-opposite",
+      "pos": {
+        "x": 150,
+        "y": 162
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 70.0,
+        "halfHeight": 1.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "seawall"
+    },
+    {
+      "kind": "obstacle",
+      "id": "pier",
+      "pos": {
+        "x": 115,
+        "y": 32
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 13.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "pier"
+    },
+    {
+      "kind": "obstacle",
+      "id": "pier-opposite",
+      "pos": {
+        "x": 185,
+        "y": 168
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 13.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "pier"
+    },
+    {
+      "kind": "obstacle",
+      "id": "central-warehouse",
+      "pos": {
+        "x": 150,
+        "y": 100
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 17.0,
+        "halfHeight": 19.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "cargo",
+      "pos": {
+        "x": 100,
+        "y": 70
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 4.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "cargo-opposite",
+      "pos": {
+        "x": 200,
+        "y": 130
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 5.0,
+        "halfHeight": 4.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "cargo-stack"
+    },
+    {
+      "kind": "obstacle",
+      "id": "gatehouse",
+      "pos": {
+        "x": 36,
+        "y": 45
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 12.0,
+        "halfHeight": 8.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    },
+    {
+      "kind": "obstacle",
+      "id": "gatehouse-opposite",
+      "pos": {
+        "x": 264,
+        "y": 155
+      },
+      "footprint": {
+        "kind": "rect",
+        "halfWidth": 12.0,
+        "halfHeight": 8.0,
+        "axis": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      "appearance": "warehouse"
+    }
+  ]
+}

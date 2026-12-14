@@ -1,0 +1,3395 @@
+{
+ "version": 1,
+ "bounds": {
+  "width": 400,
+  "height": 260
+ },
+ "symmetry": "none",
+ "presentation": {
+  "id": "pass",
+  "name": "Greyfang Pass",
+  "description": "The enemy's fort across Greyfang Pass: the road through its west gate, a goat track under the crags to its postern, a gorge to its culvert; the war camp behind it.",
+  "scenery": [
+   {
+    "kind": "label",
+    "pos": {
+     "x": 150,
+     "y": 18
+    },
+    "text": "The goat track"
+   },
+   {
+    "kind": "label",
+    "pos": {
+     "x": 120,
+     "y": 72
+    },
+    "text": "Greyfang"
+   },
+   {
+    "kind": "label",
+    "pos": {
+     "x": 120,
+     "y": 122
+    },
+    "text": "The road"
+   },
+   {
+    "kind": "label",
+    "pos": {
+     "x": 214,
+     "y": 116
+    },
+    "text": "West gate"
+   },
+   {
+    "kind": "label",
+    "pos": {
+     "x": 288,
+     "y": 116
+    },
+    "text": "The map room"
+   },
+   {
+    "kind": "label",
+    "pos": {
+     "x": 318,
+     "y": 64
+    },
+    "text": "Postern"
+   },
+   {
+    "kind": "label",
+    "pos": {
+     "x": 368,
+     "y": 150
+    },
+    "text": "The camp"
+   },
+   {
+    "kind": "label",
+    "pos": {
+     "x": 110,
+     "y": 215
+    },
+    "text": "The gorge"
+   },
+   {
+    "kind": "label",
+    "pos": {
+     "x": 274,
+     "y": 200
+    },
+    "text": "Culvert"
+   },
+   {
+    "kind": "label",
+    "pos": {
+     "x": 24,
+     "y": 200
+    },
+    "text": "Friendly ground"
+   },
+   {
+    "kind": "label",
+    "pos": {
+     "x": 150,
+     "y": 58
+    },
+    "text": "Eagle Rock"
+   },
+   {
+    "kind": "cottage",
+    "pos": {
+     "x": 134,
+     "y": 47
+    },
+    "width": 14,
+    "height": 10
+   }
+  ]
+ },
+ "entities": [
+  {
+   "kind": "obstacle",
+   "id": "crag-1",
+   "pos": {
+    "x": 70,
+    "y": 10
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-2",
+   "pos": {
+    "x": 86,
+    "y": 10
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-3",
+   "pos": {
+    "x": 102,
+    "y": 10
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-4",
+   "pos": {
+    "x": 118,
+    "y": 10
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-5",
+   "pos": {
+    "x": 134,
+    "y": 10
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-6",
+   "pos": {
+    "x": 150,
+    "y": 10
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-7",
+   "pos": {
+    "x": 166,
+    "y": 10
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-8",
+   "pos": {
+    "x": 182,
+    "y": 10
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-9",
+   "pos": {
+    "x": 198,
+    "y": 10
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-10",
+   "pos": {
+    "x": 214,
+    "y": 10
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-11",
+   "pos": {
+    "x": 230,
+    "y": 10
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-12",
+   "pos": {
+    "x": 246,
+    "y": 10
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-13",
+   "pos": {
+    "x": 262,
+    "y": 10
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-14",
+   "pos": {
+    "x": 278,
+    "y": 10
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-15",
+   "pos": {
+    "x": 294,
+    "y": 10
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-16",
+   "pos": {
+    "x": 310,
+    "y": 10
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-17",
+   "pos": {
+    "x": 326,
+    "y": 10
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-18",
+   "pos": {
+    "x": 342,
+    "y": 10
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-19",
+   "pos": {
+    "x": 358,
+    "y": 10
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-20",
+   "pos": {
+    "x": 374,
+    "y": 10
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-21",
+   "pos": {
+    "x": 390,
+    "y": 10
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-low-1",
+   "pos": {
+    "x": 70,
+    "y": 28
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 12
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-low-2",
+   "pos": {
+    "x": 86,
+    "y": 28
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 12
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-low-3",
+   "pos": {
+    "x": 102,
+    "y": 28
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 12
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-low-4",
+   "pos": {
+    "x": 118,
+    "y": 28
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 12
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-low-5",
+   "pos": {
+    "x": 134,
+    "y": 28
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 12
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-low-6",
+   "pos": {
+    "x": 150,
+    "y": 28
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 12
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-low-7",
+   "pos": {
+    "x": 166,
+    "y": 28
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 12
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-low-8",
+   "pos": {
+    "x": 182,
+    "y": 28
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 12
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-low-9",
+   "pos": {
+    "x": 198,
+    "y": 28
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 12
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-low-10",
+   "pos": {
+    "x": 214,
+    "y": 28
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 12
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-low-11",
+   "pos": {
+    "x": 230,
+    "y": 28
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 12
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-low-12",
+   "pos": {
+    "x": 246,
+    "y": 28
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 12
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-low-13",
+   "pos": {
+    "x": 262,
+    "y": 28
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 12
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-low-14",
+   "pos": {
+    "x": 278,
+    "y": 28
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 12
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-low-15",
+   "pos": {
+    "x": 294,
+    "y": 28
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 12
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-low-16",
+   "pos": {
+    "x": 310,
+    "y": 28
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 12
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-low-17",
+   "pos": {
+    "x": 326,
+    "y": 28
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 12
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-low-18",
+   "pos": {
+    "x": 342,
+    "y": 28
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 12
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-low-19",
+   "pos": {
+    "x": 358,
+    "y": 28
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 12
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-low-20",
+   "pos": {
+    "x": 374,
+    "y": 28
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 12
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "crag-low-21",
+   "pos": {
+    "x": 390,
+    "y": 28
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 12
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "massif-1",
+   "pos": {
+    "x": 50,
+    "y": 68
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "massif-2",
+   "pos": {
+    "x": 66,
+    "y": 68
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "massif-3",
+   "pos": {
+    "x": 82,
+    "y": 68
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "massif-4",
+   "pos": {
+    "x": 98,
+    "y": 68
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "massif-5",
+   "pos": {
+    "x": 114,
+    "y": 68
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "massif-6",
+   "pos": {
+    "x": 130,
+    "y": 68
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "massif-7",
+   "pos": {
+    "x": 146,
+    "y": 68
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "massif-8",
+   "pos": {
+    "x": 162,
+    "y": 68
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "massif-9",
+   "pos": {
+    "x": 178,
+    "y": 68
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "massif-10",
+   "pos": {
+    "x": 194,
+    "y": 68
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "massif-11",
+   "pos": {
+    "x": 210,
+    "y": 68
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "massif-12",
+   "pos": {
+    "x": 226,
+    "y": 68
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "massif-13",
+   "pos": {
+    "x": 242,
+    "y": 68
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "massif-14",
+   "pos": {
+    "x": 258,
+    "y": 68
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "massif-15",
+   "pos": {
+    "x": 274,
+    "y": 68
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "massif-16",
+   "pos": {
+    "x": 290,
+    "y": 68
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "massif-east-1",
+   "pos": {
+    "x": 338,
+    "y": 72
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "massif-east-2",
+   "pos": {
+    "x": 354,
+    "y": 72
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "massif-east-3",
+   "pos": {
+    "x": 370,
+    "y": 72
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "massif-east-4",
+   "pos": {
+    "x": 386,
+    "y": 72
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "spur-1",
+   "pos": {
+    "x": 346,
+    "y": 30
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "spur-2",
+   "pos": {
+    "x": 342,
+    "y": 52
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "cliff-1",
+   "pos": {
+    "x": 50,
+    "y": 184
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "cliff-2",
+   "pos": {
+    "x": 66,
+    "y": 184
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "cliff-3",
+   "pos": {
+    "x": 82,
+    "y": 184
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "cliff-4",
+   "pos": {
+    "x": 98,
+    "y": 184
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "cliff-5",
+   "pos": {
+    "x": 114,
+    "y": 184
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "cliff-6",
+   "pos": {
+    "x": 130,
+    "y": 184
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "cliff-7",
+   "pos": {
+    "x": 146,
+    "y": 184
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "cliff-8",
+   "pos": {
+    "x": 162,
+    "y": 184
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "cliff-9",
+   "pos": {
+    "x": 178,
+    "y": 184
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "cliff-10",
+   "pos": {
+    "x": 194,
+    "y": 184
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "cliff-11",
+   "pos": {
+    "x": 210,
+    "y": 184
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "cliff-12",
+   "pos": {
+    "x": 226,
+    "y": 184
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "cliff-13",
+   "pos": {
+    "x": 242,
+    "y": 184
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "cliff-14",
+   "pos": {
+    "x": 258,
+    "y": 184
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "cliff-15",
+   "pos": {
+    "x": 290,
+    "y": 184
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "cliff-16",
+   "pos": {
+    "x": 306,
+    "y": 184
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "cliff-17",
+   "pos": {
+    "x": 322,
+    "y": 184
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "cliff-18",
+   "pos": {
+    "x": 338,
+    "y": 184
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "cliff-19",
+   "pos": {
+    "x": 354,
+    "y": 184
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "cliff-20",
+   "pos": {
+    "x": 370,
+    "y": 184
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "cliff-21",
+   "pos": {
+    "x": 386,
+    "y": 184
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 14
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "gorge-wall-west",
+   "pos": {
+    "x": 154.0,
+    "y": 200
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 102.0,
+    "halfHeight": 6,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "gorge-wall-east",
+   "pos": {
+    "x": 346.0,
+    "y": 200
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 54.0,
+    "halfHeight": 6,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "gorge-south",
+   "pos": {
+    "x": 200.0,
+    "y": 242.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 200.0,
+    "halfHeight": 18.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "rock"
+  },
+  {
+   "kind": "obstacle",
+   "id": "wall-west-n",
+   "pos": {
+    "x": 231.0,
+    "y": 101.5
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 3.0,
+    "halfHeight": 21.5,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "stone-wall"
+  },
+  {
+   "kind": "obstacle",
+   "id": "wall-west-s",
+   "pos": {
+    "x": 231.0,
+    "y": 156.5
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 3.0,
+    "halfHeight": 19.5,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "stone-wall"
+  },
+  {
+   "kind": "obstacle",
+   "id": "wall-east-n",
+   "pos": {
+    "x": 331.0,
+    "y": 94.5
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 3.0,
+    "halfHeight": 28.5,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "stone-wall"
+  },
+  {
+   "kind": "obstacle",
+   "id": "wall-east-s",
+   "pos": {
+    "x": 331.0,
+    "y": 156.5
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 3.0,
+    "halfHeight": 19.5,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "stone-wall"
+  },
+  {
+   "kind": "obstacle",
+   "id": "wall-north-w",
+   "pos": {
+    "x": 305.0,
+    "y": 75.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 9.0,
+    "halfHeight": 3.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "stone-wall"
+  },
+  {
+   "kind": "obstacle",
+   "id": "wall-north-e",
+   "pos": {
+    "x": 328.0,
+    "y": 75.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 6.0,
+    "halfHeight": 3.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "stone-wall"
+  },
+  {
+   "kind": "obstacle",
+   "id": "hall",
+   "pos": {
+    "x": 288.0,
+    "y": 91.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 12.0,
+    "halfHeight": 3.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "warehouse"
+  },
+  {
+   "kind": "obstacle",
+   "id": "guardhouse",
+   "pos": {
+    "x": 252.0,
+    "y": 152.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 8.0,
+    "halfHeight": 6.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "warehouse"
+  },
+  {
+   "kind": "obstacle",
+   "id": "stores",
+   "pos": {
+    "x": 309.0,
+    "y": 156.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 9.0,
+    "halfHeight": 6.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "cargo-stack"
+  },
+  {
+   "kind": "obstacle",
+   "id": "tent-1",
+   "pos": {
+    "x": 350.0,
+    "y": 100.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 6.0,
+    "halfHeight": 4.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "cargo-stack"
+  },
+  {
+   "kind": "obstacle",
+   "id": "tent-2",
+   "pos": {
+    "x": 378.0,
+    "y": 100.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 6.0,
+    "halfHeight": 4.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "cargo-stack"
+  },
+  {
+   "kind": "obstacle",
+   "id": "tent-3",
+   "pos": {
+    "x": 350.0,
+    "y": 160.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 6.0,
+    "halfHeight": 4.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "cargo-stack"
+  },
+  {
+   "kind": "obstacle",
+   "id": "tent-4",
+   "pos": {
+    "x": 378.0,
+    "y": 160.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 6.0,
+    "halfHeight": 4.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "cargo-stack"
+  },
+  {
+   "kind": "obstacle",
+   "id": "wood-1",
+   "pos": {
+    "x": 40,
+    "y": 92
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 8
+   },
+   "appearance": "woods"
+  },
+  {
+   "kind": "obstacle",
+   "id": "wood-2",
+   "pos": {
+    "x": 56,
+    "y": 104
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 7
+   },
+   "appearance": "woods"
+  },
+  {
+   "kind": "obstacle",
+   "id": "wood-3",
+   "pos": {
+    "x": 44,
+    "y": 166
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 8
+   },
+   "appearance": "woods"
+  },
+  {
+   "kind": "obstacle",
+   "id": "wood-4",
+   "pos": {
+    "x": 60,
+    "y": 156
+   },
+   "footprint": {
+    "kind": "circle",
+    "radius": 6
+   },
+   "appearance": "woods"
+  },
+  {
+   "kind": "spawnZone",
+   "id": "spawn-A",
+   "pos": {
+    "x": 18,
+    "y": 130
+   },
+   "radius": 6,
+   "side": "A"
+  },
+  {
+   "kind": "spawnZone",
+   "id": "spawn-B",
+   "pos": {
+    "x": 390,
+    "y": 130
+   },
+   "radius": 6,
+   "side": "B"
+  },
+  {
+   "kind": "capturePoint",
+   "id": "map-room",
+   "pos": {
+    "x": 288,
+    "y": 104
+   },
+   "radius": 7,
+   "requires": {
+    "A": [
+     "map-room"
+    ],
+    "B": [
+     "map-room"
+    ]
+   },
+   "capturableBy": []
+  },
+  {
+   "kind": "flag",
+   "id": "plans",
+   "home": {
+    "x": 282,
+    "y": 104
+   },
+   "side": "B",
+   "goalRegionId": "the-west",
+   "radius": 3,
+   "returnTicks": 1200
+  },
+  {
+   "kind": "region",
+   "id": "the-west",
+   "shape": "rect",
+   "pos": {
+    "x": 5,
+    "y": 112
+   },
+   "width": 10,
+   "height": 224,
+   "marked": true,
+   "owner": "A"
+  },
+  {
+   "kind": "region",
+   "id": "camp",
+   "shape": "rect",
+   "pos": {
+    "x": 366,
+    "y": 128
+   },
+   "width": 64,
+   "height": 80
+  },
+  {
+   "kind": "region",
+   "id": "east-road",
+   "shape": "circle",
+   "pos": {
+    "x": 390,
+    "y": 130
+   },
+   "radius": 6
+  },
+  {
+   "kind": "region",
+   "id": "west-gate",
+   "shape": "circle",
+   "pos": {
+    "x": 222,
+    "y": 130
+   },
+   "radius": 6
+  },
+  {
+   "kind": "region",
+   "id": "guardroom",
+   "shape": "circle",
+   "pos": {
+    "x": 264,
+    "y": 108
+   },
+   "radius": 5
+  },
+  {
+   "kind": "region",
+   "id": "hills-north",
+   "shape": "circle",
+   "pos": {
+    "x": 24,
+    "y": 44
+   },
+   "radius": 6
+  },
+  {
+   "kind": "region",
+   "id": "hills-south",
+   "shape": "circle",
+   "pos": {
+    "x": 24,
+    "y": 213
+   },
+   "radius": 6
+  },
+  {
+   "kind": "region",
+   "id": "goat-track",
+   "shape": "circle",
+   "pos": {
+    "x": 260,
+    "y": 46
+   },
+   "radius": 6
+  },
+  {
+   "kind": "region",
+   "id": "gorge",
+   "shape": "circle",
+   "pos": {
+    "x": 250,
+    "y": 214
+   },
+   "radius": 6
+  },
+  {
+   "kind": "region",
+   "id": "foothills",
+   "shape": "circle",
+   "pos": {
+    "x": 60,
+    "y": 130
+   },
+   "radius": 8
+  },
+  {
+   "kind": "region",
+   "id": "eagle-rock",
+   "shape": "circle",
+   "pos": {
+    "x": 150,
+    "y": 47
+   },
+   "radius": 5,
+   "vantage": 170
+  },
+  {
+   "kind": "region",
+   "id": "halfway",
+   "shape": "rect",
+   "pos": {
+    "x": 80,
+    "y": 130
+   },
+   "width": 140,
+   "height": 260
+  },
+  {
+   "kind": "unit",
+   "id": "ranger-1",
+   "pos": {
+    "x": 14,
+    "y": 122
+   },
+   "side": "A",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "ranger-2",
+   "pos": {
+    "x": 18,
+    "y": 122
+   },
+   "side": "A",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "ranger-3",
+   "pos": {
+    "x": 14,
+    "y": 127
+   },
+   "side": "A",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "ranger-4",
+   "pos": {
+    "x": 18,
+    "y": 127
+   },
+   "side": "A",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "ranger-5",
+   "pos": {
+    "x": 14,
+    "y": 132
+   },
+   "side": "A",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "ranger-6",
+   "pos": {
+    "x": 18,
+    "y": 132
+   },
+   "side": "A",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "ranger-7",
+   "pos": {
+    "x": 14,
+    "y": 137
+   },
+   "side": "A",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "ranger-8",
+   "pos": {
+    "x": 18,
+    "y": 137
+   },
+   "side": "A",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "road-patrol",
+   "pos": {
+    "x": 80,
+    "y": 126
+   },
+   "side": "B",
+   "role": "combatant",
+   "path": [
+    {
+     "x": 200,
+     "y": 126
+    },
+    {
+     "x": 200.0,
+     "y": 134.0
+    },
+    {
+     "x": 80.0,
+     "y": 134.0
+    },
+    {
+     "x": 80,
+     "y": 126
+    },
+    {
+     "x": 200,
+     "y": 126
+    },
+    {
+     "x": 200.0,
+     "y": 134.0
+    },
+    {
+     "x": 80.0,
+     "y": 134.0
+    },
+    {
+     "x": 80,
+     "y": 126
+    },
+    {
+     "x": 200,
+     "y": 126
+    },
+    {
+     "x": 200.0,
+     "y": 134.0
+    },
+    {
+     "x": 80.0,
+     "y": 134.0
+    },
+    {
+     "x": 80,
+     "y": 126
+    },
+    {
+     "x": 200,
+     "y": 126
+    },
+    {
+     "x": 200.0,
+     "y": 134.0
+    },
+    {
+     "x": 80.0,
+     "y": 134.0
+    },
+    {
+     "x": 80,
+     "y": 126
+    },
+    {
+     "x": 200,
+     "y": 126
+    },
+    {
+     "x": 200.0,
+     "y": 134.0
+    },
+    {
+     "x": 80.0,
+     "y": 134.0
+    },
+    {
+     "x": 80,
+     "y": 126
+    },
+    {
+     "x": 200,
+     "y": 126
+    },
+    {
+     "x": 200.0,
+     "y": 134.0
+    },
+    {
+     "x": 80.0,
+     "y": 134.0
+    },
+    {
+     "x": 80,
+     "y": 126
+    },
+    {
+     "x": 200,
+     "y": 126
+    },
+    {
+     "x": 200.0,
+     "y": 134.0
+    },
+    {
+     "x": 80.0,
+     "y": 134.0
+    },
+    {
+     "x": 80,
+     "y": 126
+    },
+    {
+     "x": 200,
+     "y": 126
+    },
+    {
+     "x": 200.0,
+     "y": 134.0
+    },
+    {
+     "x": 80.0,
+     "y": 134.0
+    },
+    {
+     "x": 80,
+     "y": 126
+    },
+    {
+     "x": 200,
+     "y": 126
+    },
+    {
+     "x": 200.0,
+     "y": 134.0
+    },
+    {
+     "x": 80.0,
+     "y": 134.0
+    },
+    {
+     "x": 80,
+     "y": 126
+    },
+    {
+     "x": 200,
+     "y": 126
+    },
+    {
+     "x": 200.0,
+     "y": 134.0
+    },
+    {
+     "x": 80.0,
+     "y": 134.0
+    },
+    {
+     "x": 80,
+     "y": 126
+    },
+    {
+     "x": 200,
+     "y": 126
+    },
+    {
+     "x": 200.0,
+     "y": 134.0
+    },
+    {
+     "x": 80.0,
+     "y": 134.0
+    },
+    {
+     "x": 80,
+     "y": 126
+    },
+    {
+     "x": 200,
+     "y": 126
+    },
+    {
+     "x": 200.0,
+     "y": 134.0
+    },
+    {
+     "x": 80.0,
+     "y": 134.0
+    },
+    {
+     "x": 80,
+     "y": 126
+    },
+    {
+     "x": 200,
+     "y": 126
+    },
+    {
+     "x": 200.0,
+     "y": 134.0
+    },
+    {
+     "x": 80.0,
+     "y": 134.0
+    },
+    {
+     "x": 80,
+     "y": 126
+    },
+    {
+     "x": 200,
+     "y": 126
+    },
+    {
+     "x": 200.0,
+     "y": 134.0
+    },
+    {
+     "x": 80.0,
+     "y": 134.0
+    },
+    {
+     "x": 80,
+     "y": 126
+    }
+   ]
+  },
+  {
+   "kind": "unit",
+   "id": "gate-guard-1",
+   "pos": {
+    "x": 238,
+    "y": 125
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "gate-guard-2",
+   "pos": {
+    "x": 238,
+    "y": 135
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "track-patrol",
+   "pos": {
+    "x": 300,
+    "y": 43
+   },
+   "side": "B",
+   "role": "combatant",
+   "path": [
+    {
+     "x": 40,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 43
+    },
+    {
+     "x": 40,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 49
+    },
+    {
+     "x": 236,
+     "y": 43
+    }
+   ]
+  },
+  {
+   "kind": "unit",
+   "id": "postern-guard",
+   "pos": {
+    "x": 318,
+    "y": 86
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "gorge-guard",
+   "pos": {
+    "x": 150,
+    "y": 213
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "yard-patrol",
+   "pos": {
+    "x": 250,
+    "y": 140
+   },
+   "side": "B",
+   "role": "combatant",
+   "path": [
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    },
+    {
+     "x": 316,
+     "y": 140
+    },
+    {
+     "x": 316.0,
+     "y": 148.0
+    },
+    {
+     "x": 250.0,
+     "y": 148.0
+    },
+    {
+     "x": 250,
+     "y": 140
+    }
+   ]
+  },
+  {
+   "kind": "obstacle",
+   "id": "tower-road-north-n",
+   "pos": {
+    "x": 128.0,
+    "y": 104.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 5.0,
+    "halfHeight": 1.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "stone-wall"
+  },
+  {
+   "kind": "obstacle",
+   "id": "tower-road-north-s",
+   "pos": {
+    "x": 128.0,
+    "y": 112.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 5.0,
+    "halfHeight": 1.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "stone-wall"
+  },
+  {
+   "kind": "obstacle",
+   "id": "tower-road-north-w",
+   "pos": {
+    "x": 124.0,
+    "y": 108.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 1.0,
+    "halfHeight": 3.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "stone-wall"
+  },
+  {
+   "kind": "obstacle",
+   "id": "tower-road-north-e",
+   "pos": {
+    "x": 132.0,
+    "y": 108.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 1.0,
+    "halfHeight": 3.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "stone-wall"
+  },
+  {
+   "kind": "unit",
+   "id": "tower-road-north",
+   "pos": {
+    "x": 128,
+    "y": 108
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "obstacle",
+   "id": "tower-road-south-n",
+   "pos": {
+    "x": 182.0,
+    "y": 148.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 5.0,
+    "halfHeight": 1.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "stone-wall"
+  },
+  {
+   "kind": "obstacle",
+   "id": "tower-road-south-s",
+   "pos": {
+    "x": 182.0,
+    "y": 156.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 5.0,
+    "halfHeight": 1.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "stone-wall"
+  },
+  {
+   "kind": "obstacle",
+   "id": "tower-road-south-w",
+   "pos": {
+    "x": 178.0,
+    "y": 152.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 1.0,
+    "halfHeight": 3.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "stone-wall"
+  },
+  {
+   "kind": "obstacle",
+   "id": "tower-road-south-e",
+   "pos": {
+    "x": 186.0,
+    "y": 152.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 1.0,
+    "halfHeight": 3.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "stone-wall"
+  },
+  {
+   "kind": "unit",
+   "id": "tower-road-south",
+   "pos": {
+    "x": 182,
+    "y": 152
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "obstacle",
+   "id": "tower-gate-n",
+   "pos": {
+    "x": 242.0,
+    "y": 106.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 5.0,
+    "halfHeight": 1.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "stone-wall"
+  },
+  {
+   "kind": "obstacle",
+   "id": "tower-gate-s",
+   "pos": {
+    "x": 242.0,
+    "y": 114.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 5.0,
+    "halfHeight": 1.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "stone-wall"
+  },
+  {
+   "kind": "obstacle",
+   "id": "tower-gate-w",
+   "pos": {
+    "x": 238.0,
+    "y": 110.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 1.0,
+    "halfHeight": 3.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "stone-wall"
+  },
+  {
+   "kind": "obstacle",
+   "id": "tower-gate-e",
+   "pos": {
+    "x": 246.0,
+    "y": 110.0
+   },
+   "footprint": {
+    "kind": "rect",
+    "halfWidth": 1.0,
+    "halfHeight": 3.0,
+    "axis": {
+     "x": 1,
+     "y": 0
+    }
+   },
+   "appearance": "stone-wall"
+  },
+  {
+   "kind": "unit",
+   "id": "tower-gate",
+   "pos": {
+    "x": 242,
+    "y": 110
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "map-room-guard-1",
+   "pos": {
+    "x": 304,
+    "y": 86
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-25",
+   "pos": {
+    "x": 346,
+    "y": 124
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-1",
+   "pos": {
+    "x": 346,
+    "y": 116
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-2",
+   "pos": {
+    "x": 354,
+    "y": 116
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-3",
+   "pos": {
+    "x": 362,
+    "y": 116
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-4",
+   "pos": {
+    "x": 370,
+    "y": 116
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-5",
+   "pos": {
+    "x": 378,
+    "y": 116
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-6",
+   "pos": {
+    "x": 386,
+    "y": 116
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-7",
+   "pos": {
+    "x": 346,
+    "y": 125
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-8",
+   "pos": {
+    "x": 354,
+    "y": 125
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-9",
+   "pos": {
+    "x": 362,
+    "y": 125
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-10",
+   "pos": {
+    "x": 370,
+    "y": 125
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-11",
+   "pos": {
+    "x": 378,
+    "y": 125
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-12",
+   "pos": {
+    "x": 386,
+    "y": 125
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-13",
+   "pos": {
+    "x": 346,
+    "y": 134
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-14",
+   "pos": {
+    "x": 354,
+    "y": 134
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-15",
+   "pos": {
+    "x": 362,
+    "y": 134
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-16",
+   "pos": {
+    "x": 370,
+    "y": 134
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-17",
+   "pos": {
+    "x": 378,
+    "y": 134
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-18",
+   "pos": {
+    "x": 386,
+    "y": 134
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-19",
+   "pos": {
+    "x": 346,
+    "y": 143
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-20",
+   "pos": {
+    "x": 354,
+    "y": 143
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-21",
+   "pos": {
+    "x": 362,
+    "y": 143
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-22",
+   "pos": {
+    "x": 370,
+    "y": 143
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-23",
+   "pos": {
+    "x": 378,
+    "y": 143
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "camp-24",
+   "pos": {
+    "x": 386,
+    "y": 143
+   },
+   "side": "B",
+   "role": "combatant"
+  },
+  {
+   "kind": "region",
+   "id": "track-west",
+   "shape": "circle",
+   "pos": {
+    "x": 80,
+    "y": 46
+   },
+   "radius": 3
+  },
+  {
+   "kind": "region",
+   "id": "track-middle",
+   "shape": "circle",
+   "pos": {
+    "x": 190,
+    "y": 46
+   },
+   "radius": 3
+  },
+  {
+   "kind": "region",
+   "id": "track-east",
+   "shape": "circle",
+   "pos": {
+    "x": 318,
+    "y": 86
+   },
+   "radius": 3
+  },
+  {
+   "kind": "unit",
+   "id": "ranger-9",
+   "pos": {
+    "x": 14,
+    "y": 142
+   },
+   "side": "A",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "ranger-10",
+   "pos": {
+    "x": 18,
+    "y": 142
+   },
+   "side": "A",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "ranger-11",
+   "pos": {
+    "x": 14,
+    "y": 147
+   },
+   "side": "A",
+   "role": "combatant"
+  },
+  {
+   "kind": "unit",
+   "id": "ranger-12",
+   "pos": {
+    "x": 18,
+    "y": 147
+   },
+   "side": "A",
+   "role": "combatant"
+  }
+ ]
+}
